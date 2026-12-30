@@ -27,7 +27,7 @@ The name is the time on the clock when the soldier dies.
 | 1. Dec 26 and 27 | [A browser game](game-browser): a factory, a country, chess across six directions and 25 scenes, each in another genre. [Trailer](films/1-browser-game-trailer.mp4) | Asked whether a browser was the best way to do this, and wanted good graphics |
 | 2. Dec 27 | [The same game in Unreal Engine](game-unreal). [First charge](films/2-first-charge-in-unreal-silent.mp4) | The voices were robotic. A better voice model followed, and then a bigger one, for the emotion |
 | 3. Dec 28 | [A playable opening, with acted voices](films/3-the-opening-acted.mp4) | "I just hate this game so much." "Nothing makes sense." |
-| 4. Dec 28 and 29 | [The opening again](films/4-the-first-minute.mp4), as trench warfare, then [the whole game as a 91-minute film](../../releases/tag/v1) | The story is terrible. Read the classics, write it as a book, then make the game follow the book |
+| 4. Dec 28 and 29 | [The opening again](films/4-the-first-minute.mp4), as trench warfare, then [the whole game as a 91-minute film](https://github.com/tario-you/5-41/releases/tag/v1) | The story is terrible. Read the classics, write it as a book, then make the game follow the book |
 | 5. Dec 29 | [The book](story/2-the-book/5-41.pdf): 19 chapters after an opening, 43,000 words, 163 pages | "Yucky story." Too much telling, "not enough romance, no flair, no intrigue", no plot twist, no emotions |
 | 6. Dec 29 | [A film without a word](films/5-the-wordless-film.mp4), 7 and a half minutes: two people in a war play chess by post, and every move is a target | "At the end of the story I still don't get what is going on." |
 | 7. Dec 29 and 30 | [Chess across a river](story/4-chess-across-the-river.md), a new love story. [One scene](films/6-chess-across-the-river-silent.mp4) was finished | No video needed. Just the script, or something as short as a short story |
@@ -64,7 +64,7 @@ You can judge for yourself. The last version takes [six minutes to read](story/5
 | [pictures](pictures) | Stills and before-and-after pictures from all four days |
 | [game-unreal](game-unreal) | The Unreal Engine 5.9 game: C++, settings, data and most of the scripts |
 | [game-browser](game-browser) | The browser game: three.js and a small Node server |
-| [The release](../../releases/tag/v1) | The large files: the 91-minute film in 720p, the Unreal game's models, voices and tunes, and the browser game's models and textures |
+| [The release](https://github.com/tario-you/5-41/releases/tag/v1) | The large files: the 91-minute film in 720p, the Unreal game's models, voices and tunes, and the browser game's models and textures |
 
 To play the browser game, unpack `browser-game-assets.zip` from the release over this folder, then run `npm install` and `npm start` in `game-browser`. I tested the title screen from this copy. To have Claude write parts of it as you play, sign in to Claude Code first.
 
