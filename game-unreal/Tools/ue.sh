@@ -1,0 +1,7 @@
+#!/bin/zsh
+# ue.sh NAME SCRIPT.py [args] [-- extra Unreal flags] : runs a script in Unreal with no window and no sound; its lines land in /tmp/541/541u/log/NAME.txt
+G="${0:A:h:h}"; N="$1"; shift; a=(); while (( $# )) && [[ "$1" != -- ]]; do a+=("$1"); shift; done; [[ "$1" == -- ]] && shift; L=/tmp/541/541u/log; mkdir -p $L
+D=(-RenderOffscreen); [[ $LIGHT == 1 ]] && D=(-nullrhi -onethread); [[ $LIGHT == 2 ]] && { D=(-nullrhi); (( ${CORES:-5} > 14 )) && D+=(-ExecCmds="TaskGraph.NumWorkerThreadsToIgnore 13"); }   # (told of few cores already, and then to leave 13 of them alone, it had none left and stood still for good: 12-28, 3:20 AM) LIGHT=2: the same with four threads left, for rooms and their pictures
+#   # LIGHT=1: shapes only. No graphics, no surfaces built, one thread or two (12-28, 12:25 AM: with them an import wanted ten cores and stood still)
+"$G/Tools/run/unreal.sh" $D -Unattended -NoSplash -NoSound -nop4 -stdout -FullStdOutLogOutput -ExecutePythonScript="$G/Tools/${a[*]}" "$@" > $L/$N.txt 2>&1; c=$?
+grep -E '541\||Traceback|^[A-Za-z]*Error|LogPython: Error|Fatal|Assertion' $L/$N.txt | cut -c1-300 | tail -40; grep -a "Failed to compile Material" $L/$N.txt | sort -u | grep -o "Failed to compile Material [^ ]*" | sort -u; grep -a -m3 "error: " $L/$N.txt | cut -c1-260; grep -q "Critical error" $L/$N.txt && { echo "CRASHED: $(grep -A3 "Critical error" $L/$N.txt | tail -3 | cut -c1-200 | tr "\n" " ")"; c=139 }; grep -q "the script failed; exiting" $L/$N.txt && { (( c )) || c=1; }; echo "exit $c"; exit $c

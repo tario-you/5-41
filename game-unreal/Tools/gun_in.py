@@ -1,0 +1,17 @@
+# gun_in.py : the rifles of the crowd in walnut and blued steel, out of their own pictures. They wore M_Steel, plain grey metal from butt to muzzle, stock and all: a line in a hand at forty metres, white plastic under the open sky when a man of theirs stood in front of you (12-28, 10:16 AM).
+# Their imported surfaces cannot be used on a crowd (the engine's own parent has no word for it), so: /Game/Look/M_Gun and one instance for the wood and steel, one for the rag round it. Needs graphics (surfaces cannot be made without)
+import unreal, os, sys; here = os.path.dirname(os.path.abspath(__file__)); WEAR = '-wear' in sys.argv; sys.argv = ['stuff.py', 'nothing']; exec(open(here + '/stuff.py').read().split("if not only or 'mats' in only")[0])
+KIT = '/Game/Look/Kit'; TEX = '/Game/Props/riflefar_sk/riflefar/Textures/bolt_action_rifle_7_62'; TC = unreal.TextureCompressionSettings; pic = lambda k: E.load_asset(f'{TEX}{k}')
+def way(t): q = t.get_editor_property('compression_settings'); return S.SAMPLERTYPE_NORMAL if q == TC.TC_NORMALMAP else S.SAMPLERTYPE_MASKS if q == TC.TC_MASKS else S.SAMPLERTYPE_COLOR if t.get_editor_property('srgb') else S.SAMPLERTYPE_LINEAR_COLOR
+if not WEAR:   # -wear: the surfaces are made, only put them on (needs no graphics)
+    c, nm, pk = pic('_diff_1k'), pic('_nor_gl_1k'), pic('_arm_1k'); m = make(LK + 'M_Gun', unreal.Material, unreal.MaterialFactoryNew()); n = Net(m); uv = n.a('TextureCoordinate')
+    C = n.tex('Colour', way(c), c, uv); N = n.tex('Normal', way(nm), nm, uv); K = n.tex('Pack', way(pk), pk, uv); n.end(n.hlsl('return C*Tint;', {'C': (C, 'RGB'), 'Tint': (n.col('Tint', (.40, .50, .62)), '')}, F3), P.MP_BASE_COLOR)
+    n.end(n.hlsl('return saturate(K.g*1.05+.03);', {'K': (K, 'RGB')}, F1), P.MP_ROUGHNESS); n.end(K, P.MP_METALLIC, 'B'); n.end(K, P.MP_AMBIENT_OCCLUSION, 'R'); n.end(N, P.MP_NORMAL, 'RGB'); done(m, 'INSTANCED_STATIC_MESHES', 'NANITE', 'INSTANCED_SKINNED_MESH', 'SKELETAL_MESH')
+    def kind(k, tint, t=''):
+        a = f'{KIT}/MI_{k}'; mi = E.load_asset(a) if E.does_asset_exist(a) else T.create_asset('MI_' + k, KIT, unreal.MaterialInstanceConstant, unreal.MaterialInstanceConstantFactoryNew()); MEL.set_material_instance_parent(mi, m); MEL.set_material_instance_vector_parameter_value(mi, 'Tint', unreal.LinearColor(*tint, 1))
+        if t: [MEL.set_material_instance_texture_parameter_value(mi, p, pic(t + q)) for p, q in (('Colour', '_diff_1k'), ('Normal', '_nor_gl_1k'), ('Pack', '_arm_1k'))]
+        MEL.update_material_instance(mi); E.save_asset(a, False); return mi
+    kind('gunwood', (.40, .50, .62)); kind('gunrag', (.42, .46, .74), '_accesories')
+wood, rag = (E.load_asset(f'{KIT}/MI_{x}') for x in ('gunwood', 'gunrag')); p = '/Game/Props/riflefar_sk/riflefar_sk'; k = E.load_asset(p); new = []; name = lambda x: x.get_name() if x else '-'
+for x in k.get_editor_property('materials'): y = x.copy(); y.set_editor_property('material_interface', rag if 'acces' in str(x.get_editor_property('material_slot_name')) + name(x.get_editor_property('material_interface')) or name(x.get_editor_property('material_interface')) == 'MI_gunrag' else wood); new.append(y)   # (what the list hands out are copies: changed in place, nothing stayed changed)
+k.set_editor_property('materials', new); saved = E.save_asset(p, False); on = [name(x.get_editor_property('material_interface')) for x in k.get_editor_property('materials')]; log('the rifle wears', on, 'saved', saved); log('the guns are in' if sorted(on) == ['MI_gunrag', 'MI_gunwood'] else 'THE GUNS ARE NOT RIGHT')

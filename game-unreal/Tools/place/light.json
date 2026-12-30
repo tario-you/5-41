@@ -1,0 +1,66 @@
+{
+ "dome": 0.72,
+ "sun": 5.1,
+ "sun_up": 9.0,
+ "sun_colour": [
+  1.0,
+  0.8,
+  0.58
+ ],
+ "soft": 3.2,
+ "shafts": 0.45,
+ "sky": 1.12,
+ "sky_air": 0.78,
+ "fog_at": 0.0,
+ "fog": 0.015,
+ "fog_fall": 0.06,
+ "low": 0.05,
+ "low_fall": 3.0,
+ "low_at": -0.4,
+ "fog_tint": [
+  0.8,
+  0.82,
+  0.85
+ ],
+ "fog_sharp": 400,
+ "fog_blur": 20,
+ "fog_most": 0.97,
+ "volume": 1,
+ "forward": 0.35,
+ "thick": 0.5,
+ "volume_far": 60,
+ "exposure": 0.0,
+ "lut": 1.0,
+ "film": {
+  "bloom_intensity": 0.4,
+  "bloom_threshold": -1.0,
+  "vignette_intensity": 0.38,
+  "film_grain_intensity": 0.12,
+  "scene_fringe_intensity": 0.15,
+  "film_toe": 0.55,
+  "film_slope": 0.88,
+  "film_shoulder": 0.26,
+  "film_black_clip": 0.0,
+  "film_white_clip": 0.04,
+  "motion_blur_amount": 0.3,
+  "color_saturation": 1.0,
+  "color_contrast": 1.0,
+  "white_temp": 6500.0,
+  "local_exposure_shadow_contrast_scale": 0.85,
+  "local_exposure_highlight_contrast_scale": 0.85,
+  "lumen_max_roughness_to_trace_reflections": 0.25,
+  "lumen_scene_lighting_quality": 1.0,
+  "lumen_final_gather_quality": 1.0,
+  "lumen_reflection_quality": 1.0
+ },
+ "puff_sun": [
+  1.55,
+  1.2,
+  0.86
+ ],
+ "puff_sky": [
+  0.62,
+  0.66,
+  0.73
+ ]
+}

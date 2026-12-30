@@ -1,0 +1,6 @@
+#!/bin/zsh
+# film/with/PLACES names a copy of its own for these places: 08 and 09 want 47, whose arm does not fold before the near lens (12-29)
+# again.sh DIR APP DOORS NN-Map… : each of these places filmed again from its door (DOORS/NN), one after another, each in a folder of its own, and only the whole piece put into DIR; then the film is cut anew. 00-Set begins at the title. 07-News+08-Room: in one go, for what the second shows of the first
+W=/tmp/541/541u; D=$1; A=$2; O=$3; shift 3; [[ -s $W/film/with/$1 ]] && { A=$(<$W/film/with/$1); print "$1 with ${A:t}"; }; mkdir -p $D $W/film/r; for Q in $@; do L=(${(s:+:)Q}); B=$L[1]; N=${B%%-*}; T=$W/film/r/$N-$(date +%H%M%S); if [[ $N == 00 ]]; then $W/film/place.sh $T $A "Set" $L[-1]; else [[ -s $O/$N/where.541 ]] || { print "no door $N in $O"; continue; }; $W/film/place.sh $T $A "" $L[-1] $O/$N; fi 2>&1 | tail -2
+for B in $L; do F=$(/usr/bin/grep -ahoE "filmed: .*/$B, [0-9]+ frames" $T/log-*.txt | head -1); [[ -s $T/$B.txt && -n $F ]] && { [[ -s $D/$B.mp4 ]] && { mkdir -p $D/before; for E in mp4 txt skip; do [[ -e $D/$B.$E ]] && mv -f $D/$B.$E $D/before/; done; }; mv -f $T/$B.mp4 $T/$B.txt $D/; rm -f $D/$B.bad $D/$B.hold $D/$B.skip; print "filmed: $D/$B, ${F##*, }" >> $D/log-again.txt; } || print "$B did not come out"; done; : > $W/film/cut.want
+done

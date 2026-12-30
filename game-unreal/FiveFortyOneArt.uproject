@@ -1,0 +1,36 @@
+{
+ "FileVersion": 3,
+ "EngineAssociation": "5.9",
+ "Category": "Games",
+ "Description": "5:41",
+ "Plugins": [
+  {
+   "Name": "PythonScriptPlugin",
+   "Enabled": true
+  },
+  {
+   "Name": "EditorScriptingUtilities",
+   "Enabled": true
+  },
+  {
+   "Name": "MovieRenderPipeline",
+   "Enabled": true
+  },
+  {
+   "Name": "HairStrands",
+   "Enabled": true
+  },
+  {
+   "Name": "GeometryScripting",
+   "Enabled": true
+  },
+  {
+   "Name": "ProceduralMeshComponent",
+   "Enabled": true
+  },
+  {
+   "Name": "Fab",
+   "Enabled": false
+  }
+ ]
+}

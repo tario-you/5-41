@@ -1,0 +1,4478 @@
+{
+  "tent": {
+    "scene": "Before dawn on a freezing front line. Four soldiers sit round a stove outside a tent, keeping their voices down. They have hardly slept in weeks. At the very end the whistles blow for the attack.",
+    "who": {
+      "Jory": "farm boy from Cornwall, 23, soft round West Country voice, slow, curious, amazed by everything",
+      "Corin": "sergeant from Yorkshire, 44, deep gravel voice ruined by smoking, dry, worn out, funny without ever smiling",
+      "Pavo": "volunteer from Finland, 20, very quiet gentle voice with a Finnish accent, thinks before every word",
+      "Milo": "boy from Dublin, 18, light high voice, Irish accent, frightened and trying to hide it"
+    },
+    "lines": [
+      [
+        "Jory",
+        "What do they make in there, anyway?",
+        "[hushed, full of wonder, staring at a far chimney] What do they <emphasis>make</emphasis> in there, anyway?"
+      ],
+      [
+        "Corin",
+        "Works Number Four. Whatever that is that keeps landing on us.",
+        "[talking quickly, sarcastic, enjoying his own misery] Works Number <emphasis>Four.</emphasis> [scoffs] Whatever <emphasis>that</emphasis> is that keeps landing on us."
+      ],
+      [
+        "Pavo",
+        "So if we take it, it stops.",
+        "[whispering, quickly working it out, then lit up with hope] So if we <emphasis>take</emphasis> it... it <emphasis>stops.</emphasis>"
+      ],
+      [
+        "Corin",
+        "If we take it, it goes the other way. That’s called winning.",
+        "[talking quickly, mock patience, as if to a small child] If we take it, it goes the <emphasis>other</emphasis> way. [short wheezy laugh] That's called <emphasis>winning.</emphasis>"
+      ],
+      [
+        "Milo",
+        "Has anyone got the time?",
+        "[quick nervous whisper, teeth chattering with cold] Has <emphasis>anyone</emphasis> got the time?"
+      ],
+      [
+        "Corin",
+        "Nobody’s got the time. That’s the whole army, that is.",
+        "[talking quickly through a wheezy smoker's laugh] Nobody's got the <emphasis>time!</emphasis> That's the whole <emphasis>army,</emphasis> that is."
+      ],
+      [
+        "Jory",
+        "Is Halloran up?",
+        "[hushed, quick, grinning, nodding at the tent] Is <emphasis>Halloran</emphasis> up?"
+      ],
+      [
+        "Corin",
+        "Halloran is never up.",
+        "[snorts, quick, amused] Halloran is <emphasis>never</emphasis> up."
+      ],
+      [
+        "Milo",
+        "Shouldn’t somebody—",
+        "[anxious, getting to his feet, voice climbing] Shouldn't somebody—"
+      ],
+      [
+        "Corin",
+        "That’s us!",
+        "[whistles are blowing, calling the order over the noise, gruff, sudden] <emphasis>That's us!</emphasis>"
+      ]
+    ]
+  },
+  "stampede": {
+    "scene": "Dawn. The attack has started early and nobody was told. Hundreds of half-dressed men stampede through the mud past the tents, shoving and yelling over boots, whistles and guns. Ansel has been knocked out of his tent in his underwear, with no rifle, and cannot stop running. Everybody has to shout to be heard.",
+    "who": {
+      "Stranger": "Londoner, 30, hoarse Cockney voice, always running past, always yelling over his shoulder",
+      "Ansel": "22, from the English Midlands, light tired baritone, half asleep, bewildered, dry even when he is shouting",
+      "Bram": "lad of 19 from Newcastle, bright quick tenor, Geordie accent, grinning, out of breath, having the time of his life",
+      "Cook": "army cook, woman of 60 from Glasgow, enormous harsh voice, forty years of cigarettes, always furious",
+      "Chaplain": "English clergyman of 70, frail and kind, trembling voice, always losing his place"
+    },
+    "lines": [
+      [
+        "Stranger",
+        "Are you in there? It’s started!",
+        "[banging on canvas, calling out over the noise, hoarse, desperate, out of breath] Are you <emphasis>in</emphasis> there? It's <emphasis>started!</emphasis>"
+      ],
+      [
+        "Stranger",
+        "Sorry!",
+        "[bumps into someone, calling back over his shoulder, out of breath] Sorry!"
+      ],
+      [
+        "Stranger",
+        "Mind out!",
+        "[calling out a warning over the noise, hoarse, urgent] <emphasis>Mind out!</emphasis>"
+      ],
+      [
+        "Ansel",
+        "Which way is it?",
+        "[calling out over the noise, fast, out of breath, completely lost] Which <emphasis>way</emphasis> is it?"
+      ],
+      [
+        "Bram",
+        "This way!",
+        "[calling back over the noise, fast, gleeful, sprinting] This <emphasis>way!</emphasis>"
+      ],
+      [
+        "Ansel",
+        "How do you know?",
+        "[calling over the noise, fast, panting, deeply suspicious] How do you <emphasis>know?</emphasis>"
+      ],
+      [
+        "Bram",
+        "Everyone’s going!",
+        "[calling back over the noise, fast, laughing as he runs] <emphasis>Everyone's</emphasis> going!"
+      ],
+      [
+        "Bram",
+        "Not here. They haven’t even started yet.",
+        "[calling over a shell burst, fast, panting, cheerful] Not <emphasis>here!</emphasis> They haven't even <emphasis>started</emphasis> yet!"
+      ],
+      [
+        "Cook",
+        "Breakfast’s at six!",
+        "[calling out over the noise, hoarse, fast, absolutely furious] Breakfast's at <emphasis>six!</emphasis>"
+      ],
+      [
+        "Bram",
+        "You’ve got something on your face!",
+        "[calling over the noise while running, fast, delighted] You've got something on your <emphasis>face!</emphasis>"
+      ],
+      [
+        "Chaplain",
+        "Go with— where are your trousers?",
+        "[solemn trembling blessing, suddenly scandalised, fast] Go with— where are your <emphasis>trousers?</emphasis>"
+      ],
+      [
+        "Bram",
+        "No. Sorry. That’s just your face.",
+        "[fast, panting, bursting out laughing] No. Sorry. That's just your <emphasis>face!</emphasis>"
+      ]
+    ],
+    "running": true
+  },
+  "field": {
+    "scene": "The same men, out in the open under machine guns and shells, being cut down one after another. Every one of them is shouting at the top of his voice. Some of them have not understood yet that they are dying.",
+    "who": {
+      "Corin": "sergeant from Yorkshire, 44, deep gravel voice ruined by smoking",
+      "Milo": "boy from Dublin, 18, light high voice, Irish accent, terrified out of his wits",
+      "Teodor": "big-chested Welshman, 27, ringing voice like a rugby crowd, overjoyed",
+      "Jory": "farm boy from Cornwall, 23, soft round West Country voice, amazed by everything",
+      "Osric": "upper-class Englishman, 31, languid, beautifully polite whatever happens to him",
+      "Pavo": "volunteer from Finland, 20, very quiet gentle voice with a Finnish accent",
+      "Bram": "lad of 19 from Newcastle, bright quick tenor, Geordie accent, reckless"
+    },
+    "lines": [
+      [
+        "Corin",
+        "Keep your spacing. Keep your—",
+        "[calling orders over shellfire, fast, gruff] Keep your <emphasis>spacing!</emphasis> Keep your—"
+      ],
+      [
+        "Milo",
+        "They’re coming at us!",
+        "[calling out over the noise, fast, pure terror, voice breaking] They're coming <emphasis>at us!</emphasis>"
+      ],
+      [
+        "Teodor",
+        "They’re not coming. They’re going!",
+        "[calling out over the noise, fast, triumphant, laughing] They're not <emphasis>coming!</emphasis> They're <emphasis>going!</emphasis>"
+      ],
+      [
+        "Milo",
+        "He threw it at him!",
+        "[calling out over the noise, fast, appalled] He <emphasis>threw</emphasis> it at him!"
+      ],
+      [
+        "Jory",
+        "Oh! That’s what they make!",
+        "[gasps, then calling out over the noise, fast, delighted, he finally understands] Oh! <emphasis>That's</emphasis> what they make!"
+      ],
+      [
+        "Osric",
+        "Go round me! You have it!",
+        "[hit badly, calling out over the noise, fast, through gritted teeth, with perfect manners] Go <emphasis>round</emphasis> me! You have it!"
+      ],
+      [
+        "Teodor",
+        "I can see it! I can see the—",
+        "[calling out over the noise, fast, ecstatic, nearly weeping with joy] I can <emphasis>see</emphasis> it! I can see the—"
+      ],
+      [
+        "Pavo",
+        "I’ll just be a minute. You have it.",
+        "[mortally wounded, weak, hurried, apologising] I'll just be a minute. [winces] <soft>You have it.</soft>"
+      ],
+      [
+        "Milo",
+        "They’ve got our trench!",
+        "[calling out over the noise, fast, panicking, voice cracking] They've got <emphasis>our</emphasis> trench!"
+      ],
+      [
+        "Bram",
+        "Then we’ll have theirs!",
+        "[calling over the noise, fast, reckless, laughing] Then we'll have <emphasis>theirs!</emphasis>"
+      ],
+      [
+        "Stranger",
+        "That was one of ours!",
+        "[calling out over the noise, fast, hoarse, appalled] That was one of <emphasis>ours!</emphasis>"
+      ],
+      [
+        "Stranger",
+        "Shoot him!",
+        "[calling out over the noise, fast, hoarse, panicking] <emphasis>Shoot</emphasis> him!"
+      ]
+    ],
+    "running": true
+  },
+  "crater": {
+    "scene": "A shell hole between the two lines. Two enemy soldiers meet face to face, both in their underwear, because their clothes are at the laundry. Nobody shoots. It is the only quiet moment in the whole war, and it is funny, and it will not last.",
+    "who": {
+      "Marek": "Polish soldier, 25, warm friendly voice with a Polish accent, delighted by small things",
+      "Ansel": "22, from the English Midlands, light tired baritone, dry"
+    },
+    "lines": [
+      [
+        "Marek",
+        "Oh. Cheers.",
+        "[out of breath, frozen, then surprised and touched] Oh. [soft relieved laugh] Cheers."
+      ],
+      [
+        "Marek",
+        "Laundry?",
+        "[whispering, nodding at the underwear, amused and hopeful] Laundry?"
+      ],
+      [
+        "Ansel",
+        "Thursday.",
+        "[still panting, whispering, deadpan] Thursday."
+      ],
+      [
+        "Marek",
+        "Same!",
+        "[delighted, cannot help laughing out loud] <emphasis>Same!</emphasis> [laughs]"
+      ]
+    ]
+  },
+  "after": {
+    "scene": "The bottom of a captured trench, seconds after the fighting. It has gone quiet. Boys are dying and do not know what to do about it. A tired worker who was only holding a clock has just been shot by mistake.",
+    "who": {
+      "Milo": "boy from Dublin, 18, light high voice, Irish accent, trying not to cry",
+      "Bram": "lad of 19 from Newcastle, bright quick tenor, Geordie accent",
+      "Emil": "factory worker from Lancashire, 41, very quiet hoarse gentle voice, lungs ruined by powder, shot in the chest",
+      "Ansel": "22, from the English Midlands, light tired baritone",
+      "Bearer": "stretcher bearer from the Scottish Highlands, 55, low flat voice, exhausted beyond all feeling"
+    },
+    "lines": [
+      [
+        "Milo",
+        "Is it any better?",
+        "[calling over the noise, fast, anxious, rubbing at his face] Is it any <emphasis>better?</emphasis>"
+      ],
+      [
+        "Bram",
+        "We made it. We actually— have you got something on your…",
+        "[laughing and crying with relief, panting, fast] We <emphasis>made</emphasis> it! We actually— [suddenly puzzled and weak, his voice draining away] have you got something on your..."
+      ],
+      [
+        "Emil",
+        "It’s…",
+        "[shot, dying, struggling for air, wet shallow breath] It's..."
+      ],
+      [
+        "Emil",
+        "It’s only the clock.",
+        "[dying whisper, gentle, almost apologising] It's only <soft>the clock.</soft>"
+      ],
+      [
+        "Ansel",
+        "That’s mine.",
+        "[numb horrified whisper, he has just understood] That's... <emphasis>mine.</emphasis>"
+      ],
+      [
+        "Bearer",
+        "Not him.",
+        "[flat, dead tired, one glance and moving on] Not him."
+      ],
+      [
+        "Bearer",
+        "There’s one inside that’s ticking.",
+        "[low, hoarse, uneasy, trying not to look at it] There's one <emphasis>inside</emphasis> that's <slow>ticking.</slow>"
+      ]
+    ]
+  },
+  "bunk": {
+    "scene": "Half past four in the morning in the dormitory of a shell factory. Two men share one bed: one gets up for the day shift while the other falls into the warm place he has left.",
+    "who": {
+      "Tariq": "night-shift worker from Baghdad, 48, deep slow velvety voice with an Iraqi accent, kind, so tired he is nearly asleep on his feet"
+    },
+    "lines": [
+      [
+        "Tariq",
+        "Half four. It’s my turn in that.",
+        "[exhausted, yawning through the words, swaying on his feet] Half four. [yawns] It's <emphasis>my</emphasis> turn in that."
+      ],
+      [
+        "Tariq",
+        "It’s warm. Thank you. That’s the good thing about you.",
+        "[sinking into the bed, groans with relief] It's <emphasis>warm.</emphasis> <soft>Thank you.</soft> [long contented sigh, nearly asleep] That's the good thing about you."
+      ],
+      [
+        "Tariq",
+        "Is it six?",
+        "[jolted awake by an explosion, groggy, frightened like a child] Is it... is it six?"
+      ]
+    ]
+  },
+  "belt": {
+    "scene": "A shell factory before dawn. A worn-out woman and a very quiet man stand side by side at a conveyor belt, filling bombs, the way they have every day for years. She keeps him going with jokes. He has just cut his hand open.",
+    "who": {
+      "Konrad": "German foreman, 60, thin nasal exact voice with a German accent, icy, proud of the rules",
+      "Odile": "Frenchwoman, 45, low smoky voice with a French accent, wry, warm, laughs at terrible things",
+      "Emil": "factory worker from Lancashire, 41, very quiet hoarse gentle voice, lungs ruined by powder, says as little as he can"
+    },
+    "lines": [
+      [
+        "Konrad",
+        "Tarn. You’re late. The shells aren’t.",
+        "[icy, clipped, quick, eyes on his watch] Tarn. You're <emphasis>late.</emphasis> [disgusted] The shells <emphasis>aren't.</emphasis>"
+      ],
+      [
+        "Odile",
+        "Morning. If it is.",
+        "[yawning, wry, warm, quick] Morning. [little snort of a laugh] If it <emphasis>is.</emphasis>"
+      ],
+      [
+        "Odile",
+        "Which end goes off?",
+        "[idle, playful, quick, as if asking about the weather] Which end goes <emphasis>off?</emphasis>"
+      ],
+      [
+        "Emil",
+        "Theirs.",
+        "[hoarse, bone dry] <emphasis>Theirs.</emphasis>"
+      ],
+      [
+        "Odile",
+        "Do you ever think about who gets them?",
+        "[suddenly serious, quiet, almost whispering] Do you ever think about who <emphasis>gets</emphasis> them?"
+      ],
+      [
+        "Emil",
+        "No. Do you?",
+        "[too quickly, shutting the subject down] No. [softly, afraid of the answer] Do <emphasis>you?</emphasis>"
+      ],
+      [
+        "Odile",
+        "Let me see. Oh, that’s down to the white bit.",
+        "[worried, quick, looking at a cut hand] Let me see. [sucks air through her teeth] Oh, that's down to the <emphasis>white</emphasis> bit."
+      ],
+      [
+        "Odile",
+        "There. Blue. It was a curtain. It’s all I had.",
+        "[tender, brisk, tying a knot] There. <emphasis>Blue.</emphasis> [small fond laugh] It was a curtain. [sadder, quieter] It's all I had."
+      ],
+      [
+        "Odile",
+        "You’ve not done one yet. Everybody draws on one.",
+        "[teasing, quick, leaning in] You've not done <emphasis>one</emphasis> yet. <whisper>Everybody draws on one.</whisper>"
+      ],
+      [
+        "Odile",
+        "For luck.",
+        "[soft, quick, a crooked smile in her voice] For <emphasis>luck.</emphasis>"
+      ],
+      [
+        "Odile",
+        "Sorry for what?",
+        "[bursts into a smoky laugh, quick] Sorry for <emphasis>what?</emphasis>"
+      ],
+      [
+        "Odile",
+        "Sorry who?",
+        "[amused, puzzled, quick, reading it aloud] Sorry <emphasis>who?</emphasis>"
+      ]
+    ]
+  },
+  "gate": {
+    "scene": "The factory is being shelled by its own side. The workers are crushed against a locked steel gate, screaming to be let out. The foreman will not open it, because the rule says six o'clock and the clock on the wall has stopped at twelve minutes past five.",
+    "who": {
+      "Odile": "Frenchwoman, 45, low smoky voice with a French accent, terrified",
+      "Konrad": "German foreman, 60, thin nasal exact voice with a German accent, clinging to the rules while he falls apart",
+      "Nell": "girl of 24 from East London, high clear voice, sobbing with fear",
+      "Piet": "Dutchman of 26 from Rotterdam, loud forceful tenor with a Dutch accent, raging",
+      "Emil": "factory worker from Lancashire, 41, very quiet hoarse gentle voice, lungs ruined by powder"
+    },
+    "lines": [
+      [
+        "Odile",
+        "That’s this side of the hill.",
+        "[horrified, quick, hardly breathing] That's <emphasis>this</emphasis> side of the hill."
+      ],
+      [
+        "Odile",
+        "Open it! They’re coming over!",
+        "[calling out over the noise, fast, panicking, voice breaking] <emphasis>Open it!</emphasis> They're coming <emphasis>over!</emphasis>"
+      ],
+      [
+        "Konrad",
+        "The gate opens at six.",
+        "[calling over the panic, pompous, clipped] The gate opens at <emphasis>six!</emphasis>"
+      ],
+      [
+        "Nell",
+        "What time is it?",
+        "[crying out over the noise, sobbing, fast] What <emphasis>time</emphasis> is it?"
+      ],
+      [
+        "Konrad",
+        "It is twelve minutes past five.",
+        "[maddeningly exact, clipped, reading a stopped clock] It is twelve minutes past <emphasis>five.</emphasis>"
+      ],
+      [
+        "Piet",
+        "It’s been twelve minutes past five for half an hour! It’s stopped!",
+        "[calling out in his face, fast, shaking with rage] It's been twelve minutes past five for <emphasis>half an hour!</emphasis> It's <emphasis>stopped!</emphasis>"
+      ],
+      [
+        "Konrad",
+        "I can’t open a gate at twelve minutes past five. I’ve got it in writing. Has anybody got a clock?",
+        "[flustered, fast, starting to shake] I can't open a gate at twelve minutes past five. I've got it in <emphasis>writing.</emphasis> [his voice cracks, begging] Has <emphasis>anybody</emphasis> got a clock?"
+      ],
+      [
+        "Odile",
+        "Emil. You’ve got a clock.",
+        "[sudden hope, urgent, fast, low] Emil. <emphasis>You've</emphasis> got a clock."
+      ],
+      [
+        "Emil",
+        "It isn’t mine.",
+        "[hoarse, frightened, shrinking back] It isn't <emphasis>mine.</emphasis>"
+      ],
+      [
+        "Konrad",
+        "Does it go?",
+        "[desperate hope, quick, hardly daring to ask] Does it <emphasis>go?</emphasis>"
+      ],
+      [
+        "Emil",
+        "It does now.",
+        "[quiet, hoarse, a small proud smile] It does <emphasis>now.</emphasis>"
+      ],
+      [
+        "Konrad",
+        "Till six, you’re a soldier.",
+        "[flat, tired, quiet, reading out a rule to a man he has known for years, no shout] Till six, you're a soldier."
+      ]
+    ]
+  },
+  "ward": {
+    "scene": "A field hospital in a chapel, a little after six in the morning.",
+    "who": {},
+    "lines": [
+      [
+        "Ines",
+        "Doctor. Doctor. They’re here.",
+        "[whispering, gently waking someone] Doctor. [firmer] <emphasis>Doctor.</emphasis> They're <emphasis>here.</emphasis>"
+      ],
+      [
+        "Ines",
+        "You’ve been sitting on that bucket for four minutes with your eyes open.",
+        "[tender, worried, quick, a tired smile] You've been sitting on that bucket for <emphasis>four minutes</emphasis> with your eyes <emphasis>open.</emphasis>"
+      ],
+      [
+        "Ines",
+        "Asha. Now. There are three.",
+        "[brisk, urgent, fast] Asha. <emphasis>Now.</emphasis> There are <emphasis>three.</emphasis>"
+      ],
+      [
+        "Ines",
+        "It’s got to come off. It’s mostly off.",
+        "[grim, quick, under her breath] It's got to come <emphasis>off.</emphasis> [sighs] It's <emphasis>mostly</emphasis> off."
+      ],
+      [
+        "Milo",
+        "I’m all right, Doctor. Do him. I’m only sitting down.",
+        "[weak, very polite, short of breath, trying to smile] I'm all right, Doctor. Do <emphasis>him.</emphasis> [shaky breath] I'm only sitting down."
+      ],
+      [
+        "Ines",
+        "One ampoule left. It has been one ampoule left since Tuesday.",
+        "[bitter little laugh, quick, rattling a nearly empty tin] One ampoule left. It has been one ampoule left since <emphasis>Tuesday.</emphasis>"
+      ],
+      [
+        "Ines",
+        "Oh, he’s gone. He was so polite.",
+        "[soft shock, heartbroken] Oh... he's gone. [voice breaking] He was so <emphasis>polite.</emphasis>"
+      ],
+      [
+        "Bearer",
+        "Found him in the works. Nobody knows whose he is.",
+        "[dead tired, quick, panting from carrying a man] Found him in the works. [pants] Nobody knows <emphasis>whose</emphasis> he is."
+      ],
+      [
+        "Bearer",
+        "He won’t let go of the clock. It’s not even his. There’s a name on it.",
+        "[low, uneasy, quick] He won't let go of the <emphasis>clock.</emphasis> It's not even <emphasis>his.</emphasis> [uneasy breath] There's a name on it."
+      ],
+      [
+        "Emil",
+        "What time is it?",
+        "[dying, barely conscious, hoarse whisper] What... time is it?"
+      ],
+      [
+        "Asha",
+        "Just gone six.",
+        "[very gentle, lying to him, holding his hand] Just gone <emphasis>six.</emphasis>"
+      ],
+      [
+        "Emil",
+        "Then they’ll have opened the gate.",
+        "[dying, relieved, almost happy, letting go] Then they'll have... <soft>opened the gate.</soft> [long last breath out]"
+      ],
+      [
+        "Ines",
+        "He’s stopped.",
+        "[sharp, fast, sudden alarm] He's <emphasis>stopped.</emphasis>"
+      ],
+      [
+        "Ines",
+        "He’s gone, Doctor.",
+        "[quiet, certain, tender] He's gone, Doctor."
+      ],
+      [
+        "Ines",
+        "Doctor.",
+        "[firmer, pleading, trying to reach her] Doctor."
+      ],
+      [
+        "Ines",
+        "Asha. He’s gone.",
+        "[very gentle, close to tears] Asha. [swallows] He's <emphasis>gone.</emphasis>"
+      ],
+      [
+        "Wounded",
+        "Is she still going?",
+        "[groggy, hoarse, quick, calling from across the room, not believing it] Is she still <emphasis>going?</emphasis>"
+      ],
+      [
+        "Ines",
+        "You can stop. You’re allowed to stop.",
+        "[whispering, crying] You can stop. [sniffs] You're <emphasis>allowed</emphasis> to stop."
+      ],
+      [
+        "Ines",
+        "It won’t start. It’s all right. You didn’t do this.",
+        "[tender, holding her by the shoulders, tears in her voice] It won't start. It's all right. <emphasis>You</emphasis> didn't do this."
+      ],
+      [
+        "Ines",
+        "Time?",
+        "[flat, professional, quick, trying not to cry] Time?"
+      ],
+      [
+        "Asha",
+        "Eight minutes past six.",
+        "[hollow, out of breath, nothing left in her] Eight minutes past six."
+      ],
+      [
+        "Clock",
+        "Eight minutes past six. Write it down. They’re very strict about it.",
+        "[prim, gossipy, fast, delighted] Eight minutes past <emphasis>six.</emphasis> Write it down. [confiding] They're <emphasis>very</emphasis> strict about it."
+      ],
+      [
+        "Clock",
+        "Don’t look like that. We’ve met. You shot him for holding me.",
+        "[amused, scolding, fast] Don't <emphasis>look</emphasis> like that. We've <emphasis>met.</emphasis> You shot him for <emphasis>holding</emphasis> me."
+      ],
+      [
+        "Clock",
+        "And then you were him. And now you’re this. Honestly, it’s a very full morning.",
+        "[chatty, fast, counting them off] And then you <emphasis>were</emphasis> him. And now you're <emphasis>this.</emphasis> [happy sigh] Honestly, it's a very <emphasis>full</emphasis> morning."
+      ],
+      [
+        "Ines",
+        "Eat something. You’ve had nothing for two days.",
+        "[motherly, coaxing, quick, soft] Eat something. You've had <emphasis>nothing</emphasis> for two days."
+      ],
+      [
+        "Ines",
+        "It’s from the good batch. Look at the colour of it.",
+        "[proud, tempting, quick, playful] It's from the <emphasis>good</emphasis> batch. [admiring] Look at the <emphasis>colour</emphasis> of it."
+      ],
+      [
+        "Clock",
+        "Oh, I wouldn’t.",
+        "[quick, out of the corner of its mouth, delighted] Oh, I <emphasis>wouldn't.</emphasis>"
+      ],
+      [
+        "Ines",
+        "Please. For me.",
+        "[soft, pleading, quick] Please. For <emphasis>me.</emphasis>"
+      ],
+      [
+        "Ines",
+        "There. Everything’s better with—",
+        "[warm, satisfied, quick] There. Everything's <emphasis>better</emphasis> with—"
+      ],
+      [
+        "Ines",
+        "Not you as well. Doctor. One, two, three, four…",
+        "[panicking, sobbing, pushing hard on her chest] Not <emphasis>you</emphasis> as well! Doctor! [grunting with effort] One, two, three, four..."
+      ],
+      [
+        "Ines",
+        "One, two, three…",
+        "[exhausted, crying, losing hope] One... two... three..."
+      ],
+      [
+        "Clock",
+        "Six thirty-one.",
+        "[soft, almost kind] Six thirty-one."
+      ],
+      [
+        "Clock",
+        "Don’t look like that. We’ve met. You shot him.",
+        "[amused, scolding] Don't <emphasis>look</emphasis> like that. We've <emphasis>met.</emphasis> [dry, flat, voice falling, no pity] You shot him."
+      ]
+    ]
+  },
+  "bakery": {
+    "scene": "A small bakery before dawn. There is not enough flour, and forty people are already outside the shutters.",
+    "who": {},
+    "lines": [
+      [
+        "Tilde",
+        "You’ve got dough on your face. You’ve had it there an hour. It’s risen.",
+        "[teasing, warm, quick, barely holding in a laugh] You've got dough on your <emphasis>face.</emphasis> You've had it there an <emphasis>hour.</emphasis> [giggles] It's <emphasis>risen.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "Any word from your Pavo?",
+        "[lightly, careful, kind, quick] Any word from your <emphasis>Pavo?</emphasis>"
+      ],
+      [
+        "Helmi",
+        "He says he’ll just be a minute.",
+        "[fond, shaking her head, hiding how worried she is] He says he'll just be a <emphasis>minute.</emphasis>"
+      ],
+      [
+        "Anton",
+        "There’s forty out here already!",
+        "[calling through a closed shutter, excited, out of breath] There's <emphasis>forty</emphasis> out here already!"
+      ],
+      [
+        "Tilde",
+        "That’s the last of the flour. That’s a dozen loaves, and there’s forty of them.",
+        "[quick, worried, counting on her fingers] That's the <emphasis>last</emphasis> of the flour. [sucks her teeth] That's a dozen loaves, and there's <emphasis>forty</emphasis> of them."
+      ],
+      [
+        "Tilde",
+        "There’s these. They came on the same cart. From the works.",
+        "[doubtful, curious, quick] There's <emphasis>these.</emphasis> They came on the same cart. From the <emphasis>works.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "It says filler.",
+        "[reading slowly, puzzled] It says... <emphasis>filler.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "Well, that’s what we need. Something to fill it out.",
+        "[brightening, quick, talking herself into it] Well, that's what we <emphasis>need!</emphasis> Something to <emphasis>fill it out.</emphasis>"
+      ],
+      [
+        "Helmi",
+        "It’s only filler.",
+        "[shrugs, too tired to argue] It's only <emphasis>filler.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "I’ve done another batch while you were at that. I made it stretch.",
+        "[pleased with herself, sly, quick] I've done another batch while you were at that. I made it <emphasis>stretch.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "Oh, they’ve come up lovely. Look at the colour of that.",
+        "[delighted, quick, breathing in the smell] Oh, they've come up <emphasis>lovely!</emphasis> Look at the <emphasis>colour</emphasis> of that."
+      ],
+      [
+        "Anton",
+        "Six for the field station. It’s on the chit. For the doctors.",
+        "[eager, polite, out of breath] Six for the field station. It's on the chit. For the <emphasis>doctors.</emphasis>"
+      ],
+      [
+        "Tilde",
+        "Give them the good ones.",
+        "[generous, proud, quick] Give them the <emphasis>good</emphasis> ones."
+      ],
+      [
+        "Tilde",
+        "What do they want?",
+        "[nervous, listening to a crowd outside] What do they <emphasis>want?</emphasis>"
+      ],
+      [
+        "Tilde",
+        "There were only forty.",
+        "[small, frightened] There were only <emphasis>forty.</emphasis>"
+      ],
+      [
+        "Man",
+        "Is there more?",
+        "[hungry, quick, not wanting to ask] Is there <emphasis>more?</emphasis>"
+      ],
+      [
+        "Woman",
+        "My sister’s behind me. And her sister.",
+        "[apologetic, hopeful, quick] My sister's behind me. And <emphasis>her</emphasis> sister."
+      ],
+      [
+        "Man",
+        "It says in the paper you’ve got more.",
+        "[stubborn, offended, quick] It says in the <emphasis>paper</emphasis> you've got more."
+      ],
+      [
+        "Woman",
+        "God, it’s warm.",
+        "[nearly crying with relief, smelling the bread] <emphasis>God,</emphasis> it's warm."
+      ],
+      [
+        "Tilde",
+        "That’s it! That’s all of it! There isn’t any more!",
+        "[calling out over the crowd, panicking] That's <emphasis>it!</emphasis> That's <emphasis>all</emphasis> of it! There isn't any <emphasis>more!</emphasis>"
+      ],
+      [
+        "Man",
+        "It says in the paper there is.",
+        "[quiet, hurt, dangerous] It says in the paper... there <emphasis>is.</emphasis>"
+      ],
+      [
+        "Woman",
+        "Stop pushing.",
+        "[breathless, squeezed, frightened] Stop <emphasis>pushing.</emphasis>"
+      ],
+      [
+        "Man",
+        "I’m not pushing. It’s behind me.",
+        "[breathless, straining] I'm not pushing. It's <emphasis>behind</emphasis> me."
+      ],
+      [
+        "Woman",
+        "Is that the baker? Mind the baker.",
+        "[gasping, alarmed, kind, quick] Is that the <emphasis>baker?</emphasis> Mind the baker!"
+      ],
+      [
+        "Woman",
+        "They said there was plenty.",
+        "[dazed, hollow, far away] They said there was <emphasis>plenty.</emphasis>"
+      ],
+      [
+        "Man",
+        "Who did?",
+        "[numb, lost] Who did?"
+      ],
+      [
+        "Woman",
+        "It was in the paper.",
+        "[crying quietly] It was in the <emphasis>paper.</emphasis>"
+      ]
+    ]
+  },
+  "news": {
+    "scene": "A newspaper office above the presses, eight minutes before they roll. The front page has a hole in it, and an old editor wants it filled.",
+    "who": {},
+    "lines": [
+      [
+        "Quill",
+        "We go down at eight, and there’s a hole in the front page.",
+        "[dry, theatrical, quick, tapping a page] We go down at eight, and there's a <emphasis>hole</emphasis> in the front page."
+      ],
+      [
+        "Quill",
+        "Six inches by nine. I’ve been looking at it since four. I’ve started to like it.",
+        "[wry, quick, then dreamily] Six inches by nine. I've been looking at it since <emphasis>four.</emphasis> [sighs] I've started to <emphasis>like</emphasis> it."
+      ],
+      [
+        "Reporter",
+        "Sexton Street. There’s a queue outside the baker’s. Forty, maybe fifty. They’re not doing anything. They’re just being a queue.",
+        "[on a bad telephone line, quick, puzzled, stamping his feet in the cold] Sexton Street. There's a <emphasis>queue</emphasis> outside the baker's. Forty, maybe fifty. They're not <emphasis>doing</emphasis> anything. They're just... <emphasis>being</emphasis> a queue."
+      ],
+      [
+        "Reporter",
+        "And there’s a doctor dead at Field Station Four. Ate a bit of bread and went yellow.",
+        "[on a bad telephone line, quick, reading his notes, grim] And there's a <emphasis>doctor</emphasis> dead at Field Station Four. Ate a bit of bread and went <emphasis>yellow.</emphasis>"
+      ],
+      [
+        "Reporter",
+        "That’s it. That’s all that’s happened.",
+        "[on a bad telephone line, quick, shrugging, a bit ashamed] That's it. That's <emphasis>all</emphasis> that's happened."
+      ],
+      [
+        "Quill",
+        "A queue. That’s not a story. A queue’s what you have instead of a story.",
+        "[scoffs, quick, disappointed] A <emphasis>queue.</emphasis> That's not a story. A queue's what you have <emphasis>instead</emphasis> of a story."
+      ],
+      [
+        "Quill",
+        "Say something about it. You’ve got a way of saying things.",
+        "[coaxing, quick, sly] <emphasis>Say</emphasis> something about it. You've got a <emphasis>way</emphasis> of saying things."
+      ],
+      [
+        "Quill",
+        "I don’t know what that means, but I want to go and stand outside a baker’s.",
+        "[slowly delighted, amazed at himself] I don't know what that <emphasis>means,</emphasis> [small laugh] but I want to go and stand outside a <emphasis>baker's.</emphasis>"
+      ],
+      [
+        "Quill",
+        "Run it.",
+        "[calling over his shoulder, triumphant, quick] <emphasis>Run</emphasis> it!"
+      ],
+      [
+        "Quill",
+        "Come and look at this. They’ve all got one.",
+        "[thrilled, quick, calling from a window] Come and look at this! They've <emphasis>all</emphasis> got one!"
+      ],
+      [
+        "Quill",
+        "They’re walking and reading. That’s circulation, that is.",
+        "[proud, tickled, quick] They're walking <emphasis>and</emphasis> reading. That's <emphasis>circulation,</emphasis> that is."
+      ],
+      [
+        "Quill",
+        "I’ll get it.",
+        "[cheerful, quick] <emphasis>I'll</emphasis> get it."
+      ],
+      [
+        "Quill",
+        "Yes. Yes. How many?",
+        "[on the telephone, brisk, then slowing with dread] Yes. Yes. [pause] How <emphasis>many?</emphasis>"
+      ],
+      [
+        "Quill",
+        "We’ve sold out.",
+        "[flat, stunned, putting on a brave face] We've... <emphasis>sold out.</emphasis>"
+      ],
+      [
+        "Quill",
+        "Helmi Lindqvist. On Sexton Street. The queue went in through the hatch.",
+        "[quiet, reading a name off a pad, shaken] Helmi <emphasis>Lindqvist.</emphasis> On Sexton Street. The queue went in through the <emphasis>hatch.</emphasis>"
+      ],
+      [
+        "Ambrose",
+        "I wrote about bread.",
+        "[small, horrified, defending himself] I wrote about <emphasis>bread.</emphasis>"
+      ],
+      [
+        "Quill",
+        "You wrote very well about bread. You’re on six thousand two hundred from Monday.",
+        "[kind, brisk, looking away] You wrote <emphasis>very</emphasis> well about bread. [clears his throat] You're on six thousand two <emphasis>hundred</emphasis> from Monday."
+      ],
+      [
+        "Usher",
+        "Ambrose Vell? You’ve been referred.",
+        "[apologetic, soft, official] Ambrose <emphasis>Vell?</emphasis> You've been... <emphasis>referred.</emphasis>"
+      ],
+      [
+        "Ambrose",
+        "Referred to what?",
+        "[baffled, quick, half laughing] Referred to <emphasis>what?</emphasis>"
+      ],
+      [
+        "Usher",
+        "It doesn’t say. It’s just the one word. It’s got a stamp.",
+        "[embarrassed, helpful, quick] It doesn't <emphasis>say.</emphasis> It's just the one word. It's got a <emphasis>stamp.</emphasis>"
+      ],
+      [
+        "Usher",
+        "I expect it’s nothing. If you’d like to get your coat.",
+        "[soothing, not meeting his eyes] I expect it's <emphasis>nothing.</emphasis> If you'd like to get your <emphasis>coat.</emphasis>"
+      ],
+      [
+        "Quill",
+        "I’ll keep your desk warm.",
+        "[too bright, too quick, his voice cracking] I'll keep your <emphasis>desk</emphasis> warm."
+      ],
+      [
+        "Hangman",
+        "Mind the step. It’s the last bit that moves.",
+        "[gentle, considerate, like a man showing somebody round a house] Mind the <emphasis>step.</emphasis> It's the last bit that <emphasis>moves.</emphasis>"
+      ],
+      [
+        "Usher",
+        "Any last words? It’s only that there’s a box for them.",
+        "[mortified, holding a form, quick] Any last <emphasis>words?</emphasis> It's only that there's a <emphasis>box</emphasis> for them."
+      ],
+      [
+        "Ambrose",
+        "I wrote about a queue.",
+        "[bewildered, short of breath, to a crowd] I wrote about a <emphasis>queue.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "Excuse me. Sorry. Excuse me.",
+        "[timid, hurrying, squeezing through a crowd] <emphasis>Excuse</emphasis> me. Sorry! Excuse me."
+      ]
+    ]
+  },
+  "room": {
+    "scene": "Room 12, a small airless office where letters, photographs and newspapers have words blacked out. The window has been painted shut from the inside.",
+    "who": {},
+    "lines": [
+      [
+        "Miss Pardoe",
+        "Good morning. There’s only the one rule today.",
+        "[crisp, sweet, confiding] Good <emphasis>morning.</emphasis> There's only the <emphasis>one</emphasis> rule today."
+      ],
+      [
+        "Passer-by",
+        "Elbows.",
+        "[timid, reading it off a card, baffled] <emphasis>Elbows?</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "Somebody wrote in.",
+        "[quick, hushed, very serious about it] Somebody <emphasis>wrote</emphasis> in."
+      ],
+      [
+        "Miss Pardoe",
+        "There’s still elbows on that.",
+        "[quick, gently scolding] There's <emphasis>still</emphasis> elbows on that."
+      ],
+      [
+        "Miss Pardoe",
+        "There’s an elbow.",
+        "[quick, hushed, scandalised] <emphasis>There's</emphasis> an elbow!"
+      ],
+      [
+        "Miss Pardoe",
+        "There. You’d never know they’d been to the river.",
+        "[pleased, brisk, proud of the work] <emphasis>There.</emphasis> You'd never <emphasis>know</emphasis> they'd been to the river."
+      ],
+      [
+        "Miss Pardoe",
+        "Weather, food and feelings. It’s so the enemy don’t find out we’ve got any.",
+        "[brisk, reading a list, then confiding] Weather, food and <emphasis>feelings.</emphasis> It's so the <emphasis>enemy</emphasis> don't find out we've got any."
+      ],
+      [
+        "Miss Pardoe",
+        "He’s still got a feeling.",
+        "[quick, tutting, fond] Ooh. He's <emphasis>still</emphasis> got a feeling."
+      ],
+      [
+        "Miss Pardoe",
+        "Dear Mum. Please send trousers.",
+        "[reading a letter aloud, prim, touched] Dear <emphasis>Mum.</emphasis> Please send... <emphasis>trousers.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "Well, he sounds cheerful.",
+        "[bright, satisfied, folding the letter] <emphasis>Well!</emphasis> He sounds <emphasis>cheerful.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "That’s the front page. It goes at eight. He’s only underlined the one word.",
+        "[brisk, hurried, impressed] That's the <emphasis>front</emphasis> page. It goes at <emphasis>eight.</emphasis> He's only underlined the <emphasis>one</emphasis> word."
+      ],
+      [
+        "Miss Pardoe",
+        "It’s that one. With the line.",
+        "[quick, helpful, pointing] It's <emphasis>that</emphasis> one. With the <emphasis>line.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "What was it?",
+        "[whispering, dying to know] What <emphasis>was</emphasis> it?"
+      ],
+      [
+        "Passer-by",
+        "I’m not supposed to say.",
+        "[nervous, quick, apologetic] I'm not... <emphasis>supposed</emphasis> to say."
+      ],
+      [
+        "Miss Pardoe",
+        "That’ll be the front page.",
+        "[calm, listening to a crowd far away] <emphasis>That'll</emphasis> be the front page."
+      ],
+      [
+        "Miss Pardoe",
+        "They’ll have wondered what the word was. They’ve all gone to find out.",
+        "[calm, interested, looking towards a window] They'll have <emphasis>wondered</emphasis> what the word was. They've all gone to find <emphasis>out.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "They’ve asked who wrote it. They haven’t asked who’d been over it.",
+        "[hushed, conspiratorial, quick] They've asked who <emphasis>wrote</emphasis> it. They haven't asked who'd been <emphasis>over</emphasis> it."
+      ],
+      [
+        "Passer-by",
+        "Do they know about us?",
+        "[whispering, frightened, quick] Do they <emphasis>know</emphasis> about us?"
+      ],
+      [
+        "Miss Pardoe",
+        "You took us out in March.",
+        "[soothing, matter-of-fact] You took us <emphasis>out,</emphasis> dear. In <emphasis>March.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "It’s only the ink. It’s got something in it to keep it black.",
+        "[soothing, a cough in her throat] [coughs] It's only the <emphasis>ink.</emphasis> It's got something in it. To keep it <emphasis>black.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "Could we open the window?",
+        "[short of breath, polite, hopeful] Could we open the <emphasis>window?</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "You’d want Form 11(b).",
+        "[quick, regretful, professional] Ah. You'd want Form <emphasis>eleven B.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "You’ve not seen it, have you? They’ll want to know who told you.",
+        "[suspicious, quick, lowering her voice] You've not <emphasis>seen</emphasis> it, have you? They'll want to know who <emphasis>told</emphasis> you."
+      ],
+      [
+        "Miss Pardoe",
+        "You can’t put that. That’s true. I’ll put other.",
+        "[shocked, hushed, quick] You can't put <emphasis>that!</emphasis> That's <emphasis>true.</emphasis> I'll put, <emphasis>other.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "Air. They won’t like that. It’s a bit of a statement.",
+        "[sucking her teeth, doubtful, quick] <emphasis>Air.</emphasis> They won't like that. It's a bit of a <emphasis>statement.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "It’ll be back by four.",
+        "[bright, brisk, sure of it] It'll be back by <emphasis>four.</emphasis>"
+      ],
+      [
+        "First man",
+        "Afternoon. This wants passing.",
+        "[out of breath, flat, putting down something heavy] <emphasis>Afternoon.</emphasis> This wants <emphasis>passing.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "What is it?",
+        "[wary, quick] What <emphasis>is</emphasis> it?"
+      ],
+      [
+        "First man",
+        "It says.",
+        "[flat, uneasy, not looking at it] It <emphasis>says.</emphasis>"
+      ],
+      [
+        "Second man",
+        "It’s been through four countries, that. There’ve been two wars about it.",
+        "[thrilled, gossiping, quick] It's been through <emphasis>four</emphasis> countries, that. There've been <emphasis>two wars</emphasis> about it!"
+      ],
+      [
+        "Passer-by",
+        "Has anybody looked?",
+        "[whispering, tempted, quick] Has anybody <emphasis>looked?</emphasis>"
+      ],
+      [
+        "First man",
+        "I’ve got a family.",
+        "[grave, offended, low] I've got a <emphasis>family.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "Nobody’s to look at it. Nor you.",
+        "[firm, crisp, reading a new rule] <emphasis>Nobody's</emphasis> to look at it. Nor <emphasis>you.</emphasis>"
+      ],
+      [
+        "First man",
+        "That’s better. Nobody’ll want it now.",
+        "[relieved, a big breath out] [sighs] That's <emphasis>better.</emphasis> Nobody'll <emphasis>want</emphasis> it now."
+      ],
+      [
+        "Second man",
+        "There’s a queue for it!",
+        "[calling back from a corridor, amazed, delighted] There's a <emphasis>queue</emphasis> for it!"
+      ],
+      [
+        "Miss Pardoe",
+        "It’s stuck.",
+        "[straining, peering up a pipe, quick] It's <emphasis>stuck.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "I can see it. It’s green. It’s been approved.",
+        "[excited, straining to see, quick] I can <emphasis>see</emphasis> it! It's green. It's been <emphasis>approved!</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "Well, pull it out.",
+        "[short of breath, desperate, quick] Well, <emphasis>pull</emphasis> it out!"
+      ],
+      [
+        "Miss Pardoe",
+        "There’s something in front of it.",
+        "[straining, puzzled, quick] There's something in <emphasis>front</emphasis> of it."
+      ],
+      [
+        "Miss Pardoe",
+        "It’s trousers.",
+        "[flat, astonished] It's... <emphasis>trousers.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "Whose trousers?",
+        "[baffled, faint, quick] <emphasis>Whose</emphasis> trousers?"
+      ],
+      [
+        "Miss Pardoe",
+        "It says, from Mum.",
+        "[reading a label, softly, touched] It says... <soft>from Mum.</soft>"
+      ],
+      [
+        "Passer-by",
+        "We could just open the window.",
+        "[gasping, pleading, quick] We could just <emphasis>open</emphasis> the window."
+      ],
+      [
+        "Miss Pardoe",
+        "We haven’t got the form.",
+        "[patient, regretful, quick] We haven't got the <emphasis>form.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "It’s been approved.",
+        "[pleading, close to tears, quick] It's been <emphasis>approved!</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "We haven’t got it, though.",
+        "[kind, immovable] We haven't <emphasis>got</emphasis> it, though."
+      ],
+      [
+        "Miss Pardoe",
+        "Are you all right? You’ve gone a funny colour.",
+        "[concerned, motherly, quick] Are you all <emphasis>right?</emphasis> You've gone a funny <emphasis>colour.</emphasis>"
+      ],
+      [
+        "Passer-by",
+        "What colour?",
+        "[woozy, faint] What... <emphasis>colour?</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "I’m not supposed to say.",
+        "[hushed, prim, sorry] I'm not <emphasis>supposed</emphasis> to say."
+      ],
+      [
+        "Miss Pardoe",
+        "They say no mouths.",
+        "[on the telephone, brisk, repeating an order] They say no <emphasis>mouths.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "No windows.",
+        "[on the telephone, brisk, repeating an order] No <emphasis>windows.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "No lamps.",
+        "[on the telephone, brisk, faster, repeating an order] No <emphasis>lamps.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "Nor eyes.",
+        "[on the telephone, surprised, quick] Nor <emphasis>eyes.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "No doors.",
+        "[on the telephone, alarmed, quick] No <emphasis>doors.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "No pictures.",
+        "[on the telephone, frightened, quick] No <emphasis>pictures.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "No clocks.",
+        "[on the telephone, frightened, very quick] No <emphasis>clocks!</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "And there’s to be no censor.",
+        "[slowly, very quiet, sorry for him] And there's to be... <soft>no censor.</soft>"
+      ],
+      [
+        "Passer-by",
+        "Who says?",
+        "[barely any breath left, frightened] Who... <emphasis>says?</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "They won’t say.",
+        "[gentle, quiet, final] They won't <emphasis>say.</emphasis>"
+      ],
+      [
+        "Miss Pardoe",
+        "You’ve missed a bit.",
+        "[kind, bright, from very far away] You've <emphasis>missed</emphasis> a bit."
+      ]
+    ]
+  },
+  "kitchen": {
+    "scene": "A kitchen, forty years of afternoons. A mother fills in a form about her dead son. The post keeps coming.",
+    "who": {},
+    "lines": [
+      [
+        "Postman",
+        "Only the one today, Mrs Halloran.",
+        "[friendly, puffed, through a door, sorry about it] Only the <emphasis>one</emphasis> today, Mrs Halloran."
+      ],
+      [
+        "Maud",
+        "Ansel Halloran. Two Ls.",
+        "[writing it down, flat, careful, a catch in it] Ansel... <emphasis>Halloran.</emphasis> <soft>Two Ls.</soft>"
+      ],
+      [
+        "Postman",
+        "Same again, Mrs Halloran.",
+        "[friendly, older, puffed, awkward] <emphasis>Same</emphasis> again, Mrs Halloran."
+      ],
+      [
+        "Maud",
+        "He only asked for trousers.",
+        "[quiet, baffled, close to laughing, close to tears] He only asked for <emphasis>trousers.</emphasis>"
+      ],
+      [
+        "Maud",
+        "He was six foot. It’s not much of a box.",
+        "[dry, sizing it up, hurt underneath] He was six <emphasis>foot.</emphasis> It's not much of a <emphasis>box.</emphasis>"
+      ],
+      [
+        "Postman",
+        "It says final on the front. They all say final.",
+        "[weary, kind, wheezing] It says <emphasis>final</emphasis> on the front. [sighs] They <emphasis>all</emphasis> say final."
+      ],
+      [
+        "Maud",
+        "He’d lose a boot, would Ansel.",
+        "[fond, a small laugh, shaking her head] [small laugh] He'd <emphasis>lose</emphasis> a boot, would Ansel."
+      ],
+      [
+        "Maud",
+        "Go on, then.",
+        "[flat, stubborn, picking up the pen again] Go <emphasis>on,</emphasis> then."
+      ],
+      [
+        "Young postman",
+        "Mrs Halloran? My dad used to bring you these.",
+        "[bright, shy, careful] Mrs Halloran? My <emphasis>dad</emphasis> used to bring you these."
+      ],
+      [
+        "Old Maud",
+        "There he is. Looking the wrong way. He always did.",
+        "[delighted, tender, breathy] <emphasis>There</emphasis> he is. Looking the <emphasis>wrong</emphasis> way. He <emphasis>always</emphasis> did."
+      ],
+      [
+        "Old Maud",
+        "That’s only mud. That’s nobody. That’s only mud.",
+        "[confused, searching, then small and sad] That's only <emphasis>mud.</emphasis> That's <emphasis>nobody.</emphasis> [sighs] That's only... mud."
+      ],
+      [
+        "Young postman",
+        "Heavy, this one. I hope it’s good news.",
+        "[puffed, hopeful, kind] <emphasis>Heavy,</emphasis> this one! I hope it's <emphasis>good</emphasis> news."
+      ],
+      [
+        "Old Maud",
+        "I never wrote anything.",
+        "[innocent, sly, caught out] I never <emphasis>wrote</emphasis> anything."
+      ],
+      [
+        "Old Maud",
+        "There. That’s me.",
+        "[satisfied, barely any breath, done at last] <emphasis>There.</emphasis> <soft>That's me.</soft>"
+      ],
+      [
+        "Old Maud",
+        "Try them on.",
+        "[whispering, overjoyed, tender] <emphasis>Try</emphasis> them on."
+      ],
+      [
+        "Ansel",
+        "Are those for me?",
+        "[soft, hopeful, like a boy on his birthday] Are those for <emphasis>me?</emphasis>"
+      ]
+    ]
+  },
+  "hall": {
+    "scene": "A tax hall with four hundred desks and one lamp each, nearly midnight. Later, an archive in the cellar, on fire, and a door that somebody is holding shut.",
+    "who": {},
+    "lines": [
+      [
+        "Mr Ledger",
+        "Eighty before midnight. You’re on seventy-two.",
+        "[dry, quiet, checking a pocket book] <emphasis>Eighty</emphasis> before midnight. You're on... <emphasis>seventy-two.</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "Rule two’s in. They’ve found out about the dead.",
+        "[quick, lowering his voice, a bit thrilled] Rule <emphasis>two's</emphasis> in. They've found out about the <emphasis>dead.</emphasis>"
+      ],
+      [
+        "Wilf",
+        "Where do they go?",
+        "[mild, casual, stamping] Where do they <emphasis>go?</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "Where do what go?",
+        "[pleasant, puzzled] Where do <emphasis>what</emphasis> go?"
+      ],
+      [
+        "Wilf",
+        "The red ones.",
+        "[careful, quiet] The <emphasis>red</emphasis> ones."
+      ],
+      [
+        "Mr Ledger",
+        "In the tube.",
+        "[pleasant, final, end of the matter] In the <emphasis>tube.</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "Rule three.",
+        "[quick, setting down a card] Rule <emphasis>three.</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "And four. Don’t ask me about four.",
+        "[quick, uneasy, setting down a card] And <emphasis>four.</emphasis> Don't ask me about <emphasis>four.</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "This one’s come back. Rope, a gift, four metres. That’s rule four.",
+        "[patient, reading, a cough] This one's come <emphasis>back.</emphasis> Rope, a gift, four <emphasis>metres.</emphasis> That's rule four."
+      ],
+      [
+        "Mr Ledger",
+        "You’ve got to refer it. It’s just a word.",
+        "[soothing, soft, coaxing] You've got to <emphasis>refer</emphasis> it. It's just a <emphasis>word.</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "The other one.",
+        "[patient, soft] The <emphasis>other</emphasis> one."
+      ],
+      [
+        "Mr Ledger",
+        "That’s eighty. You’ve a lovely wrist.",
+        "[warm, sincere admiration] <emphasis>That's</emphasis> eighty. You've a <emphasis>lovely</emphasis> wrist."
+      ],
+      [
+        "Wilf",
+        "What happens when it’s referred?",
+        "[hesitant, he has wanted to ask for years] What... <emphasis>happens?</emphasis> When it's referred?"
+      ],
+      [
+        "Mr Ledger",
+        "Somebody else decides.",
+        "[light, comfortable] Somebody <emphasis>else</emphasis> decides."
+      ],
+      [
+        "Wilf",
+        "Decides what?",
+        "[quiet, uneasy] Decides <emphasis>what?</emphasis>"
+      ],
+      [
+        "Mr Ledger",
+        "I’ve been here thirty-one years, and I’ve never been so rude as to ask.",
+        "[gently scandalised, dry, dignified] I've been here thirty-one <emphasis>years,</emphasis> and I've never been so <emphasis>rude</emphasis> as to ask."
+      ],
+      [
+        "Wilf",
+        "That can’t be right.",
+        "[murmuring, frowning, waking up] That can't be <emphasis>right.</emphasis>"
+      ],
+      [
+        "Wilf",
+        "Got you.",
+        "[whispering, delighted, the best moment of his life] <emphasis>Got</emphasis> you."
+      ],
+      [
+        "Lucian Ferrar",
+        "It’s only for a minute!",
+        "[calling out through a thick door, charming, embarrassed] It's only for a <emphasis>minute!</emphasis>"
+      ],
+      [
+        "Lucian Ferrar",
+        "I didn’t know there was anybody in there!",
+        "[calling out through a thick door, horrified, sorry] I didn't <emphasis>know</emphasis> there was anybody <emphasis>in</emphasis> there!"
+      ],
+      [
+        "Lucian Ferrar",
+        "I’m so sorry! It says nobody’s in there! It says so on the list!",
+        "[calling out through a thick door, pleading, close to tears] I'm so <emphasis>sorry!</emphasis> It says <emphasis>nobody's</emphasis> in there! It says so on the <emphasis>list!</emphasis>"
+      ],
+      [
+        "Lucian Ferrar",
+        "Please stop knocking.",
+        "[quiet, begging, right against the door, weeping] Please... stop <emphasis>knocking.</emphasis>"
+      ],
+      [
+        "Lucian Ferrar",
+        "It’s only for a minute.",
+        "[whispering, to himself, broken] It's only for a... <soft>minute.</soft>"
+      ]
+    ]
+  },
+  "road": {
+    "scene": "A rich man's music room at a quarter past ten at night, then a car in deep snow at three in the morning with the radio on, and a border post with one cold guard.",
+    "who": {},
+    "lines": [
+      [
+        "Telephone",
+        "They’ve pulled your file. One of the clerks. He’s gone down to Records with it.",
+        "[low, flat, unhurried, reading off a card, on a telephone] They've pulled your <emphasis>file.</emphasis> One of the clerks. He's gone down to <emphasis>Records</emphasis> with it."
+      ],
+      [
+        "Lucian Ferrar",
+        "At this hour? Is there anybody else in there?",
+        "[light, charming, suddenly very careful] At <emphasis>this</emphasis> hour? Is there... anybody <emphasis>else</emphasis> in there?"
+      ],
+      [
+        "Telephone",
+        "No. I’ve got the list here. It says there’s nobody in there at all.",
+        "[flat, a page turning, no interest at all] No. I've got the <emphasis>list</emphasis> here. It says there's <emphasis>nobody</emphasis> in there at <emphasis>all.</emphasis>"
+      ],
+      [
+        "Lucian Ferrar",
+        "But you just said—",
+        "[quick, puzzled, half a laugh, cut off] But you just <emphasis>said—</emphasis>"
+      ],
+      [
+        "Telephone",
+        "I’m only reading you the list.",
+        "[patient, flat, final] I'm only <emphasis>reading</emphasis> you the list."
+      ],
+      [
+        "Clock",
+        "…and it’s five to three. If you’re driving, well done. If you’re not, you will be.",
+        "[late night radio, cosy, gossipy, pleased] ...and it's five to <emphasis>three.</emphasis> If you're driving, <emphasis>well</emphasis> done. If you're <emphasis>not,</emphasis> <soft>you will be.</soft>"
+      ],
+      [
+        "Border guard",
+        "Evening. Anything to declare?",
+        "[cold, bored, sniffing] <emphasis>Evening.</emphasis> Anything to <emphasis>declare?</emphasis>"
+      ],
+      [
+        "Border guard",
+        "That’s what the last one said. Mind how you go. Your passenger looks heavy.",
+        "[dry, tired, a small sniff of amusement] That's what the <emphasis>last</emphasis> one said. Mind how you go. Your passenger looks... <emphasis>heavy.</emphasis>"
+      ],
+      [
+        "Border guard",
+        "Road Nine’s empty. It’s on the map.",
+        "[flat, bored, certain] Road Nine's <emphasis>empty.</emphasis> It's on the <emphasis>map.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Five past three. I had a man say to me once, “I’ll be quick.” And he was.",
+        "[late night radio, fond, gossipy, enjoying it] Five past <emphasis>three.</emphasis> I had a man say to me once, I'll be <emphasis>quick.</emphasis> And he <emphasis>was.</emphasis>"
+      ],
+      [
+        "Clock",
+        "And that’s ten past three.",
+        "[late night radio, soft, tender, almost kind] <soft>And that's ten past three.</soft>"
+      ]
+    ]
+  },
+  "under1": {
+    "scene": "A small round pane of glass floor in the dark, far below everything. An alarm clock with eyes sits on a table and talks to somebody who has just died for the third time.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "Hello. No, don’t get up. You can’t.",
+        "[warm, prim, delighted to have company] Hello. [quickly] No, <emphasis>don't</emphasis> get up. [cheerful] You can't."
+      ],
+      [
+        "Clock",
+        "Look up.",
+        "[quiet, showing somebody a secret] Look <emphasis>up.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s you. That’s you. And that one at the top, with the mud, that’s you as well.",
+        "[pointing them out one by one, amused] That's <emphasis>you.</emphasis> That's <emphasis>you.</emphasis> [squinting] And that one at the top, with the <emphasis>mud,</emphasis> that's you as well."
+      ],
+      [
+        "Clock",
+        "None of them has finished. People think dying is a moment. It’s not, it’s a place, and you’ve gone and fallen in it.",
+        "[gossipy, confiding] None of them has <emphasis>finished.</emphasis> [scoffs] People think dying is a <emphasis>moment.</emphasis> [tutting, almost kind] It's not, it's a <emphasis>place,</emphasis> and you've gone and fallen in it."
+      ],
+      [
+        "Clock",
+        "Inside every death there’s whoever did it. So that’s who you are next. And then somebody does that one. It goes down a very long way.",
+        "[explaining the rules, enjoying it] Inside every death there's whoever <emphasis>did</emphasis> it. [brisk] So that's who you are next. And then somebody does <emphasis>that</emphasis> one. [lower, slower, looking down] It goes down a <emphasis>very</emphasis> long way."
+      ],
+      [
+        "Clock",
+        "It’s still 5:41 up there. You’ve got about a second left. Down here that’s two hours, if you don’t dawdle.",
+        "[brisk, professional] It's still five forty-one up there. You've got about a <emphasis>second</emphasis> left. [breezy] Down here that's two hours, if you don't <emphasis>dawdle.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You get a question. Everyone gets one per death. Most people ask me what time it is.",
+        "[grand, as if announcing a prize] You get a <emphasis>question.</emphasis> Everyone gets one per death. [flat, tired of it] Most people ask me what <emphasis>time</emphasis> it is."
+      ],
+      [
+        "Clock",
+        "Right. The dead run the country. It’s in the constitution, page one. Nobody alive has ever read it. It’s yours till midnight.",
+        "[businesslike, clapping its hands] Right. The <emphasis>dead</emphasis> run the country. It's in the constitution, page one. [dry] Nobody alive has ever <emphasis>read</emphasis> it. [generous] It's yours till midnight."
+      ],
+      [
+        "Clock",
+        "Be careful what you build. You’ll be meeting it.",
+        "[suddenly quiet and serious] Be careful what you <emphasis>build.</emphasis> You'll be <emphasis>meeting</emphasis> it."
+      ]
+    ]
+  },
+  "under2": {
+    "scene": "The same table in the dark, seven deaths down. The clock is getting to know them.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "One minute to five. You got to the end of the form. Nobody’s ever got to the end of the form. I’d have given you the extra minute if I’d known it was you.",
+        "[impressed, fussing] One minute to five. You got to the <emphasis>end</emphasis> of the form. [scandalised] <emphasis>Nobody's</emphasis> ever got to the end of the form. [a little ashamed] I'd have given you the extra minute if I'd known it was <emphasis>you.</emphasis>"
+      ],
+      [
+        "Clock",
+        "The baker did the doctor. The writer did the baker. The brush did the writer, and some trousers did the brush. Nobody meant it, by the way. I always check. They were all at work.",
+        "[fast, counting them off like gossip] The baker did the <emphasis>doctor.</emphasis> The writer did the <emphasis>baker.</emphasis> The brush did the writer, and some <emphasis>trousers</emphasis> did the brush. [softer, honest] Nobody <emphasis>meant</emphasis> it, by the way. I always check. They were all at work."
+      ],
+      [
+        "Clock",
+        "Have you noticed you keep getting richer? It goes up as it goes down. I don’t know why. Follow the money. It’s the only thing in here that knows the way.",
+        "[conspiratorial, delighted] Have you noticed you keep getting <emphasis>richer?</emphasis> It goes up as it goes down. [shrugging] I don't know why. [confiding, low] Follow the <emphasis>money.</emphasis> It's the only thing in here that knows the way."
+      ],
+      [
+        "Clock",
+        "Off you go. There’s an abroad now. It’ll buy anything. That’s how you can tell they’re sad too.",
+        "[brisk, shooing] Off you go. There's an <emphasis>abroad</emphasis> now. It'll buy <emphasis>anything.</emphasis> [wistful] That's how you can tell they're sad too."
+      ]
+    ]
+  },
+  "under3": {
+    "scene": "The same table in the dark, a long way down. It is getting noisy above.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "That’s a lot of you having your last second at the same time. It’s getting quite loud up there.",
+        "[wincing, looking up] That's a <emphasis>lot</emphasis> of you having your last second at the same time. [complaining like a neighbour] It's getting quite <emphasis>loud</emphasis> up there."
+      ],
+      [
+        "Clock",
+        "The one on the end’s got a medal for bravery. He wasn’t there. He was very brave about not being there.",
+        "[gossipy, arch] The one on the end's got a <emphasis>medal</emphasis> for bravery. [dry] He wasn't <emphasis>there.</emphasis> He was very brave about <emphasis>not</emphasis> being there."
+      ],
+      [
+        "Clock",
+        "I’m supposed to offer you a meaning at this point. There’s a man comes round with them. I can do you the time.",
+        "[reading from a card, bored] I'm supposed to offer you a <emphasis>meaning</emphasis> at this point. [apologetic] There's a man comes round with them. [hopeful] I can do you the <emphasis>time.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’ve got a war on now. It needs shells. You know where they’re made. You know who makes them.",
+        "[matter of fact] You've got a <emphasis>war</emphasis> on now. It needs shells. [slower, quieter] You know where they're <emphasis>made.</emphasis> You know <emphasis>who</emphasis> makes them."
+      ]
+    ]
+  },
+  "asked": {
+    "scene": "The clock answers the one question a dead person gets to ask.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "There’s no why. There’s a who, and it’s always somebody having a normal day. Sorry. I know you wanted a why. Everyone does. I’ve got a drawer of them.",
+        "[gentle, blunt] There's no <emphasis>why.</emphasis> There's a <emphasis>who,</emphasis> and it's always somebody having a normal day. [small sigh] Sorry. I know you wanted a why. Everyone does. [brightening] I've got a <emphasis>drawer</emphasis> of them."
+      ],
+      [
+        "Clock",
+        "I’m a clock. You’re whoever’s next. Of the two of us I’ve got the better pension.",
+        "[crisp, proud] I'm a <emphasis>clock.</emphasis> You're whoever's <emphasis>next.</emphasis> [smug] Of the two of us I've got the better pension."
+      ],
+      [
+        "Clock",
+        "This is after. Look around. It’s mostly filing.",
+        "[breezy, showing somebody round] <emphasis>This</emphasis> is after. Look around. [flat] It's mostly <emphasis>filing.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There’s one way to stop it and you walked straight past it in the first five minutes. Don’t worry. Everyone does. It looks like a man with a clock.",
+        "[teasing] There's <emphasis>one</emphasis> way to stop it and you walked straight past it in the first five minutes. [kind] Don't worry. Everyone does. [quiet, meaning it] It looks like a man with a <emphasis>clock.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Honestly? I don’t know. I’m round. I only ever come back to the same place.",
+        "[caught out, frank] <emphasis>Honestly?</emphasis> I don't know. I'm <emphasis>round.</emphasis> [wistful] I only ever come back to the same place."
+      ],
+      [
+        "Clock",
+        "Good question. The last one asked me if it hurt. I said which time.",
+        "[approving] <emphasis>Good</emphasis> question. The last one asked me if it <emphasis>hurt.</emphasis> [dry, quick] I said <emphasis>which</emphasis> time."
+      ],
+      [
+        "Clock",
+        "I could tell you, but you’d only be somebody else by the time you understood it.",
+        "[sly, amused] I <emphasis>could</emphasis> tell you, but you'd only be somebody <emphasis>else</emphasis> by the time you understood it."
+      ],
+      [
+        "Clock",
+        "It’s twenty to six and a bit. It’s the bit you’re in.",
+        "[automatic, professional] It's twenty to six and a <emphasis>bit.</emphasis> [softly, after a moment] It's the bit <emphasis>you're</emphasis> in."
+      ],
+      [
+        "Clock",
+        "Suit yourself. They all wish they had, about now.",
+        "[huffy, light] Suit <emphasis>yourself.</emphasis> They all wish they had, about <emphasis>now.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There’s one way to stop it and you walked straight past it in the first five minutes. Don’t worry. Everyone does.",
+        "[teasing] There's <emphasis>one</emphasis> way to stop it and you walked straight past it in the first five minutes. [kind] Don't worry. Everyone does."
+      ]
+    ]
+  },
+  "table": {
+    "scene": "Midnight. A chessboard over black water, with people under sheets for pieces. The clock is the opponent and pretends it is only a hobby.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "Oh, this? It’s just something I do to pass me. Sit down.",
+        "[caught at something, pleased] Oh, <emphasis>this?</emphasis> It's just something I do to pass <emphasis>me.</emphasis> [hospitable] Sit down."
+      ],
+      [
+        "Clock",
+        "Those are your people. Those are mine. One move a midnight, and you can move six ways: across, along, down, back, beside and within.",
+        "[brisk, explaining the rules] Those are <emphasis>your</emphasis> people. Those are <emphasis>mine.</emphasis> One move a midnight, and you can move six ways: [counting them off] across, along, down, back, beside [relishing it] and <emphasis>within.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Back is back in time. I’d be careful with that one. I live there.",
+        "[lightly] Back is back in <emphasis>time.</emphasis> [lower, a warning] I'd be careful with that one. I <emphasis>live</emphasis> there."
+      ],
+      [
+        "Clock",
+        "Take your time. I’ve got all of it.",
+        "[smooth, smug] Take your time. I've got <emphasis>all</emphasis> of it."
+      ],
+      [
+        "Clock",
+        "I move. You die. It’s a good arrangement for one of us.",
+        "[pleasant, businesslike] I move. You <emphasis>die.</emphasis> [amused] It's a good arrangement for <emphasis>one</emphasis> of us."
+      ],
+      [
+        "Clock",
+        "You know he’s got a mother. The one you just moved.",
+        "[casual, twisting the knife] You know he's got a <emphasis>mother.</emphasis> The one you just moved."
+      ],
+      [
+        "Clock",
+        "Nobody ever beats me. They just stop looking at me.",
+        "[proud, then a little lonely] Nobody ever <emphasis>beats</emphasis> me. [quieter] They just stop <emphasis>looking</emphasis> at me."
+      ],
+      [
+        "Clock",
+        "Bold. Pointless, but the lighting’s nice.",
+        "[judging a painting] <emphasis>Bold.</emphasis> [sniffs] Pointless, but the <emphasis>lighting's</emphasis> nice."
+      ],
+      [
+        "Clock",
+        "You keep going back to that night like it owes you money.",
+        "[needling, amused] You keep going <emphasis>back</emphasis> to that night like it owes you <emphasis>money.</emphasis>"
+      ],
+      [
+        "Clock",
+        "In another world you’re winning. I checked. They’re insufferable.",
+        "[gossipy, fast] In another world you're <emphasis>winning.</emphasis> I checked. [shudders] They're <emphasis>insufferable.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I’d tell you what’s under that sheet but you’d only make it weird.",
+        "[teasing, singsong] I'd <emphasis>tell</emphasis> you what's under that sheet but you'd only make it <emphasis>weird.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Ooh. That was somebody’s Tuesday.",
+        "[sucks its teeth, enjoying it] <emphasis>Ooh.</emphasis> That was somebody's <emphasis>Tuesday.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That one was called something. It’ll come to me.",
+        "[distracted, trying to remember] That one was called <emphasis>something.</emphasis> [giving up cheerfully] It'll come to me."
+      ],
+      [
+        "Clock",
+        "Oh. I liked him.",
+        "[small, honestly hurt] Oh. I <emphasis>liked</emphasis> him."
+      ],
+      [
+        "Clock",
+        "You do know they’re the same people as yours. I just do them in black.",
+        "[patient, as if to a child] You <emphasis>do</emphasis> know they're the same people as yours. [breezy] I just do them in <emphasis>black.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Both of them. That’s what I call being on time.",
+        "[delighted] <emphasis>Both</emphasis> of them. That's what I call being on <emphasis>time.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Down he goes. They will keep putting that there.",
+        "[watching somebody fall, tutting] <emphasis>Down</emphasis> he goes. [weary] They <emphasis>will</emphasis> keep putting that there."
+      ],
+      [
+        "Clock",
+        "You’ve gone back. Everybody goes back. There’s a second lot of you now, and they’re not even tired yet.",
+        "[mock surprise] You've gone <emphasis>back.</emphasis> Everybody goes back. [darkly amused] There's a second <emphasis>lot</emphasis> of you now, and they're not even <emphasis>tired</emphasis> yet."
+      ],
+      [
+        "Clock",
+        "That’s another world you’ve left running. Who’s paying for that?",
+        "[fussy landlord] That's <emphasis>another</emphasis> world you've left running. Who's <emphasis>paying</emphasis> for that?"
+      ],
+      [
+        "Clock",
+        "I’ve just popped back to Tuesday. Don’t wait up.",
+        "[breezy, already leaving] I've just popped back to <emphasis>Tuesday.</emphasis> Don't wait up."
+      ],
+      [
+        "Clock",
+        "Nothing. Bold. That’s what the ones in the ground do.",
+        "[unimpressed] <emphasis>Nothing.</emphasis> Bold. [dry] That's what the ones in the <emphasis>ground</emphasis> do."
+      ],
+      [
+        "Clock",
+        "I saw that. I didn’t, but I’d like you to think I did.",
+        "[stern] I <emphasis>saw</emphasis> that. [dropping it, frank] I didn't, but I'd <emphasis>like</emphasis> you to think I did."
+      ],
+      [
+        "Clock",
+        "That’s that one over. Don’t get up, you’re still in the others.",
+        "[closing a file] That's <emphasis>that</emphasis> one over. [kindly] Don't get up, you're still in the <emphasis>others.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’ve got my last minute. Keep it. I’ve got another.",
+        "[shocked, breathless] You've got my last <emphasis>minute.</emphasis> [recovering, airy] <emphasis>Keep</emphasis> it. I've got another."
+      ],
+      [
+        "Clock",
+        "Whoever shuts their eyes first. That’s all it’s ever been.",
+        "[hushed, close, very serious] Whoever shuts their eyes <emphasis>first.</emphasis> That's all it's <emphasis>ever</emphasis> been."
+      ],
+      [
+        "Clock",
+        "Still open. Look at you.",
+        "[quiet, impressed] Still <emphasis>open.</emphasis> [tender] Look at you."
+      ],
+      [
+        "Clock",
+        "There we are. Shh.",
+        "[very soft, putting a child to bed] <soft>There we are. Shh.</soft>"
+      ],
+      [
+        "Clock",
+        "All of you at once. For a second there was nobody in charge anywhere. It was lovely.",
+        "[astonished] <emphasis>All</emphasis> of you at once. For a second there was nobody in charge <emphasis>anywhere.</emphasis> [dreamy sigh] It was <emphasis>lovely.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Which one do you want to be in? The others carry on without you. They’re quite good at it.",
+        "[a waiter with a menu] <emphasis>Which</emphasis> one do you want to be in? [confiding] The others carry on without you. They're quite <emphasis>good</emphasis> at it."
+      ],
+      [
+        "Clock",
+        "One each, so far. I’m not counting. I’m a clock, I’m always counting.",
+        "[airy] One each, so far. I'm not <emphasis>counting.</emphasis> [admitting it] I'm a <emphasis>clock,</emphasis> I'm always counting."
+      ]
+    ]
+  },
+  "sand": {
+    "scene": "A dugout behind the lines at three in the morning. The whole front stands on a sand table under one hanging lamp, to scale, and two officers push it about for a colonel who is very tired. Guns, far away.",
+    "who": {},
+    "lines": [
+      [
+        "Lieutenant Pike",
+        "There’s something on Road Nine, sir. It’s got its lights on.",
+        "[quick, bright, slightly worried, leaning in] There's <emphasis>something</emphasis> on Road Nine, sir. It's got its <emphasis>lights</emphasis> on."
+      ],
+      [
+        "Major Fell",
+        "What does the map say?",
+        "[lazy, bored, not looking up] What does the <emphasis>map</emphasis> say?"
+      ],
+      [
+        "Lieutenant Pike",
+        "The map says Road Nine is empty.",
+        "[exact, dutiful, reading it off] The map says Road Nine is... <emphasis>empty.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "Well, then it’s not there. We can shell it.",
+        "[cheerful, relieved, as if that settles it] Well, <emphasis>then</emphasis> it's not there. <emphasis>We</emphasis> can shell it."
+      ],
+      [
+        "Lieutenant Pike",
+        "It’s still going, sir.",
+        "[apologetic, wincing, polite] It's... still <emphasis>going,</emphasis> sir."
+      ],
+      [
+        "Lieutenant Pike",
+        "It’s stopped, sir.",
+        "[quiet, hushed, a bit shaken] It's <emphasis>stopped,</emphasis> sir."
+      ],
+      [
+        "Major Fell",
+        "There you are. Empty.",
+        "[satisfied, smug, warm] There you <emphasis>are.</emphasis> [chuckles] <emphasis>Empty.</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "They’re coming over, sir. All of them, I think.",
+        "[urgent, breathless, trying to stay polite] They're <emphasis>coming over,</emphasis> sir! <emphasis>All</emphasis> of them, I think."
+      ],
+      [
+        "Major Fell",
+        "The Third are asleep, sir. They’re doing it standing up.",
+        "[mildly scandalised, almost admiring] The Third are <emphasis>asleep,</emphasis> sir. They're doing it <emphasis>standing up.</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "Works Four are asking if they can open the gates, sir. I’ve told them you’re busy.",
+        "[hurried, proud of his tact] Works Four are asking if they can open the <emphasis>gates,</emphasis> sir. <fast>I've told them you're <emphasis>busy.</emphasis></fast>"
+      ],
+      [
+        "Major Fell",
+        "Move that one a bit to the left. No, I just think it looks nicer.",
+        "[dreamy, fussy, like a man hanging a picture] Move <emphasis>that</emphasis> one... a bit to the left. No, I just think it looks <emphasis>nicer.</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "That’s the First gone, sir. They’d only just got there.",
+        "[breathless, sorry for them] That's the <emphasis>First</emphasis> gone, sir. They'd only <emphasis>just</emphasis> got there."
+      ],
+      [
+        "Lieutenant Pike",
+        "The Second’s stopped answering, sir. So has the man who was asking.",
+        "[uneasy, slowing down as he hears himself] The Second's stopped <emphasis>answering,</emphasis> sir. So has the man who was... <emphasis>asking.</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "That’s the Third, sir. They didn’t wake up. That’s something.",
+        "[gentle, sad, trying to be kind about it] That's the <emphasis>Third,</emphasis> sir. [sighs] They didn't wake up. <soft>That's something.</soft>"
+      ],
+      [
+        "Lieutenant Pike",
+        "The Fourth’s gone, sir. There was a cook in it.",
+        "[upset, blurting it out] The <emphasis>Fourth's</emphasis> gone, sir! There was a <emphasis>cook</emphasis> in it."
+      ],
+      [
+        "Lieutenant Pike",
+        "That was the Fifth, sir. There isn’t a Sixth. I’ve looked.",
+        "[hollow, frightened, very polite] That was the <emphasis>Fifth,</emphasis> sir. There isn't a <emphasis>Sixth.</emphasis> <whisper>I've looked.</whisper>"
+      ],
+      [
+        "Lieutenant Pike",
+        "They’re in the yard at Works Four, sir. They’re wiping their feet.",
+        "[alarmed, then baffled] They're in the <emphasis>yard</emphasis> at Works Four, sir! They're... wiping their <emphasis>feet.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "That was one of ours, sir. They were very brave about it.",
+        "[tactful, clearing his throat, delicate] [clears throat] That was one of <emphasis>ours,</emphasis> sir. They were <emphasis>very</emphasis> brave about it."
+      ],
+      [
+        "Lieutenant Pike",
+        "That’s it, sir. They’ve stopped. There’s none of them left.",
+        "[breathing out, relief going flat halfway] [sighs] That's <emphasis>it,</emphasis> sir. They've stopped. There's... none of them <emphasis>left.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "How many was that?",
+        "[casual, stifling a yawn] How many <emphasis>was</emphasis> that?"
+      ],
+      [
+        "Lieutenant Pike",
+        "Eleven hundred. Give or take the one.",
+        "[reading a total, small and flat] Eleven <emphasis>hundred.</emphasis> Give or take... the <emphasis>one.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "What one?",
+        "[puzzled, a little annoyed] What <emphasis>one?</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "He’s come out of the works, sir. He’s standing in the yard.",
+        "[hushed, bending close to look, fascinated] He's come <emphasis>out</emphasis> of the works, sir. He's standing in the <emphasis>yard.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "What’s he doing?",
+        "[idly curious] What's he <emphasis>doing?</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "Nothing. He’s looking at his hands.",
+        "[soft, almost tender] Nothing. He's looking at his <emphasis>hands.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "What’s he got on?",
+        "[squinting, disapproving] What's he got <emphasis>on?</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "Underwear, sir. Red.",
+        "[embarrassed, very correct] <emphasis>Underwear,</emphasis> sir. ... <emphasis>Red.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "Well, we can’t have him just standing there like that. Put something on him.",
+        "[prim, scandalised, good-natured] Well, we can't have him just <emphasis>standing</emphasis> there like that! Put something <emphasis>on</emphasis> him."
+      ],
+      [
+        "Lieutenant Pike",
+        "There’s one here somebody’s drawn a face on.",
+        "[amused in spite of himself, tired] There's one here somebody's drawn a <emphasis>face</emphasis> on."
+      ],
+      [
+        "Major Fell",
+        "I’ll do it, sir. You’re tired.",
+        "[kindly, gentle, like a nurse] <emphasis>I'll</emphasis> do it, sir. You're <emphasis>tired.</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "His boot’s still there, sir.",
+        "[quiet, shaken, very small] His <emphasis>boot's</emphasis> still there, sir."
+      ],
+      [
+        "Major Fell",
+        "Just the one?",
+        "[mild, mildly interested] Just the <emphasis>one?</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "Breakfast?",
+        "[bright, warm, rubbing his hands] <emphasis>Breakfast?</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "This came for you, sir. It’s a sample. They’d like to know what you think.",
+        "[brisk, bright, putting down a parcel] This came for <emphasis>you,</emphasis> sir. It's a <emphasis>sample.</emphasis> They'd like to know what you <emphasis>think.</emphasis>"
+      ],
+      [
+        "Major Fell",
+        "What’s it do?",
+        "[delighted, childlike] What's it <emphasis>do?</emphasis>"
+      ],
+      [
+        "Lieutenant Pike",
+        "There’s a card. “Do not lean over it.”",
+        "[reading a card aloud, careful, doubtful] There's a card. Do not... <emphasis>lean</emphasis> over it."
+      ],
+      [
+        "Major Fell",
+        "Lean over it and see.",
+        "[encouraging, chuckling, eager] [chuckles] <emphasis>Lean</emphasis> over it and see."
+      ],
+      [
+        "Lieutenant Pike",
+        "He’s crushed the Second, sir. Shall I put them back?",
+        "[appalled, whispering, still very polite] <whisper>He's crushed the <emphasis>Second,</emphasis> sir. Shall I... put them <emphasis>back?</emphasis></whisper>"
+      ],
+      [
+        "Major Fell",
+        "Leave them. It’s what he would have wanted. What time is it?",
+        "[solemn for a moment, then losing interest] <emphasis>Leave</emphasis> them. It's what he would have <emphasis>wanted.</emphasis> [sighs] What time is it?"
+      ],
+      [
+        "Lieutenant Pike",
+        "Twenty past six.",
+        "[flat, distant, dazed] Twenty past <emphasis>six.</emphasis>"
+      ]
+    ]
+  },
+  "pitch": {
+    "scene": "A long dark boardroom at twenty past one: three investors at the far end of a nine metre table, one of them dead since before lunch, and an inventor with a machine that hums. Later, a gantry over a roaring press hall and a photographer.",
+    "who": {},
+    "lines": [
+      [
+        "Mr Vole",
+        "Twenty past one. You’ve got until I’m bored.",
+        "[thin, bored, amused, looking at his watch] Twenty past <emphasis>one.</emphasis> You've got until I'm... <emphasis>bored.</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "Mr Hollis passed away before lunch. He still holds forty per cent.",
+        "[hushed, velvety, solemn, then practical] Mr Hollis passed <emphasis>away</emphasis> before lunch. [sighs] He still holds <emphasis>forty</emphasis> per cent."
+      ],
+      [
+        "Juno",
+        "It spins. You turn it on, and it spins.",
+        "[bright, nervous, trying to sound certain] It <emphasis>spins!</emphasis> You turn it on, and it... <emphasis>spins.</emphasis>"
+      ],
+      [
+        "Juno",
+        "It does the work of forty people. It doesn’t need the forty people.",
+        "[fast, proud, warming up] It does the work of <emphasis>forty</emphasis> people! It doesn't <emphasis>need</emphasis> the forty people."
+      ],
+      [
+        "Juno",
+        "I don’t know what it does. Nobody does. That’s why you want to be first.",
+        "[thrilled, leaning in, almost a whisper] I don't <emphasis>know</emphasis> what it does. <emphasis>Nobody</emphasis> does. That's why you want to be <emphasis>first.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "It spins. Good. I’ve got three that don’t.",
+        "[flat, dry, very slightly pleased] It <emphasis>spins.</emphasis> Good. I've got three that <emphasis>don't.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "So it replaces people. You can say it. We’re all friends.",
+        "[silky, coaxing, smiling] So it <emphasis>replaces</emphasis> people. You can <emphasis>say</emphasis> it. We're all <emphasis>friends.</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "And is it kind? You needn’t answer. I only like to have asked.",
+        "[tender, breathy, sincere for exactly one second] And is it... <emphasis>kind?</emphasis> <fast>You needn't answer.</fast> I only like to have <emphasis>asked.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "I don’t understand a word of that. That’s usually where the money is.",
+        "[slow, savouring it, waking up a little] I don't understand a <emphasis>word</emphasis> of that. That's usually where the <emphasis>money</emphasis> is."
+      ],
+      [
+        "Mr Vole",
+        "My nephew had one of those. He’s very well. Both of him.",
+        "[conversational, fond, deadpan] My <emphasis>nephew</emphasis> had one of those. He's very well. <emphasis>Both</emphasis> of him."
+      ],
+      [
+        "Mr Vole",
+        "How much of that is true? No, don’t tell me. I’d have to write it down.",
+        "[sharp, then quickly holding up a hand] How much of that is <emphasis>true?</emphasis> No, <emphasis>don't</emphasis> tell me. I'd have to write it <emphasis>down.</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "Does it hurt anybody? Anybody we know?",
+        "[concerned, then more concerned] Does it <emphasis>hurt</emphasis> anybody? Anybody we... <emphasis>know?</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "I came in here to say no. I’ve forgotten why.",
+        "[dreamy, puzzled, charmed] I came in here to say <emphasis>no.</emphasis> [soft laugh] I've forgotten <emphasis>why.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "You haven’t said anything. I like that. Most of them talk.",
+        "[quiet, approving, dry as paper] You haven't said <emphasis>anything.</emphasis> I <emphasis>like</emphasis> that. Most of them <emphasis>talk.</emphasis>"
+      ],
+      [
+        "Juno",
+        "Because everybody’s tired, and this isn’t.",
+        "[suddenly honest, tired, simple] Because everybody's <emphasis>tired.</emphasis> And this... <emphasis>isn't.</emphasis>"
+      ],
+      [
+        "Juno",
+        "Because they’re building one over there.",
+        "[low, urgent, a trump card] Because they're building one... <emphasis>over there.</emphasis>"
+      ],
+      [
+        "Juno",
+        "Because I’ve got eleven tolars and a train at four.",
+        "[bursting out laughing at herself, desperate] [laughs] Because I've got <emphasis>eleven</emphasis> tolars, and a train at <emphasis>four!</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "It’s got a lovely hum. My second husband hummed.",
+        "[warm, wistful, far away] It's got a <emphasis>lovely</emphasis> hum. [sighs] My second husband <emphasis>hummed.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "Then we’ll want two. How many have they got? Say three.",
+        "[suddenly wide awake, quick] Then we'll want <emphasis>two!</emphasis> How many have <emphasis>they</emphasis> got? Say <emphasis>three.</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "You poor thing. We’ll take sixty per cent.",
+        "[aching with sympathy, then brisk] You poor <emphasis>thing.</emphasis> We'll take <emphasis>sixty</emphasis> per cent."
+      ],
+      [
+        "Mr Vole",
+        "Show us.",
+        "[cold, final, a small tap on the table] <emphasis>Show</emphasis> us."
+      ],
+      [
+        "Mr Vole",
+        "Is it meant to hum?",
+        "[suspicious, not moving] Is it <emphasis>meant</emphasis> to hum?"
+      ],
+      [
+        "Madam Orrery",
+        "I can feel it in my teeth.",
+        "[fascinated, a hand to her jaw] I can feel it in my <emphasis>teeth.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "Hollis likes it.",
+        "[glancing sideways, mild] <emphasis>Hollis</emphasis> likes it."
+      ],
+      [
+        "Madam Orrery",
+        "It made a noise just then. Like a plate.",
+        "[alarmed, polite] It made a <emphasis>noise</emphasis> just then. Like a... <emphasis>plate.</emphasis>"
+      ],
+      [
+        "Madam Orrery",
+        "It’s very quiet, for what it is.",
+        "[hushed, impressed] It's <emphasis>very</emphasis> quiet, for what it <emphasis>is.</emphasis>"
+      ],
+      [
+        "Juno",
+        "Don’t lean over it.",
+        "[quick, too quick, frightened] <emphasis>Don't</emphasis> lean over it."
+      ],
+      [
+        "Mr Vole",
+        "What happens if you lean over it?",
+        "[slow, delighted, dangerous] What <emphasis>happens</emphasis> if you lean over it?"
+      ],
+      [
+        "Madam Orrery",
+        "Yes? When? Was he?",
+        "[into a telephone, light, then low, then lower] Yes? ... <emphasis>When?</emphasis> ... <soft>Was he?</soft>"
+      ],
+      [
+        "Madam Orrery",
+        "It’s the Colonel. He was sent a sample. He leaned over it.",
+        "[putting the telephone down slowly, hushed] It's the <emphasis>Colonel.</emphasis> He was sent a <emphasis>sample.</emphasis> He... <emphasis>leaned</emphasis> over it."
+      ],
+      [
+        "Mr Vole",
+        "So it works.",
+        "[a long breath in, reverent] So it <emphasis>works.</emphasis>"
+      ],
+      [
+        "Mr Vole",
+        "Two million, one hundred thousand.",
+        "[flat, exact, a man signing his name] Two <emphasis>million,</emphasis> one hundred thousand."
+      ],
+      [
+        "Mr Vole",
+        "We’ll want a photograph. On the gantry, with the first one coming off the line.",
+        "[brisk, standing up, almost cheerful] We'll want a <emphasis>photograph.</emphasis> On the <emphasis>gantry,</emphasis> with the first one coming off the line."
+      ],
+      [
+        "Photographer",
+        "Lovely. If you’d all look like money.",
+        "[delighted, calling over machines] <emphasis>Lovely!</emphasis> If you'd all look like... <emphasis>money!</emphasis>"
+      ],
+      [
+        "Photographer",
+        "Back a bit, please.",
+        "[bright, coaxing, one eye shut] <emphasis>Back</emphasis> a bit, please!"
+      ],
+      [
+        "Photographer",
+        "Bit more. I want the press in.",
+        "[happy, absorbed] Bit <emphasis>more!</emphasis> I want the <emphasis>press</emphasis> in."
+      ],
+      [
+        "Mr Vole",
+        "There used to be a rail there.",
+        "[idle, remembering, mild] There used to be a <emphasis>rail</emphasis> there."
+      ],
+      [
+        "Photographer",
+        "And just one more.",
+        "[singing it, tender] And just... <emphasis>one</emphasis> more."
+      ],
+      [
+        "Photographer",
+        "Oh, that’s very good.",
+        "[breathless with joy, from above] <emphasis>Oh!</emphasis> That's <emphasis>very</emphasis> good!"
+      ],
+      [
+        "Mr Vole",
+        "Is this part of it?",
+        "[calling down, politely interested] Is this <emphasis>part</emphasis> of it?"
+      ],
+      [
+        "Madam Orrery",
+        "Somebody should stop it. Where’s the thing that stops it?",
+        "[distressed, gracious, looking about] Somebody should <emphasis>stop</emphasis> it! Where's the thing that <emphasis>stops</emphasis> it?"
+      ],
+      [
+        "Mr Vole",
+        "It’s painted on.",
+        "[peering, tapping it, unsurprised] It's... <emphasis>painted</emphasis> on."
+      ],
+      [
+        "Mr Vole",
+        "Well, stop it now, it’s made one.",
+        "[mild, reasonable, far above] Well, stop it <emphasis>now,</emphasis> it's <emphasis>made</emphasis> one."
+      ]
+    ]
+  },
+  "owner": {
+    "scene": "A glass office hung over a factory floor at five in the morning, three telephones, machines roaring below. Later, a cold bright yard with a freshly painted white wall and six polite men with rifles.",
+    "who": {},
+    "lines": [
+      [
+        "Floor",
+        "It’s the gantry at Five, sir. The rail’s gone. We’d need another. It’s forty.",
+        "[deep, easy, over a crackling telephone and machines] It's the gantry at <emphasis>Five,</emphasis> sir. The <emphasis>rail's</emphasis> gone. We'd need another. It's... <emphasis>forty.</emphasis>"
+      ],
+      [
+        "Cornelius Thrale",
+        "Forty is forty. No.",
+        "[hard, flat, already bored] Forty is <emphasis>forty.</emphasis> No."
+      ],
+      [
+        "Cornelius Thrale",
+        "Pay it.",
+        "[a grunt, reluctant] [sighs] <emphasis>Pay</emphasis> it."
+      ],
+      [
+        "Floor",
+        "Oh, that’s very good of you, sir. I’ll send it to Purchasing.",
+        "[truly touched, warm] Oh, that's <emphasis>very</emphasis> good of you, sir! I'll send it to <emphasis>Purchasing.</emphasis>"
+      ],
+      [
+        "Cornelius Thrale",
+        "Who’s Purchasing?",
+        "[irritated, sharp] Who's <emphasis>Purchasing?</emphasis>"
+      ],
+      [
+        "Floor",
+        "You are, sir. You refused it on Monday.",
+        "[gentle, embarrassed for him] <emphasis>You</emphasis> are, sir. You refused it on <emphasis>Monday.</emphasis>"
+      ],
+      [
+        "Floor",
+        "Right you are, sir. I’ll put a sign up.",
+        "[courteous, unsurprised, letting it go] <emphasis>Right</emphasis> you are, sir. I'll put a <emphasis>sign</emphasis> up."
+      ],
+      [
+        "War Office",
+        "Faster, please. We’ve had a sort of cavalry in.",
+        "[brisk, bright, already reaching for the next telephone] <emphasis>Faster,</emphasis> please! We've had a sort of <emphasis>cavalry</emphasis> in."
+      ],
+      [
+        "Floor",
+        "There’s hands in it, sir. I don’t mean helping.",
+        "[low, careful, over loud machines] There's <emphasis>hands</emphasis> in it, sir. I don't mean... <emphasis>helping.</emphasis>"
+      ],
+      [
+        "Floor",
+        "They’re singing, sir. I’ve told them you can hear.",
+        "[apologetic, half a smile in it] They're <emphasis>singing,</emphasis> sir. I've told them you can <emphasis>hear.</emphasis>"
+      ],
+      [
+        "Floor",
+        "Third shift are asleep on their feet, sir. Shall I send them home, or put them down in the bunk room?",
+        "[slow, tired himself, kind] Third shift are asleep on their <emphasis>feet,</emphasis> sir. Shall I send them <emphasis>home,</emphasis> or put them down in the <emphasis>bunk</emphasis> room?"
+      ],
+      [
+        "Cornelius Thrale",
+        "The bunk room. They’ll be there for the morning.",
+        "[quick, practical] The <emphasis>bunk</emphasis> room. They'll be <emphasis>there</emphasis> for the morning."
+      ],
+      [
+        "Cornelius Thrale",
+        "Send them home.",
+        "[rubbing his eyes, softer than he meant] Send them <emphasis>home.</emphasis>"
+      ],
+      [
+        "Floor",
+        "That’s kind, sir. There’s no trams. I’ll put them down in the bunk room till there are.",
+        "[warm, sorry to spoil it] That's <emphasis>kind,</emphasis> sir. There's no <emphasis>trams.</emphasis> I'll put them down in the bunk room till there <emphasis>are.</emphasis>"
+      ],
+      [
+        "Floor",
+        "Very good, sir. North side. It’s the quiet side.",
+        "[soft, reassuring, a door closing behind him] <emphasis>Very</emphasis> good, sir. North side. It's the <emphasis>quiet</emphasis> side."
+      ],
+      [
+        "Works No. 4",
+        "It’s the works, sir. Number Four. There’s shelling. Quite near.",
+        "[small, polite, shaking, over a bad line] It's the <emphasis>works,</emphasis> sir. Number <emphasis>Four.</emphasis> There's... <emphasis>shelling.</emphasis> Quite near."
+      ],
+      [
+        "Works No. 4",
+        "They’d like to know if we open the gates.",
+        "[hopeful, careful, hardly breathing] They'd like to know if we... open the <emphasis>gates.</emphasis>"
+      ],
+      [
+        "Works No. 4",
+        "There’s one of them at the gate now. Emil. Emil would like to know if there’s anybody there.",
+        "[hushed, looking out of a window as she speaks] There's one of them at the gate <emphasis>now.</emphasis> <emphasis>Emil.</emphasis> Emil would like to know if there's... <emphasis>anybody</emphasis> there."
+      ],
+      [
+        "Cornelius Thrale",
+        "After the shift.",
+        "[flat, final, not listening] <emphasis>After</emphasis> the shift."
+      ],
+      [
+        "Cornelius Thrale",
+        "Open the gates. All of them.",
+        "[sudden, standing up] <emphasis>Open</emphasis> the gates! <emphasis>All</emphasis> of them."
+      ],
+      [
+        "Works No. 4",
+        "Oh, thank you, sir. I’ll— No. No, it’s rusted, sir. It was on the same bit of paper as the rail.",
+        "[flooding with relief, then stopping dead, then very small] Oh, <emphasis>thank</emphasis> you, sir! I'll... No. No, it's <emphasis>rusted,</emphasis> sir. It was on the same bit of paper as the <emphasis>rail.</emphasis>"
+      ],
+      [
+        "Works No. 4",
+        "After the shift. I’ll tell them. They’ll be ever so—",
+        "[bright, brave, cut off in the middle] After the <emphasis>shift.</emphasis> I'll <emphasis>tell</emphasis> them. They'll be ever <emphasis>so...</emphasis>"
+      ],
+      [
+        "Works No. 4",
+        "It’s gone very quiet, sir. That’s nice.",
+        "[whispering, wondering, almost happy] <whisper>It's gone <emphasis>very</emphasis> quiet, sir. That's... <emphasis>nice.</emphasis></whisper>"
+      ],
+      [
+        "Cornelius Thrale",
+        "Hello?",
+        "[quiet, uncertain, for the first time] ... <emphasis>Hello?</emphasis>"
+      ],
+      [
+        "The Bailiff",
+        "The Owners Act, sir. It came in at midnight. If you own a thing, you’re responsible for it.",
+        "[slow, friendly, reading it to him like a menu] The <emphasis>Owners</emphasis> Act, sir. It came in at <emphasis>midnight.</emphasis> If you <emphasis>own</emphasis> a thing, you're... <emphasis>responsible</emphasis> for it."
+      ],
+      [
+        "Cornelius Thrale",
+        "Since when?",
+        "[baffled, offended] Since <emphasis>when?</emphasis>"
+      ],
+      [
+        "The Bailiff",
+        "Midnight, sir.",
+        "[patient, kind] <emphasis>Midnight,</emphasis> sir."
+      ],
+      [
+        "Painter",
+        "Mind your coat. You said you wanted it done by eleven.",
+        "[gruff, busy, not looking round] <emphasis>Mind</emphasis> your coat. <emphasis>You</emphasis> said you wanted it done by eleven."
+      ],
+      [
+        "The Bailiff",
+        "If you’d just sign for the bullets. Six, at two. And one for luck.",
+        "[helpful, holding out a pen, cheerful] If you'd just <emphasis>sign</emphasis> for the bullets. Six, at two. And one for <emphasis>luck.</emphasis>"
+      ],
+      [
+        "The Bailiff",
+        "Lovely. There’s no blindfold. That was one of your savings.",
+        "[warm, a little regretful] <emphasis>Lovely.</emphasis> There's no <emphasis>blindfold.</emphasis> That was one of... <emphasis>your</emphasis> savings."
+      ],
+      [
+        "Tam",
+        "Morning, sir.",
+        "[shy, polite, hat in hand] <emphasis>Morning,</emphasis> sir."
+      ],
+      [
+        "The Bailiff",
+        "Present.",
+        "[calling out, easy, unhurried] <emphasis>Present!</emphasis>"
+      ],
+      [
+        "The Bailiff",
+        "Fire.",
+        "[calling out, almost gentle] <emphasis>Fire.</emphasis>"
+      ],
+      [
+        "Tam",
+        "They’re ours, sir. They do that.",
+        "[mortified, shaking the rifle, whispering across a yard] They're <emphasis>ours,</emphasis> sir. They <emphasis>do</emphasis> that."
+      ],
+      [
+        "Cornelius Thrale",
+        "Bolt back. Push the round down with your thumb. Forward. There.",
+        "[quiet, steady, patient, a man who knows his work] Bolt <emphasis>back.</emphasis> Push the round down with your <emphasis>thumb.</emphasis> Forward. ... <emphasis>There.</emphasis>"
+      ],
+      [
+        "Tam",
+        "Oh, that’s much better. Thank you, sir.",
+        "[delighted, grateful, young] Oh, that's <emphasis>much</emphasis> better! <emphasis>Thank</emphasis> you, sir."
+      ],
+      [
+        "Tam",
+        "Oh, I’ve got it. You push it down with your thumb.",
+        "[working it out, pleased with himself] Oh! I've <emphasis>got</emphasis> it. You push it down with your <emphasis>thumb.</emphasis>"
+      ],
+      [
+        "Painter",
+        "That’ll want two coats, now.",
+        "[tired, annoyed, standing back to look at the wall] That'll want <emphasis>two</emphasis> coats, now."
+      ],
+      [
+        "Tam",
+        "Is it still two an hour if there’s no owner?",
+        "[honest, worried, to nobody] Is it still <emphasis>two</emphasis> an hour if there's no... <emphasis>owner?</emphasis>"
+      ]
+    ]
+  },
+  "plan": {
+    "scene": "A ministry office at the top of a tower before dawn, very quiet, wind at the glass. An economic planner moves brass and concrete discs about on a great peg board of the whole country, and a clerk who has not slept watches him do it.",
+    "who": {},
+    "lines": [
+      [
+        "Osk",
+        "It’s seven short, sir. It’s due at twenty to.",
+        "[hushed, eager, dreading it] It's <emphasis>seven</emphasis> short, sir. It's due at... twenty <emphasis>to.</emphasis>"
+      ],
+      [
+        "Osk",
+        "The army has noticed.",
+        "[low, wincing] The <emphasis>army</emphasis> has... noticed."
+      ],
+      [
+        "Osk",
+        "They’ll throw them more slowly.",
+        "[hopeful, making the best of it] They'll throw them more... <slow>slowly.</slow>"
+      ],
+      [
+        "Osk",
+        "Somebody’s baker is on the line.",
+        "[whispering, hand over a telephone] <whisper>Somebody's <emphasis>baker</emphasis> is on the line.</whisper>"
+      ],
+      [
+        "Osk",
+        "They can have the crust.",
+        "[brightly, relieved to have thought of it] They can have the <emphasis>crust!</emphasis>"
+      ],
+      [
+        "Osk",
+        "People are living closer together, for warmth.",
+        "[reading a report, pleased, then unsure] People are living closer <emphasis>together...</emphasis> for warmth."
+      ],
+      [
+        "Osk",
+        "It’s cosy, is what it is.",
+        "[firm, convincing himself] It's <emphasis>cosy,</emphasis> is what it is."
+      ],
+      [
+        "Osk",
+        "The hospital says which half would you like back.",
+        "[timid, passing on a message] The <emphasis>hospital</emphasis> says... which <emphasis>half</emphasis> would you like back."
+      ],
+      [
+        "Osk",
+        "They’ve been told to be ill in shifts.",
+        "[brisk, administrative] They've been told to be ill in <emphasis>shifts.</emphasis>"
+      ],
+      [
+        "Osk",
+        "The children have been told it’s a holiday.",
+        "[soft, guilty, smiling] The children have been told it's a... <emphasis>holiday.</emphasis>"
+      ],
+      [
+        "Osk",
+        "Nobody will miss the third floor. It was geography.",
+        "[confiding, a small giggle] Nobody will miss the third floor. [chuckles] It was <emphasis>geography.</emphasis>"
+      ],
+      [
+        "Osk",
+        "Nobody will stand on it anyway.",
+        "[airy, reassuring] Nobody will <emphasis>stand</emphasis> on it anyway."
+      ],
+      [
+        "Osk",
+        "It’s decorative.",
+        "[airy, certain] It's <emphasis>decorative.</emphasis>"
+      ],
+      [
+        "Osk",
+        "It’s only balconies, sir.",
+        "[quick, reassuring, not looking] It's only <emphasis>balconies,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "They’ve been putting it in since Monday, sir. It’s in the filler.",
+        "[confessing in a rush] They've been putting it in since <emphasis>Monday,</emphasis> sir. It's in the... <emphasis>filler.</emphasis>"
+      ],
+      [
+        "Osk",
+        "It’ll come out one end or the other.",
+        "[philosophical, bleak little laugh] It'll come out... <emphasis>one</emphasis> end or the <emphasis>other.</emphasis>"
+      ],
+      [
+        "Osk",
+        "You can’t tell once it’s painted.",
+        "[admiring, quiet] You can't <emphasis>tell</emphasis> once it's painted."
+      ],
+      [
+        "Osk",
+        "It’s still seven short, sir. It’ll always be seven short. You keep moving the hole.",
+        "[gently, near tears, as if breaking bad news] It's <emphasis>still</emphasis> seven short, sir. [sighs] It'll <emphasis>always</emphasis> be seven short. You keep moving the <emphasis>hole.</emphasis>"
+      ],
+      [
+        "Osk",
+        "There’s sand, though. It’s the same shape.",
+        "[very quiet, tempting, ashamed] <whisper>There's <emphasis>sand,</emphasis> though.</whisper> It's the same... <emphasis>shape.</emphasis>"
+      ],
+      [
+        "Osk",
+        "Balanced. To the peg. I’ve gone all funny.",
+        "[overcome, laughing and crying at once] <emphasis>Balanced!</emphasis> To the <emphasis>peg!</emphasis> [laughs] I've gone all <emphasis>funny.</emphasis>"
+      ],
+      [
+        "Ivo",
+        "Where does the sand go?",
+        "[idle, quiet, not wanting to know] Where does the... <emphasis>sand</emphasis> go?"
+      ],
+      [
+        "Osk",
+        "Into the shells, sir.",
+        "[cheerful, obliging] Into the <emphasis>shells,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "Into the bread, sir.",
+        "[cheerful, obliging] Into the <emphasis>bread,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "Into the houses, sir.",
+        "[cheerful, obliging] Into the <emphasis>houses,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "Into the hospital, sir.",
+        "[cheerful, then hearing himself] Into the... <emphasis>hospital,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "Into the school, sir.",
+        "[cheerful, then hearing himself] Into the... <emphasis>school,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "There’s a nice one going up on the palace, sir.",
+        "[proud, chatty] There's a <emphasis>nice</emphasis> one going up on the <emphasis>palace,</emphasis> sir."
+      ],
+      [
+        "Osk",
+        "Yes? How many? Oh, just the one. How big?",
+        "[on the telephone, bright, then relieved, then puzzled] Yes? How <emphasis>many?</emphasis> [sighs] Oh, just the <emphasis>one.</emphasis> ... How <emphasis>big?</emphasis>"
+      ],
+      [
+        "Osk",
+        "It’s about the size of a cow, sir. They say it’s the middle that’s the problem.",
+        "[dazed, relaying a message he does not understand] It's about the size of a <emphasis>cow,</emphasis> sir. They say it's the <emphasis>middle</emphasis> that's the problem."
+      ],
+      [
+        "Ivo",
+        "Is it in the plan?",
+        "[very quiet, calm, already knowing] Is it... in the <emphasis>plan?</emphasis>"
+      ],
+      [
+        "Osk",
+        "I’ll just look.",
+        "[small, helpful, turning pages] I'll just... <emphasis>look.</emphasis>"
+      ]
+    ]
+  },
+  "senate": {
+    "scene": "A marble senate chamber at a quarter past eight in the evening, forty-eight seats, some of them occupied by the dead. Whispers and echo. Later the public breaks the door down, cheerful and merciless, and carries a senator out into the rain on its hands.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "Order. I’m in the chair. The other chap’s having a sit down. The Owners Act, second reading, which is remarkable, as nobody did a first.",
+        "[pompous, thrilled with himself, then gossipy] <emphasis>Order!</emphasis> I'm in the <emphasis>chair.</emphasis> The other chap's having a... sit <emphasis>down.</emphasis> The Owners Act, <emphasis>second</emphasis> reading, which is remarkable, as nobody did a <emphasis>first.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Bell’s in two minutes. The board knows what they’re thinking. They don’t.",
+        "[brisk, dry, delighted] Bell's in <emphasis>two</emphasis> minutes. The <emphasis>board</emphasis> knows what they're thinking. <emphasis>They</emphasis> don't."
+      ],
+      [
+        "Page",
+        "There’s some people outside, Senator. They’ve been to a speech.",
+        "[hushed, nervous] There's some... <emphasis>people</emphasis> outside, Senator. They've been to a <emphasis>speech.</emphasis>"
+      ],
+      [
+        "Page",
+        "They’re asking which one’s you.",
+        "[frightened, voice cracking] They're asking which one's <emphasis>you.</emphasis>"
+      ],
+      [
+        "Page",
+        "I told them you were busy.",
+        "[breathless, backing away, brave] I <emphasis>told</emphasis> them you were <emphasis>busy!</emphasis>"
+      ],
+      [
+        "Clock",
+        "Bell. Hands up if you’re for it. Hands up if you’ve got hands.",
+        "[ringing, officious, then dry] <emphasis>Bell!</emphasis> Hands up if you're <emphasis>for</emphasis> it. Hands up if you've got <emphasis>hands.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s carried. It’s the law from midnight. Mind how you go if you own anything.",
+        "[satisfied, then a friendly warning] That's <emphasis>carried.</emphasis> It's the law from midnight. Mind how you <emphasis>go</emphasis> if you own anything."
+      ],
+      [
+        "Clock",
+        "So it’s fallen. Except the clerk’s written it down as passed, and he’s gone home. It’s the law from midnight.",
+        "[disappointed, then gossipy and delighted] So it's <emphasis>fallen.</emphasis> [sighs] <emphasis>Except</emphasis> the clerk's written it down as <emphasis>passed,</emphasis> and he's gone home. It's the law from <emphasis>midnight.</emphasis>"
+      ],
+      [
+        "Theodora",
+        "It’s a good law.",
+        "[quiet, trying to believe it] It's a... <emphasis>good</emphasis> law."
+      ],
+      [
+        "Theodora",
+        "The Owners Act. If you own a thing, you are responsible for it, personally, with your neck.",
+        "[grand, rolling, knowing it by heart] The <emphasis>Owners</emphasis> Act. If you <emphasis>own</emphasis> a thing, you are <emphasis>responsible</emphasis> for it. Personally. With your <emphasis>neck.</emphasis>"
+      ],
+      [
+        "Theodora",
+        "What would it take?",
+        "[low, velvety, businesslike] What would it <emphasis>take?</emphasis>"
+      ],
+      [
+        "Theodora",
+        "It’s the right thing to do.",
+        "[earnest, a little rusty at it] It's the <emphasis>right</emphasis> thing to do."
+      ],
+      [
+        "Theodora",
+        "I know what you did.",
+        "[very soft, smiling, dangerous] I <emphasis>know</emphasis> what you <emphasis>did.</emphasis>"
+      ],
+      [
+        "Old senator",
+        "Whisper. My own party is asleep behind me.",
+        "[whispering, amused] <whisper><emphasis>Whisper.</emphasis> My own party is asleep behind me.</whisper>"
+      ],
+      [
+        "Old senator",
+        "I have read the bill. I have read the title. I have read the word “The”.",
+        "[slow, grand, proud of the effort] I have read the <emphasis>bill.</emphasis> [sighs] I have read the <emphasis>title.</emphasis> I have read the word... <emphasis>\"The\".</emphasis>"
+      ],
+      [
+        "Old senator",
+        "If this is about the neck part, I only have the one.",
+        "[dry, rubbing his neck] If this is about the <emphasis>neck</emphasis> part, I only have the <emphasis>one.</emphasis>"
+      ],
+      [
+        "Old senator",
+        "I vote with my knees now. They have their own opinions.",
+        "[rueful, chuckling] I vote with my <emphasis>knees</emphasis> now. [chuckles] They have their own <emphasis>opinions.</emphasis>"
+      ],
+      [
+        "Old senator",
+        "A bridge would do it. It needn’t go anywhere.",
+        "[reasonable, slow, naming a price] A <emphasis>bridge</emphasis> would do it. It needn't <emphasis>go</emphasis> anywhere."
+      ],
+      [
+        "Old senator",
+        "Well now. I had one of those once. A conscience. It was a wet spring.",
+        "[fond, far away] Well <emphasis>now.</emphasis> I had one of those once. A <emphasis>conscience.</emphasis> [sighs] It was a wet spring."
+      ],
+      [
+        "Old senator",
+        "Which one? No. Don’t say it out loud. You have my vote.",
+        "[alarmed, then very quiet] Which <emphasis>one?</emphasis> No! <whisper>Don't say it out <emphasis>loud.</emphasis> You have my vote.</whisper>"
+      ],
+      [
+        "Old senator",
+        "No, thank you. I already gave.",
+        "[courteous, closing his eyes] No, <emphasis>thank</emphasis> you. I already <emphasis>gave.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "You again. Or someone with your coat.",
+        "[dry, looking up over spectacles] <emphasis>You</emphasis> again. Or someone with your <emphasis>coat.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "Before you start, no. After you start, perhaps.",
+        "[crisp, brisk] Before you start, <emphasis>no.</emphasis> After you start... <emphasis>perhaps.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "You’ve got as long as it takes me to eat this.",
+        "[cool, unwrapping something] You've got as long as it takes me to eat <emphasis>this.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "I’ve already been paid to think about it.",
+        "[serene, faintly smug] I've already been <emphasis>paid</emphasis> to <emphasis>think</emphasis> about it."
+      ],
+      [
+        "Dowager",
+        "My brother. A small embassy. Somewhere with a sea.",
+        "[quick, exact, like reading a shopping list] My <emphasis>brother.</emphasis> A small <emphasis>embassy.</emphasis> Somewhere with a <emphasis>sea.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "Oh, very well. I’ve never been on the right side of anything. I’d like to see the view.",
+        "[amused, softening] Oh, very <emphasis>well.</emphasis> I've never been on the <emphasis>right</emphasis> side of anything. I'd like to see the <emphasis>view.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "Everybody knows what I did, dear. It’s on a plaque.",
+        "[withering, unbothered] <emphasis>Everybody</emphasis> knows what I did, dear. It's on a <emphasis>plaque.</emphasis>"
+      ],
+      [
+        "Dowager",
+        "I’ve heard better from the lift.",
+        "[flat, dismissive] I've heard better from the <emphasis>lift.</emphasis>"
+      ],
+      [
+        "Old senator",
+        "Aye. Nay. Which was it?",
+        "[waking with a snort, confused] [gasps] <emphasis>Aye!</emphasis> Nay! ... Which <emphasis>was</emphasis> it?"
+      ],
+      [
+        "Old senator",
+        "I was thinking with my eyes shut.",
+        "[dignified, caught out] I was <emphasis>thinking.</emphasis> With my eyes shut."
+      ],
+      [
+        "Dowager",
+        "Is it Thursday?",
+        "[waking sharply, suspicious] [gasps] Is it <emphasis>Thursday?</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "That’s her! That’s the one who thought of it!",
+        "[roaring over a crowd, delighted] That's <emphasis>her!</emphasis> That's the one who <emphasis>thought</emphasis> of it!"
+      ],
+      [
+        "Crowd woman",
+        "What did he say to do with her?",
+        "[shouting, puzzled] What did he say to <emphasis>do</emphasis> with her?"
+      ],
+      [
+        "Crowd man",
+        "He said to go and see for ourselves.",
+        "[shouting, cheerful] He said to go and see for <emphasis>ourselves!</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "He said to take her out.",
+        "[shouting, sure of it] He said to take her <emphasis>out!</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "Well, she’s out.",
+        "[puffing, satisfied] Well, she's <emphasis>out!</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "Over there, then. Mind her head.",
+        "[shouting, practical, kind] Over <emphasis>there,</emphasis> then! Mind her <emphasis>head!</emphasis>"
+      ],
+      [
+        "Theodora",
+        "I wrote it for you.",
+        "[small, bewildered, sincere] I wrote it... for <emphasis>you.</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "That’s lovely, that is. One, two…",
+        "[warm, touched, then counting to heave] That's <emphasis>lovely,</emphasis> that is. <emphasis>One! Two...</emphasis>"
+      ]
+    ]
+  },
+  "rally": {
+    "scene": "A palace balcony at night in the rain, nine thousand exhausted people below it, one microphone. A hollow politician, an aide who has not slept, and at last a small brass alarm clock who tells everybody the truth, very quietly.",
+    "who": {},
+    "lines": [
+      [
+        "Aide",
+        "They’ve been standing since Tuesday. They think it’s about bread. Just say anything.",
+        "[close, flat, urgent] They've been standing since <emphasis>Tuesday.</emphasis> They think it's about <emphasis>bread.</emphasis> [sighs] Just say... <emphasis>anything.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "My friends. There will be bread.",
+        "[huge, warm, into a microphone] My <emphasis>friends!</emphasis> There... will be... <emphasis>bread!</emphasis>"
+      ],
+      [
+        "Gideon",
+        "My friends. I am as tired as you are.",
+        "[warm, confiding to nine thousand people] My <emphasis>friends.</emphasis> [sighs] I am as <emphasis>tired</emphasis> as you are."
+      ],
+      [
+        "Gideon",
+        "My friends. Tomorrow is nearly here.",
+        "[rising, thrilling, empty] My <emphasis>friends!</emphasis> <emphasis>Tomorrow...</emphasis> is nearly <emphasis>here!</emphasis>"
+      ],
+      [
+        "Aide",
+        "They want to know whose fault it is.",
+        "[close, flat, quick] They want to know whose <emphasis>fault</emphasis> it is."
+      ],
+      [
+        "Gideon",
+        "It’s the Senate. They’ve got chairs.",
+        "[outraged, booming] It's the <emphasis>Senate!</emphasis> They've got... <emphasis>chairs!</emphasis>"
+      ],
+      [
+        "Gideon",
+        "It’s whoever owns the thing. Go and see for yourselves.",
+        "[booming, righteous] It's whoever <emphasis>owns</emphasis> the thing! Go and see for <emphasis>yourselves!</emphasis>"
+      ],
+      [
+        "Gideon",
+        "It’s nobody’s fault. It’s only the people responsible.",
+        "[soothing, statesmanlike, meaningless] It's <emphasis>nobody's</emphasis> fault. It's only the people... <emphasis>responsible.</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "Say it again, slower!",
+        "[bellowing from far below, eager] Say it <emphasis>again!</emphasis> <emphasis>Slower!</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "My mother voted for you twice!",
+        "[calling up, proud] My <emphasis>mother</emphasis> voted for you! <emphasis>Twice!</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "We believe you, we’re just tired!",
+        "[bellowing, apologetic] We <emphasis>believe</emphasis> you! We're just <emphasis>tired!</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "Where’s my husband?",
+        "[calling up, ragged, raw] Where's my <emphasis>husband?</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "The horse was better!",
+        "[heckling, bellowing] The <emphasis>horse</emphasis> was better!"
+      ],
+      [
+        "Crowd woman",
+        "Sit down so we can!",
+        "[heckling, exhausted] Sit <emphasis>down!</emphasis> So <emphasis>we</emphasis> can!"
+      ],
+      [
+        "Crowd man",
+        "Right!",
+        "[bellowing, making up his mind] <emphasis>Right!</emphasis>"
+      ],
+      [
+        "Aide",
+        "Some of them have gone. They’re going to the Senate.",
+        "[close, uneasy, looking over the edge] Some of them have... <emphasis>gone.</emphasis> They're going to the <emphasis>Senate.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "What for?",
+        "[puzzled, off the microphone, small] What <emphasis>for?</emphasis>"
+      ],
+      [
+        "Aide",
+        "You told them whose fault it was.",
+        "[flat, reading it back to him] You <emphasis>told</emphasis> them whose <emphasis>fault</emphasis> it was."
+      ],
+      [
+        "Gideon",
+        "I meant in general.",
+        "[hurt, reasonable] I meant in <emphasis>general.</emphasis>"
+      ],
+      [
+        "Aide",
+        "That’ll be the Senator.",
+        "[flat, watching a hat land] That'll be... the <emphasis>Senator.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Excuse me. Is that on?",
+        "[small, polite, clearing his throat] [clears throat] Excuse me. Is that... <emphasis>on?</emphasis>"
+      ],
+      [
+        "Gideon",
+        "It’s an alarm clock.",
+        "[baffled, laughing a little] It's an... <emphasis>alarm</emphasis> clock."
+      ],
+      [
+        "Aide",
+        "He’s on the ballot. He’s been on every wall for years.",
+        "[flat, tired, fair] He's on the <emphasis>ballot.</emphasis> He's been on every <emphasis>wall</emphasis> for years."
+      ],
+      [
+        "Clock",
+        "Good evening. I’m a clock. I know. Sit down.",
+        "[gentle, tired, into a microphone, small smile] Good evening. I'm a <emphasis>clock.</emphasis> I <emphasis>know.</emphasis> ... Sit down."
+      ],
+      [
+        "Clock",
+        "They told me to open with a joke.",
+        "[dry, after a silence] They told me to open with a <emphasis>joke.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I’ve been there for every one of them. Your mothers. His brother. Somebody always looks at me, right at the end, so I’ve heard what people say when there’s nobody left to impress.",
+        "[quiet, plain, no showing off, remembering] I've been there for <emphasis>every</emphasis> one of them. Your mothers. <emphasis>His</emphasis> brother. [sighs] Somebody always looks at me, right at the end, so I've heard what people say when there's nobody left to <emphasis>impress.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’d think it would be God. You’d think it would be the country. Not once.",
+        "[quiet, flat, certain] You'd think it would be <emphasis>God.</emphasis> You'd think it would be the <emphasis>country.</emphasis> ... <emphasis>Not</emphasis> once."
+      ],
+      [
+        "Clock",
+        "They ask for five more minutes.",
+        "[very soft, almost nothing] They ask for... <emphasis>five</emphasis> more <emphasis>minutes.</emphasis>"
+      ],
+      [
+        "Clock",
+        "The general asked. The man who spat on the general asked. Nobody’s ever told me what they wanted them for.",
+        "[soft, dry, puzzled by it still] The <emphasis>general</emphasis> asked. The man who <emphasis>spat</emphasis> on the general asked. Nobody's <emphasis>ever</emphasis> told me what they wanted them <emphasis>for.</emphasis>"
+      ],
+      [
+        "Clock",
+        "The baker hates the writer. The writer hates the clerk. You’ve each found a body and decided that’s who did it. I was in the room. It was always somebody having a normal day.",
+        "[harder now, cold, level] The baker hates the <emphasis>writer.</emphasis> The writer hates the <emphasis>clerk.</emphasis> You've each found a <emphasis>body</emphasis> and decided that's who did it. I was in the <emphasis>room.</emphasis> It was always somebody having a <emphasis>normal</emphasis> day."
+      ],
+      [
+        "Clock",
+        "So here’s my platform. Nothing.",
+        "[flat, simple] So here's my platform. ... <emphasis>Nothing.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I’m not going to fix it. I can’t bring anyone back; I only go round. I’m offering five more minutes. And then five more after that.",
+        "[tired, honest, kind] I'm not going to <emphasis>fix</emphasis> it. I can't bring anyone <emphasis>back;</emphasis> I only go <emphasis>round.</emphasis> I'm offering five more minutes. [sighs] And then five <emphasis>more</emphasis> after that."
+      ],
+      [
+        "Clock",
+        "You won’t get rich and you won’t get an apology, but you’ll get to the end of the day, and you’ll call that a life, because you always have.",
+        "[level, merciless, tender underneath] You won't get <emphasis>rich</emphasis> and you won't get an <emphasis>apology,</emphasis> but you'll get to the end of the <emphasis>day,</emphasis> and you'll <emphasis>call</emphasis> that a life, because you <emphasis>always</emphasis> have."
+      ],
+      [
+        "Clock",
+        "Everyone who’s told you it means something was selling something.",
+        "[quiet, dry, final] Everyone who's told you it <emphasis>means</emphasis> something... was <emphasis>selling</emphasis> something."
+      ],
+      [
+        "Clock",
+        "Vote for me or don’t. It’s going to be tomorrow either way. I should know. I’m the one who does it.",
+        "[lightly, almost cheerful, leaving] Vote for me or <emphasis>don't.</emphasis> It's going to be <emphasis>tomorrow</emphasis> either way. I should <emphasis>know.</emphasis> I'm the one who <emphasis>does</emphasis> it."
+      ],
+      [
+        "Aide",
+        "He’s won, I think. It’s hard to tell with a landslide. It’s so quiet.",
+        "[hushed, stunned] He's <emphasis>won,</emphasis> I think. It's hard to tell, with a landslide. It's so... <emphasis>quiet.</emphasis>"
+      ],
+      [
+        "Clock",
+        "No hard feelings. I had one of those once. It wasn’t mine.",
+        "[pleasant, shaking hands] No hard <emphasis>feelings.</emphasis> I had one of those <emphasis>once.</emphasis> It wasn't <emphasis>mine.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s all right. Everybody comes round.",
+        "[mild, unoffended] That's all <emphasis>right.</emphasis> Everybody comes <emphasis>round.</emphasis>"
+      ],
+      [
+        "Aide",
+        "Is that sand?",
+        "[quiet, looking up, puzzled] Is that... <emphasis>sand?</emphasis>"
+      ],
+      [
+        "Gideon",
+        "It’s concrete. I opened it myself.",
+        "[offended, proud] It's <emphasis>concrete.</emphasis> I opened it <emphasis>myself.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s nine o’clock.",
+        "[pleasant, matter of fact] That's nine <emphasis>o'clock.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s mostly sand, this. I’d have said, but nobody asked me. They only ever ask me the time.",
+        "[apologetic, sitting in rubble, very gentle] It's <emphasis>mostly</emphasis> sand, this. I'd have <emphasis>said,</emphasis> but nobody asked me. They only ever ask me the <emphasis>time.</emphasis>"
+      ]
+    ]
+  },
+  "top": {
+    "scene": "The top floor of a ministry a little after the end of the world. Wind, ash coming in like snow, and a cleaner who was in the lift when it happened and has a list of three things to do. Later a cellar with a hissing pipe and a thick steel door.",
+    "who": {},
+    "lines": [
+      [
+        "Merle",
+        "Look at the state of this.",
+        "[tutting, hands on hips, unhurried] [sighs] Look at the <emphasis>state</emphasis> of this."
+      ],
+      [
+        "Merle",
+        "Somebody’s leaned on this.",
+        "[bending close, mildly annoyed] Somebody's <emphasis>leaned</emphasis> on this."
+      ],
+      [
+        "Merle",
+        "There. Good as new.",
+        "[satisfied, stepping back] There. Good as <emphasis>new.</emphasis>"
+      ],
+      [
+        "Merle",
+        "They’ll only leave it running.",
+        "[disapproving, tightening something, puffing] They'll only leave it <emphasis>running.</emphasis>"
+      ],
+      [
+        "Behind the door",
+        "It’s full, I’m afraid. There are thirty-one of them, and only one of him.",
+        "[muffled through steel, apologetic, smooth] It's <emphasis>full,</emphasis> I'm afraid. There are thirty-<emphasis>one</emphasis> of them, and only one of <emphasis>him.</emphasis>"
+      ],
+      [
+        "Merle",
+        "I do the floors in here. Tuesdays.",
+        "[polite, patient, explaining herself] I do the <emphasis>floors</emphasis> in here. <emphasis>Tuesdays.</emphasis>"
+      ],
+      [
+        "Behind the door",
+        "And they’re lovely. Is it Tuesday?",
+        "[muffled, warm, hopeful for her] And they're <emphasis>lovely.</emphasis> Is it... <emphasis>Tuesday?</emphasis>"
+      ],
+      [
+        "Merle",
+        "No.",
+        "[small, honest, after a pause] ... <emphasis>No.</emphasis>"
+      ],
+      [
+        "Merle",
+        "Doesn’t taste of anything.",
+        "[quiet, curious, a little disappointed] Doesn't taste of... <emphasis>anything.</emphasis>"
+      ]
+    ]
+  },
+  "count": {
+    "scene": "A census office drawing a whole country as a graph. A bright brisk office voice, very close, sends a census taker running along the line while it is being drawn, and gets quieter and stranger as the numbers get worse.",
+    "who": {},
+    "lines": [
+      [
+        "The Office",
+        "Somebody’s moved the decimal point.",
+        "[alarmed, calling across an office] Somebody's <emphasis>moved</emphasis> the <emphasis>decimal</emphasis> point!"
+      ],
+      [
+        "The Office",
+        "Off you go. Count the ones standing up. We’ll draw as you go.",
+        "[bright, sending somebody off] Off you <emphasis>go!</emphasis> Count the ones standing <emphasis>up.</emphasis> [breezy] We'll <emphasis>draw</emphasis> as you go."
+      ],
+      [
+        "The Office",
+        "Is that all of them? They look like more when they’re shouting.",
+        "[peering, faintly disappointed] Is that <emphasis>all</emphasis> of them? [dry] They look like <emphasis>more</emphasis> when they're <emphasis>shouting.</emphasis>"
+      ],
+      [
+        "The Office",
+        "Mind the gaps. That’s where we’re estimating.",
+        "[calling after somebody, cheerful] Mind the <emphasis>gaps!</emphasis> [confiding] That's where we're... <emphasis>estimating.</emphasis>"
+      ],
+      [
+        "The Office",
+        "And Road Nine. Is there anybody on Road Nine?",
+        "[running a finger down a list] And... Road <emphasis>Nine.</emphasis> [casual] Is there anybody <emphasis>on</emphasis> Road Nine?"
+      ],
+      [
+        "The Office",
+        "One? We can’t print one. To the nearest hundred.",
+        "[taken aback] <emphasis>One?</emphasis> [laughs] We can't <emphasis>print</emphasis> one. [crisp, correcting] To the nearest <emphasis>hundred.</emphasis>"
+      ],
+      [
+        "Inge",
+        "None, then.",
+        "[out of breath, hesitating, giving in] ... <emphasis>None,</emphasis> then."
+      ],
+      [
+        "The Office",
+        "Road Nine’s empty. Lovely. I’ll let the army know.",
+        "[writing it down, pleased] Road Nine's <emphasis>empty.</emphasis> <emphasis>Lovely.</emphasis> [light, already busy] I'll let the <emphasis>army</emphasis> know."
+      ],
+      [
+        "The Office",
+        "Prices, now. It only goes up. Watch the decimal points.",
+        "[turning a page, brisk] <emphasis>Prices,</emphasis> now. It only goes <emphasis>up.</emphasis> [sing-song warning] Watch the <emphasis>decimal</emphasis> points."
+      ],
+      [
+        "The Office",
+        "You’ll want to hurry through this one. They’re rounding.",
+        "[hushed, urgent] You'll want to <emphasis>hurry</emphasis> through this one. [ominous] They're... <emphasis>rounding.</emphasis>"
+      ],
+      [
+        "The Office",
+        "Hold on. It’s the colonel.",
+        "[hand over the receiver, hushed] Hold <emphasis>on.</emphasis> [awed] It's the <emphasis>colonel.</emphasis>"
+      ],
+      [
+        "The Office",
+        "How many? No, I’ve got that. How many?",
+        "[brisk, pen ready] How <emphasis>many?</emphasis> [impatient] No, I've <emphasis>got</emphasis> that. [voice dropping, shocked] How... <emphasis>many?</emphasis>"
+      ],
+      [
+        "The Office",
+        "All of them?",
+        "[very quiet, not believing it] <emphasis>All</emphasis> of them?"
+      ],
+      [
+        "The Office",
+        "Eleven hundred. Give or take the one.",
+        "[numb, writing] Eleven... <emphasis>hundred.</emphasis> [trying to be bright again] Give or take the <emphasis>one.</emphasis>"
+      ],
+      [
+        "The Office",
+        "Are you down there? Is anybody standing up?",
+        "[calling down a deep hole, far off, worried] Are you down <emphasis>there?</emphasis> Is <emphasis>anybody</emphasis> standing up?"
+      ],
+      [
+        "Inge",
+        "No.",
+        "[small, winded, at the bottom of a hole] ... <emphasis>No.</emphasis>"
+      ],
+      [
+        "The Office",
+        "Then we’ll put none.",
+        "[gentle, tidy, closing a book] Then we'll put... <emphasis>none.</emphasis>"
+      ],
+      [
+        "The Office",
+        "Who’s counting you?",
+        "[soft, curious, only just thinking of it] Who's counting <emphasis>you?</emphasis>"
+      ]
+    ]
+  },
+  "silo": {
+    "scene": "A steel room on springs a hundred feet under a field. Two missile officers with a key each, a crossword, and an alarm. Later the same room with the door shut for a hundred years and the air running out, and a brass pipe with an exquisitely polite butler at the other end of it.",
+    "who": {},
+    "lines": [
+      [
+        "Dill",
+        "Eleven across, sir. “It’s what we’re for.” Ten letters.",
+        "[idle, friendly, chewing a pencil] Eleven <emphasis>across,</emphasis> sir. [reading aloud] “It's what we're <emphasis>for.</emphasis>” [puzzled] Ten letters."
+      ],
+      [
+        "Dill",
+        "It’s marzipan. Is that in the book?",
+        "[reading a slip, light] It's <emphasis>marzipan.</emphasis> [frowning] Is that in the <emphasis>book?</emphasis>"
+      ],
+      [
+        "Dill",
+        "It’s goodnight. Is that in the book?",
+        "[reading a slip, light] It's <emphasis>goodnight.</emphasis> [frowning] Is that in the <emphasis>book?</emphasis>"
+      ],
+      [
+        "Dill",
+        "It’s hollyhock. Is that in the book?",
+        "[reading a slip, light] It's <emphasis>hollyhock.</emphasis> [frowning] Is that in the <emphasis>book?</emphasis>"
+      ],
+      [
+        "Dill",
+        "Oh. It’s in the book.",
+        "[very small, the smile going out of it] <emphasis>Oh.</emphasis> ... It's <emphasis>in</emphasis> the book."
+      ],
+      [
+        "Osgood",
+        "Is that the real one or the drill?",
+        "[low, very dry, very careful] Is that the <emphasis>real</emphasis> one... or the <emphasis>drill?</emphasis>"
+      ],
+      [
+        "Dill",
+        "It’s the same word. They cut the second word in March.",
+        "[careful, trying to be helpful] It's the <emphasis>same</emphasis> word. [apologetic] They <emphasis>cut</emphasis> the second word in <emphasis>March.</emphasis>"
+      ],
+      [
+        "Dill",
+        "I’ve got my key in. It takes both of us. That’s the safeguard.",
+        "[steady, a little breathless] I've got my key <emphasis>in.</emphasis> It takes <emphasis>both</emphasis> of us. [reciting, proud] That's the <emphasis>safeguard.</emphasis>"
+      ],
+      [
+        "Dill",
+        "One.",
+        "[braced, clear] <emphasis>One.</emphasis>"
+      ],
+      [
+        "Dill",
+        "Two.",
+        "[tighter, higher] <emphasis>Two.</emphasis>"
+      ],
+      [
+        "Dill",
+        "Three.",
+        "[shaky, eyes shut] ... <emphasis>Three.</emphasis>"
+      ],
+      [
+        "Dill",
+        "That’s it gone. It was quite loud, wasn’t it?",
+        "[dazed, making conversation] That's it <emphasis>gone.</emphasis> [nervous laugh] It was quite <emphasis>loud,</emphasis> wasn't it?"
+      ],
+      [
+        "Osgood",
+        "No.",
+        "[quiet, certain, letting go of something] ... <emphasis>No.</emphasis>"
+      ],
+      [
+        "Dill",
+        "Oh. All right.",
+        "[surprised, then relieved, then polite] <emphasis>Oh.</emphasis> ... All <emphasis>right.</emphasis>"
+      ],
+      [
+        "Dill",
+        "I don’t think there’s a button for no.",
+        "[looking all over the desk, sincere] I don't think there's a <emphasis>button</emphasis> for <emphasis>no.</emphasis>"
+      ],
+      [
+        "Dill",
+        "All nine. That’s never happened in the practice.",
+        "[hushed, awed in spite of herself] All <emphasis>nine.</emphasis> [swallowing] That's <emphasis>never</emphasis> happened in the <emphasis>practice.</emphasis>"
+      ],
+      [
+        "Dill",
+        "The other eight have gone. So it’s carried, eight to one.",
+        "[quiet, sorry, reporting a vote] The other <emphasis>eight</emphasis> have <emphasis>gone.</emphasis> [sighs] So it's <emphasis>carried,</emphasis> eight to one."
+      ],
+      [
+        "Command",
+        "Morning. That was a drill.",
+        "[breezy, cheerful, on a telephone] <emphasis>Morning!</emphasis> That was a <emphasis>drill.</emphasis>"
+      ],
+      [
+        "Osgood",
+        "It’s in the book.",
+        "[dry, holding something down] It's in the <emphasis>book.</emphasis>"
+      ],
+      [
+        "Command",
+        "It’s the same word, yes. We did wonder. Never mind. There’s hardly any of us to be cross with you.",
+        "[unbothered, drawling] It's the <emphasis>same</emphasis> word, yes. We did <emphasis>wonder.</emphasis> [brightly] Never <emphasis>mind!</emphasis> [chuckles] There's hardly <emphasis>any</emphasis> of us to be cross with you."
+      ],
+      [
+        "Dill",
+        "It’s warm, isn’t it? I’ve taken my watch off.",
+        "[short of breath, chatty, brave] It's <emphasis>warm,</emphasis> isn't it? [panting] I've taken my <emphasis>watch</emphasis> off."
+      ],
+      [
+        "Dill",
+        "The needle’s moved.",
+        "[quiet, trying not to alarm anybody] The <emphasis>needle's</emphasis> moved."
+      ],
+      [
+        "Dill",
+        "It’s on a timer. A hundred years. It’s so nobody does anything hasty.",
+        "[out of breath, kind, explaining] It's on a <emphasis>timer.</emphasis> A hundred <emphasis>years.</emphasis> [weak laugh] It's so nobody does anything <emphasis>hasty.</emphasis>"
+      ],
+      [
+        "Osgood",
+        "Could we have some air, please?",
+        "[into a brass pipe, hoarse, very polite] Could we have some <emphasis>air,</emphasis> please?"
+      ],
+      [
+        "Osgood",
+        "Hello? Who’s down there?",
+        "[into a brass pipe, startled, hoarse] <emphasis>Hello?</emphasis> Who's down <emphasis>there?</emphasis>"
+      ],
+      [
+        "Osgood",
+        "We’ve got a very big gun.",
+        "[into a brass pipe, trying to sound dangerous, short of breath] We've got a <emphasis>very</emphasis> big <emphasis>gun.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "How awful for you. I’m afraid the gentleman downstairs is using it.",
+        "[exquisitely sorry, hushed] How <emphasis>awful</emphasis> for you. [regretful, immovable] I'm afraid the gentleman <emphasis>downstairs</emphasis> is using it."
+      ],
+      [
+        "Mr Crisp",
+        "This is the gentleman’s residence. He’s asleep. May I say who isn’t calling?",
+        "[formal, hushed] This is the gentleman's <emphasis>residence.</emphasis> [softer] He's <emphasis>asleep.</emphasis> [silky] May I say who <emphasis>isn't</emphasis> calling?"
+      ],
+      [
+        "Mr Crisp",
+        "There’s no need for that. It’s a brass pipe.",
+        "[gently wounded] There's <emphasis>no</emphasis> need for that. [patient, as if to a child] It's a brass <emphasis>pipe.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "I’ll certainly pass that on. He’s not to be woken until it’s over.",
+        "[writing it down, soothing] I'll <emphasis>certainly</emphasis> pass that on. [lowering his voice] He's not to be <emphasis>woken</emphasis> until it's <emphasis>over.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "He’s asleep, you see. He uses rather a lot when he’s asleep. It’s the candles.",
+        "[confiding, hushed] He's <emphasis>asleep,</emphasis> you see. He uses rather a <emphasis>lot</emphasis> when he's asleep. [sighs, fond] It's the <emphasis>candles.</emphasis>"
+      ],
+      [
+        "Osgood",
+        "There are two of us.",
+        "[hoarse, short of air, still polite] There are... <emphasis>two</emphasis> of us."
+      ],
+      [
+        "Mr Crisp",
+        "Forty-one billion, sir, to two. I did the sum for you.",
+        "[courteous, reading a figure] Forty-one <emphasis>billion,</emphasis> sir, to... <emphasis>two.</emphasis> [kind] I did the <emphasis>sum</emphasis> for you."
+      ],
+      [
+        "Dill",
+        "I could hold my breath. I’m quite good at it. I came second once.",
+        "[shy, meaning it, short of air] I could hold my <emphasis>breath.</emphasis> I'm quite <emphasis>good</emphasis> at it. [small proud smile] I came <emphasis>second</emphasis> once."
+      ],
+      [
+        "Dill",
+        "Right-o. Time me.",
+        "[bright, brave] Right-<emphasis>o.</emphasis> [gasps] <emphasis>Time</emphasis> me."
+      ],
+      [
+        "Dill",
+        "That’s ever so kind. I’ll do the crossword quietly.",
+        "[touched, close to tears, light] That's ever so <emphasis>kind.</emphasis> [sniffs] I'll do the crossword... <emphasis>quietly.</emphasis>"
+      ],
+      [
+        "Dill",
+        "It was “deterrence”. Eleven across. It fits, too. That’s the awful thing.",
+        "[faint, breathless, pleased with the answer] It was... “<emphasis>deterrence</emphasis>”. Eleven across. [wondering] It <emphasis>fits,</emphasis> too. [quiet] That's the <emphasis>awful</emphasis> thing."
+      ],
+      [
+        "Dill",
+        "Sir? What’s a seven-letter word for “sorry”?",
+        "[very faint, drowsy, almost gone] <emphasis>Sir?</emphasis> ... What's a seven-letter word for... “<emphasis>sorry</emphasis>”?"
+      ]
+    ]
+  },
+  "note": {
+    "scene": "The back row of an orchestra under a palace balcony, at night, in the rain, in the middle of an anthem. Two percussionists talk out of the sides of their mouths. Overhead, through a big loudspeaker, a politician. At the end, under the rubble, a small brass clock.",
+    "who": {},
+    "lines": [
+      [
+        "Wick",
+        "Nervous?",
+        "[hushed, sideways, twinkling] <emphasis>Nervous?</emphasis>"
+      ],
+      [
+        "Rémy",
+        "It’s only the one.",
+        "[muttering, tense, hardly moving his lips] It's only the <emphasis>one.</emphasis>"
+      ],
+      [
+        "Wick",
+        "They’re the worst. I’ve got two. If I drop one, there’s another.",
+        "[hushed, an old hand] They're the <emphasis>worst.</emphasis> I've got <emphasis>two.</emphasis> [pleased] If I <emphasis>drop</emphasis> one, there's <emphasis>another.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "My friends. I said my first word not far from here. It was “rent”.",
+        "[warm, rolling, through a loudspeaker] My <emphasis>friends!</emphasis> I said my first <emphasis>word</emphasis> not far from here. [modest, thrilling] It was... “<emphasis>rent</emphasis>”."
+      ],
+      [
+        "Wick",
+        "What do you do the rest of the time?",
+        "[hushed, truly curious] What do you <emphasis>do</emphasis> the rest of the time?"
+      ],
+      [
+        "Rémy",
+        "Count.",
+        "[short, concentrating] <emphasis>Count.</emphasis>"
+      ],
+      [
+        "Wick",
+        "What are you on?",
+        "[hushed, innocent] What are you <emphasis>on?</emphasis>"
+      ],
+      [
+        "Rémy",
+        "Don’t.",
+        "[pleading through his teeth] <emphasis>Don't.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "Tomorrow will be a lot like today, only tomorrow.",
+        "[huge, thrilling, empty] <emphasis>Tomorrow...</emphasis> will be a <emphasis>lot</emphasis> like <emphasis>today!</emphasis> Only... <emphasis>tomorrow!</emphasis>"
+      ],
+      [
+        "Wick",
+        "Bram’s not moved since the second movement. Nobody’s liked to say.",
+        "[hushed, delicate] Bram's not <emphasis>moved</emphasis> since the second <emphasis>movement.</emphasis> [lower] Nobody's liked to <emphasis>say.</emphasis>"
+      ],
+      [
+        "Wick",
+        "Thirty-six years I’ve sat next to this. I’ve never once heard what you do.",
+        "[hushed, marvelling] Thirty-six <emphasis>years</emphasis> I've sat next to this. I've never <emphasis>once</emphasis> heard what you <emphasis>do.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "Is that on?",
+        "[off guard, too close to the microphone] Is that <emphasis>on?</emphasis>"
+      ],
+      [
+        "Wick",
+        "Here it comes.",
+        "[breathless, thrilled] Here it <emphasis>comes!</emphasis>"
+      ],
+      [
+        "Wick",
+        "Oh, that was lovely.",
+        "[moved, close to tears] <emphasis>Oh,</emphasis> that was... <emphasis>lovely.</emphasis>"
+      ],
+      [
+        "Gideon",
+        "Was that one of mine?",
+        "[startled, hopeful, to somebody beside him] Was that one of <emphasis>mine?</emphasis>"
+      ],
+      [
+        "Wick",
+        "That’s a bar early.",
+        "[kind, wincing] That's a <emphasis>bar</emphasis> early."
+      ],
+      [
+        "Wick",
+        "That’s a few bars early.",
+        "[kind, wincing] That's a <emphasis>few</emphasis> bars early."
+      ],
+      [
+        "Wick",
+        "That’s quite a lot of bars early.",
+        "[kind, wincing, trying to count] That's quite a <emphasis>lot</emphasis> of bars early."
+      ],
+      [
+        "Crowd man",
+        "Ahem.",
+        "[clears throat] [far off, in a silent square, embarrassed] <emphasis>Ahem.</emphasis>"
+      ],
+      [
+        "Wick",
+        "That was you, that bit.",
+        "[gentle, leaning over] That was <emphasis>you,</emphasis> that bit."
+      ],
+      [
+        "Wick",
+        "There it is.",
+        "[satisfied, soft] There it <emphasis>is.</emphasis>"
+      ],
+      [
+        "Wick",
+        "Is that sand?",
+        "[puzzled, squinting] Is that... <emphasis>sand?</emphasis>"
+      ],
+      [
+        "Gideon",
+        "It’s concrete. I opened it myself.",
+        "[booming, reassuring, very sure] It's <emphasis>concrete!</emphasis> I opened it <emphasis>myself!</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nine o’clock. On the dot.",
+        "[soft, impressed] <emphasis>Nine</emphasis> o'clock. On the <emphasis>dot.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nine o’clock, that was.",
+        "[matter of fact, lying on his side] Nine o'clock, that <emphasis>was.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’re the only one all day who’s been on time.",
+        "[tender, meaning it] You're the <emphasis>only</emphasis> one all day who's been on <emphasis>time.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I wouldn’t worry. Nobody up there could hear it for the clapping.",
+        "[comforting, gossipy] I wouldn't <emphasis>worry.</emphasis> Nobody up there could <emphasis>hear</emphasis> it for the <emphasis>clapping.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It was a lovely note. It was somebody else’s bar.",
+        "[kind, precise] It was a <emphasis>lovely</emphasis> note. [sighs] It was somebody else's <emphasis>bar.</emphasis>"
+      ]
+    ]
+  },
+  "quick": {
+    "scene": "Seven strangers, one after another, each busy at an ordinary job for a few seconds before it kills them: a lift, a coal mine, the roof of a train, a telephone exchange, a statue, a scaffold, a bread queue.",
+    "who": {},
+    "lines": [
+      [
+        "A lady",
+        "Nine, please.",
+        "[gracious, smiling] <emphasis>Nine,</emphasis> please."
+      ],
+      [
+        "A lady",
+        "You must see all sorts.",
+        "[making conversation, warm] You must see <emphasis>all</emphasis> sorts."
+      ],
+      [
+        "A lady",
+        "Is this nine?",
+        "[falling, politely puzzled, voice rising] Is this... <emphasis>nine?</emphasis>"
+      ],
+      [
+        "Old Gant",
+        "There’s nothing above us but a lift shaft. Go on.",
+        "[clears throat] [easy, certain] There's <emphasis>nothing</emphasis> above us but a <emphasis>lift</emphasis> shaft. Go <emphasis>on.</emphasis>"
+      ],
+      [
+        "Old Gant",
+        "What’s that rumbling?",
+        "[idle, looking up] What's that <emphasis>rumbling?</emphasis>"
+      ],
+      [
+        "Old Gant",
+        "It’s only the eight fifteen.",
+        "[satisfied, relaxing] It's only the eight <emphasis>fifteen.</emphasis>"
+      ],
+      [
+        "Conductor",
+        "Tickets, please.",
+        "[shouting over the wind, official] <emphasis>Tickets,</emphasis> please!"
+      ],
+      [
+        "Passenger",
+        "I’m on the roof.",
+        "[shouting over the wind, reasonable] I'm on the <emphasis>roof!</emphasis>"
+      ],
+      [
+        "Conductor",
+        "Then it’s a roof ticket.",
+        "[shouting, unmoved, writing it out] Then it's a <emphasis>roof</emphasis> ticket!"
+      ],
+      [
+        "Passenger",
+        "I’d turn round, if I were you.",
+        "[eyes going past somebody, careful] I'd... turn <emphasis>round,</emphasis> if I were <emphasis>you.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’re going through them quite quickly.",
+        "[dry, one eyebrow up] You're going through them quite <emphasis>quickly.</emphasis>"
+      ],
+      [
+        "Signal box",
+        "Which tunnel for the eight fifteen? The empty one or the other one?",
+        "[bored, on a bad line] Which <emphasis>tunnel</emphasis> for the eight fifteen? The <emphasis>empty</emphasis> one... or the <emphasis>other</emphasis> one?"
+      ],
+      [
+        "Operator",
+        "That’s the empty one.",
+        "[smooth, automatic, half a yawn] That's the <emphasis>empty</emphasis> one."
+      ],
+      [
+        "Signal box",
+        "Ta.",
+        "[already hanging up] <emphasis>Ta.</emphasis>"
+      ],
+      [
+        "Crowd man",
+        "Down with him!",
+        "[roaring up from a crowd] <emphasis>Down</emphasis> with him!"
+      ],
+      [
+        "Statue",
+        "I’m not him.",
+        "[through his teeth, not moving] I'm not <emphasis>him.</emphasis>"
+      ],
+      [
+        "Crowd woman",
+        "It talks! Get the rope!",
+        "[shrieking, delighted] It <emphasis>talks!</emphasis> Get the <emphasis>rope!</emphasis>"
+      ],
+      [
+        "Statue",
+        "I’m on till six!",
+        "[wailing, toppling over] I'm on till <emphasis>six!</emphasis>"
+      ],
+      [
+        "Hangman",
+        "Let’s have a look at it.",
+        "[quiet, pleased with the work] Let's have a <emphasis>look</emphasis> at it."
+      ],
+      [
+        "Mrs Aske",
+        "Is this the queue for bread?",
+        "[sweet, out of breath from the steps] Is <emphasis>this</emphasis> the queue for <emphasis>bread?</emphasis>"
+      ],
+      [
+        "Hangman",
+        "No, love, this is—",
+        "[kind, turning round] No, <emphasis>love,</emphasis> this is—"
+      ],
+      [
+        "Mrs Aske",
+        "I’ll just lean here.",
+        "[relieved, settling her weight] I'll just... <emphasis>lean</emphasis> here."
+      ],
+      [
+        "Mrs Aske",
+        "One loaf, please.",
+        "[ancient, hardly any voice left, triumphant] One... <emphasis>loaf,</emphasis> please."
+      ],
+      [
+        "Helmi",
+        "We’ve just sold out.",
+        "[tired, sorry, closing a shutter] We've... just <emphasis>sold</emphasis> out."
+      ]
+    ]
+  },
+  "date": {
+    "scene": "A small red restaurant, very late, two candles. A small brass alarm clock in a bow tie is on a date with somebody who has just died, and is trying very hard. Close, shy, funny, tender. A waiter who has not sat down for thirty years.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "You came.",
+        "[soft, hardly believing it] You... <emphasis>came.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I mean, you died. But you came.",
+        "[flustered, correcting himself] I <emphasis>mean,</emphasis> you <emphasis>died.</emphasis> [shy, glowing] But you <emphasis>came.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s always a date. It’s the twenty-seventh.",
+        "[prim, then shy] It's <emphasis>always</emphasis> a date. It's the twenty-<emphasis>seventh.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s the same face. It’s only ever the one. Thank you.",
+        "[modest, flattered] It's the <emphasis>same</emphasis> face. It's only ever the <emphasis>one.</emphasis> [very small] Thank you."
+      ],
+      [
+        "Clock",
+        "You. I thought you’d like to sit near somebody you knew.",
+        "[gentle, a little proud of the idea] <emphasis>You.</emphasis> I thought you'd like to sit near somebody you <emphasis>knew.</emphasis>"
+      ],
+      [
+        "Waiter",
+        "Are we ready?",
+        "[velvety, exhausted] Are we... <emphasis>ready?</emphasis>"
+      ],
+      [
+        "Waiter",
+        "Forty minutes.",
+        "[flat, regretful] Forty <emphasis>minutes.</emphasis>"
+      ],
+      [
+        "Waiter",
+        "It’s somebody’s Tuesday.",
+        "[confidential, recommending it] It's somebody's... <emphasis>Tuesday.</emphasis>"
+      ],
+      [
+        "Waiter",
+        "There’s a queue.",
+        "[sighs] There's a <emphasis>queue.</emphasis>"
+      ],
+      [
+        "Waiter",
+        "No rush.",
+        "[putting down a bill, immensely tired] No <emphasis>rush.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Worth it. It’s hot all the way down.",
+        "[eager] <emphasis>Worth</emphasis> it. It's hot <emphasis>all</emphasis> the way down."
+      ],
+      [
+        "Clock",
+        "It was a nice one, as well.",
+        "[wistful] It was a <emphasis>nice</emphasis> one, as well."
+      ],
+      [
+        "Clock",
+        "There’s always a queue. I’ve stood in it. I am it, really.",
+        "[rueful] There's <emphasis>always</emphasis> a queue. I've <emphasis>stood</emphasis> in it. [thinking about it] I <emphasis>am</emphasis> it, really."
+      ],
+      [
+        "Clock",
+        "So. What do you do?",
+        "[clears throat] [trying to be casual] <emphasis>So.</emphasis> What do you... <emphasis>do?</emphasis>"
+      ],
+      [
+        "Clock",
+        "You had. I’ve seen the rail.",
+        "[wincing, kind] You <emphasis>had.</emphasis> I've seen the <emphasis>rail.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I know. I’ve been to all of them. You were very good in the crater.",
+        "[admiring, shy] I <emphasis>know.</emphasis> I've been to <emphasis>all</emphasis> of them. You were <emphasis>very</emphasis> good in the crater."
+      ],
+      [
+        "Clock",
+        "I go round. It sounds more glamorous than it is.",
+        "[modest] I go <emphasis>round.</emphasis> [sighs] It sounds more <emphasis>glamorous</emphasis> than it is."
+      ],
+      [
+        "Clock",
+        "Don’t look round.",
+        "[tense, fast, hardly moving] Don't look <emphasis>round.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You looked.",
+        "[crushed, quiet] You <emphasis>looked.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s only a photograph. It’s me, with my back off.",
+        "[mortified, getting it over with] It's only a <emphasis>photograph.</emphasis> [very small] It's <emphasis>me,</emphasis> with my <emphasis>back</emphasis> off."
+      ],
+      [
+        "Clock",
+        "I needed the money.",
+        "[tiny, dignified] I needed the <emphasis>money.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nobody has. They’ve taxed it, and banned it, and fought about it twice, and nobody’s had the lid up.",
+        "[bitter little laugh] <emphasis>Nobody</emphasis> has. They've <emphasis>taxed</emphasis> it, and <emphasis>banned</emphasis> it, and fought about it <emphasis>twice,</emphasis> and nobody's had the <emphasis>lid</emphasis> up."
+      ],
+      [
+        "Clock",
+        "It’s me. With my back off. I needed the money.",
+        "[hushed, ashamed] It's <emphasis>me.</emphasis> With my back <emphasis>off.</emphasis> [sighs] I needed the money."
+      ],
+      [
+        "Clock",
+        "It’s only wheels. People are always ever so disappointed.",
+        "[touched, wry] It's only <emphasis>wheels.</emphasis> People are always <emphasis>ever</emphasis> so disappointed."
+      ],
+      [
+        "Clock",
+        "It’s four minutes past. You could have asked.",
+        "[hurt, prim] It's four minutes <emphasis>past.</emphasis> You could have <emphasis>asked.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s my face you’re reading.",
+        "[self-conscious, small] That's my <emphasis>face</emphasis> you're reading."
+      ],
+      [
+        "Clock",
+        "Have you got somewhere to be?",
+        "[wounded, light] Have you got somewhere to <emphasis>be?</emphasis>"
+      ],
+      [
+        "Clock",
+        "I’m over here.",
+        "[clears throat] [patient] I'm over <emphasis>here.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You didn’t look once.",
+        "[amazed, melting] You didn't look <emphasis>once.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Do you know how rare that is? People can’t help it. It’s my whole face.",
+        "[delighted, laughing] Do you know how <emphasis>rare</emphasis> that is? People can't <emphasis>help</emphasis> it. It's my <emphasis>whole</emphasis> face."
+      ],
+      [
+        "Clock",
+        "You looked at the time. It’s all right. Everybody does.",
+        "[gentle, disappointed, hiding it] You looked at the <emphasis>time.</emphasis> It's all <emphasis>right.</emphasis> Everybody does."
+      ],
+      [
+        "Clock",
+        "You looked at the time quite a lot. It’s all right. Everybody does.",
+        "[brave, hurt] You looked at the time quite a <emphasis>lot.</emphasis> It's all <emphasis>right.</emphasis> Everybody does."
+      ],
+      [
+        "Clock",
+        "Can I ask you something?",
+        "[nervous, very soft] Can I <emphasis>ask</emphasis> you something?"
+      ],
+      [
+        "Clock",
+        "If I gave you five minutes. Would you spend them with me?",
+        "[almost a whisper, all in one breath] If I gave you five <emphasis>minutes...</emphasis> would you spend them with <emphasis>me?</emphasis>"
+      ],
+      [
+        "Clock",
+        "Oh.",
+        "[gasps] [overjoyed, very small] <emphasis>Oh.</emphasis>"
+      ],
+      [
+        "Clock",
+        "That’s what I’d have said.",
+        "[amused, fond] That's what <emphasis>I'd</emphasis> have said."
+      ],
+      [
+        "Clock",
+        "No. No, that’s fair. People mostly want them for each other.",
+        "[quick, brave] No. <emphasis>No,</emphasis> that's fair. [soft] People mostly want them for each <emphasis>other.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Sorry. My hands do that.",
+        "[embarrassed, giggling] <emphasis>Sorry.</emphasis> My <emphasis>hands</emphasis> do that."
+      ],
+      [
+        "Clock",
+        "You already have. You all have.",
+        "[quiet, true] You already <emphasis>have.</emphasis> You <emphasis>all</emphasis> have."
+      ],
+      [
+        "Clock",
+        "You do the minutes. I’ll do the years.",
+        "[playful] You do the <emphasis>minutes.</emphasis> I'll do the <emphasis>years.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It is, yes. That’s me.",
+        "[deflated, dry] It <emphasis>is,</emphasis> yes. That's <emphasis>me.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Oh, no.",
+        "[sudden horror] Oh, <emphasis>no.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Not now. I always do this.",
+        "[desperate, mortified] Not <emphasis>now!</emphasis> I <emphasis>always</emphasis> do this!"
+      ],
+      [
+        "Clock",
+        "I’m so sorry.",
+        "[shouting over his own bell, mortified] I'm so <emphasis>sorry!</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s every night.",
+        "[shouting over a bell, helpless] It's every <emphasis>night!</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s nearly finished.",
+        "[shouting over a bell, pleading] It's nearly <emphasis>finished!</emphasis>"
+      ],
+      [
+        "Clock",
+        "One more.",
+        "[shouting over a bell, wincing] One <emphasis>more!</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nobody died.",
+        "[out of breath, amazed, in the silence after] Nobody <emphasis>died.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nobody new, anyway. That was nice.",
+        "[honest, then tender] Nobody <emphasis>new,</emphasis> anyway. [soft] That was <emphasis>nice.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s always the same time.",
+        "[smiling, sad] It's <emphasis>always</emphasis> the same time."
+      ],
+      [
+        "Clock",
+        "Is it? I’ll take your word.",
+        "[dry, fond] <emphasis>Is</emphasis> it? I'll take your <emphasis>word.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Yes. They’ll be wondering where you are. All of them.",
+        "[letting go, gentle] <emphasis>Yes.</emphasis> They'll be wondering where you <emphasis>are.</emphasis> [looking round the room] <emphasis>All</emphasis> of them."
+      ]
+    ]
+  },
+  "bed": {
+    "scene": "An enormous bed by candlelight, deep under the ground. In it, the richest man in the world, a hundred and eleven years old and wide awake, among thirty paid lookalikes who are asleep. A butler with an empty tray. Then a small brass alarm clock, who has come for him, and a game of chess on the blankets.",
+    "who": {},
+    "lines": [
+      [
+        "Mr Crisp",
+        "Good morning, sir. You’re alive.",
+        "[hushed, courteous, a touch surprised] Good <emphasis>morning,</emphasis> sir. You're... <emphasis>alive.</emphasis>"
+      ],
+      [
+        "Everard",
+        "Still?",
+        "[thin, disappointed, dry] <emphasis>Still?</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "It was close. He came at four. He looked at all thirty-one of you for about an hour, and then he took Thursdays.",
+        "[confiding, grave] It was <emphasis>close.</emphasis> He came at <emphasis>four.</emphasis> He looked at all thirty-one of you for about an <emphasis>hour,</emphasis> [regretful] and then he took... <emphasis>Thursdays.</emphasis>"
+      ],
+      [
+        "Decoy",
+        "Is that six? That’s me done, then.",
+        "[waking up, thick, cheerful] Is that <emphasis>six?</emphasis> [yawning] That's <emphasis>me</emphasis> done, then."
+      ],
+      [
+        "Mr Crisp",
+        "Same face tomorrow, please.",
+        "[crisp, courteous] Same <emphasis>face</emphasis> tomorrow, please."
+      ],
+      [
+        "Everard",
+        "Do I know any of these people?",
+        "[thin, uneasy, looking about] Do I <emphasis>know</emphasis> any of these people?"
+      ],
+      [
+        "Mr Crisp",
+        "No, sir. They’re you. It’s eleven an hour, and dental.",
+        "[smooth] <emphasis>No,</emphasis> sir. They're <emphasis>you.</emphasis> [discreet] It's eleven an <emphasis>hour,</emphasis> and dental."
+      ],
+      [
+        "Mr Crisp",
+        "Forty-one billion, sir. Minutes. It’s seventy-eight thousand years.",
+        "[reverent] Forty-one <emphasis>billion,</emphasis> sir. <emphasis>Minutes.</emphasis> It's seventy-eight <emphasis>thousand</emphasis> years."
+      ],
+      [
+        "Mr Crisp",
+        "You’ve had four of them this morning. You didn’t care for any.",
+        "[delicate] You've had <emphasis>four</emphasis> of them this morning. [regretful] You didn't care for <emphasis>any.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "Two officers, sir. They wanted some air.",
+        "[light, dismissing it] Two <emphasis>officers,</emphasis> sir. They wanted some <emphasis>air.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "I told them you were using it. They’ve stopped now, so it’s all yours.",
+        "[soothing] I told them you were <emphasis>using</emphasis> it. [pleased to report it] They've <emphasis>stopped</emphasis> now, so it's <emphasis>all</emphasis> yours."
+      ],
+      [
+        "Mr Crisp",
+        "One of them said something. I wrote it down.",
+        "[handing over a card] One of them <emphasis>said</emphasis> something. I wrote it <emphasis>down.</emphasis>"
+      ],
+      [
+        "Mr Crisp",
+        "Everyone, sir. There’s a soldier with one of your rifles and none of your trousers. There’s an Emil in your works. There’s a Helmi in your bread.",
+        "[patient, as if listing the silver] <emphasis>Everyone,</emphasis> sir. There's a <emphasis>soldier</emphasis> with one of your rifles and <emphasis>none</emphasis> of your trousers. There's an <emphasis>Emil</emphasis> in your works. [thinking] There's a <emphasis>Helmi</emphasis> in your bread."
+      ],
+      [
+        "Everard",
+        "I’ve never met them.",
+        "[thin, a little defensive] I've never <emphasis>met</emphasis> them."
+      ],
+      [
+        "Mr Crisp",
+        "Nobody has, sir. It’s very well run.",
+        "[proud] <emphasis>Nobody</emphasis> has, sir. It's <emphasis>very</emphasis> well run."
+      ],
+      [
+        "Mr Crisp",
+        "Lie down, sir. Look like somebody else.",
+        "[quick, hushed, frightened for once] Lie <emphasis>down,</emphasis> sir. Look like somebody <emphasis>else.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Not you.",
+        "[light, walking along a row, looking at faces] Not <emphasis>you.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Agency.",
+        "[unimpressed] <emphasis>Agency.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Hello again.",
+        "[passing somebody he knows, polite] Hello <emphasis>again.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There you are.",
+        "[soft, stopping] <emphasis>There</emphasis> you are."
+      ],
+      [
+        "Everard",
+        "How did you know?",
+        "[thin, caught] How did you <emphasis>know?</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’re the only one in here who isn’t asleep.",
+        "[gentle, almost sorry for him] You're the <emphasis>only</emphasis> one in here who isn't <emphasis>asleep.</emphasis>"
+      ],
+      [
+        "Everard",
+        "I can pay.",
+        "[quick, dry, sitting up] I can <emphasis>pay.</emphasis>"
+      ],
+      [
+        "Clock",
+        "What with?",
+        "[truly curious] What <emphasis>with?</emphasis>"
+      ],
+      [
+        "Everard",
+        "Forty-one billion minutes.",
+        "[thin, proud] Forty-one <emphasis>billion</emphasis> minutes."
+      ],
+      [
+        "Clock",
+        "You want to buy time. With time.",
+        "[slow, enjoying it] You want to <emphasis>buy</emphasis> time. [dry] With... <emphasis>time.</emphasis>"
+      ],
+      [
+        "Clock",
+        "People do. Go on, then. We’ll play for it. You’ve still got some left.",
+        "[amiable] <emphasis>People</emphasis> do. [brisk] Go <emphasis>on,</emphasis> then. We'll <emphasis>play</emphasis> for it. [quiet] You've still got some <emphasis>left.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’re gold. You’ve got fifteen of them. They’ve all been you.",
+        "[setting out the pieces] You're <emphasis>gold.</emphasis> You've got <emphasis>fifteen</emphasis> of them. [quiet, meaning it] They've all been <emphasis>you.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I only want the king. I’m not fussy how I get there.",
+        "[pleasant, terrible] I only want the <emphasis>king.</emphasis> I'm not <emphasis>fussy</emphasis> how I get there."
+      ],
+      [
+        "Clock",
+        "Check. You can put somebody in front of it.",
+        "[crisp] <emphasis>Check.</emphasis> [helpful] You can put <emphasis>somebody</emphasis> in front of it."
+      ],
+      [
+        "Clock",
+        "Check.",
+        "[crisp] <emphasis>Check.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Check. Somebody else, then.",
+        "[crisp] <emphasis>Check.</emphasis> [mild] Somebody <emphasis>else,</emphasis> then."
+      ],
+      [
+        "Clock",
+        "Check. You can keep doing this. You did. That’s how you’re here.",
+        "[crisp] <emphasis>Check.</emphasis> [conversational] You can <emphasis>keep</emphasis> doing this. You <emphasis>did.</emphasis> [quiet] That's how you're <emphasis>here.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Check. Or you could tip it over. Nobody ever does.",
+        "[crisp] <emphasis>Check.</emphasis> [offhand] Or you could tip it <emphasis>over.</emphasis> [wistful] Nobody <emphasis>ever</emphasis> does."
+      ],
+      [
+        "Clock",
+        "Five forty-one. One boot. The first thing I got asked was if it was Thursday.",
+        "[remembering, fond] Five <emphasis>forty</emphasis>-one. One <emphasis>boot.</emphasis> The first thing I got asked was if it was <emphasis>Thursday.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Five forty-one. The gate was locked from the outside.",
+        "[quiet, flat] Five forty-one. The gate was <emphasis>locked</emphasis> from the <emphasis>outside.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Six thirty-one. A slice of bread.",
+        "[reading a label] Six thirty-<emphasis>one.</emphasis> [soft] A slice of <emphasis>bread.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Quarter past nine. There was still flour on the door.",
+        "[quiet, seeing it] Quarter past <emphasis>nine.</emphasis> There was still <emphasis>flour</emphasis> on the door."
+      ],
+      [
+        "Clock",
+        "Noon. It was a very good headline.",
+        "[dry] <emphasis>Noon.</emphasis> It was a <emphasis>very</emphasis> good headline."
+      ],
+      [
+        "Clock",
+        "Twenty to midnight. It’s only a word.",
+        "[light, brittle] Twenty to <emphasis>midnight.</emphasis> It's only a <emphasis>word.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Ten past three. The heater had just come on.",
+        "[sorry about it] Ten past <emphasis>three.</emphasis> [sighs] The heater had <emphasis>just</emphasis> come on."
+      ],
+      [
+        "Clock",
+        "Twenty past six. It said not to lean over it.",
+        "[tutting] Twenty past <emphasis>six.</emphasis> It <emphasis>said</emphasis> not to lean over it."
+      ],
+      [
+        "Clock",
+        "Five past two. It came out perfect.",
+        "[admiring, awful] Five past <emphasis>two.</emphasis> It came out... <emphasis>perfect.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Twenty past eleven. The paint was still wet.",
+        "[dry, quiet] Twenty past <emphasis>eleven.</emphasis> The paint was still <emphasis>wet.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Quarter to nine. One sentence.",
+        "[brief] Quarter to <emphasis>nine.</emphasis> One <emphasis>sentence.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nine o’clock. I was holding the microphone.",
+        "[a little guilty] <emphasis>Nine</emphasis> o'clock. I was <emphasis>holding</emphasis> the microphone."
+      ],
+      [
+        "Clock",
+        "Five forty-one. It balanced.",
+        "[neat, empty] Five forty-one. It <emphasis>balanced.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Five past seven. It was in the book.",
+        "[flat, tired] Five past <emphasis>seven.</emphasis> It was in the <emphasis>book.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nineteen minutes to eight. The floors were lovely.",
+        "[tender] Nineteen minutes to <emphasis>eight.</emphasis> [soft] The <emphasis>floors</emphasis> were lovely."
+      ],
+      [
+        "Clock",
+        "Took you long enough. That was everybody.",
+        "[tired of him] Took you long <emphasis>enough.</emphasis> [quiet] That was <emphasis>everybody.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There. That’s the first thing you’ve ever paid for yourself.",
+        "[satisfied, kind] <emphasis>There.</emphasis> That's the first thing you've <emphasis>ever</emphasis> paid for <emphasis>yourself.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You didn’t put anybody in front.",
+        "[stunned, very quiet] You didn't put <emphasis>anybody</emphasis> in front."
+      ],
+      [
+        "Clock",
+        "I’ve been doing this since there was a this. That’s the first time.",
+        "[shaken, small] I've been doing this since there <emphasis>was</emphasis> a this. That's the <emphasis>first</emphasis> time."
+      ],
+      [
+        "Everard",
+        "What happens to them?",
+        "[thin, asking it for the first time in his life] What happens to <emphasis>them?</emphasis>"
+      ],
+      [
+        "Clock",
+        "They’re all still up there. Every one of them’s still in the middle of it. Nobody’s finished. You can go back through, if you like. It’s on your way out.",
+        "[matter of fact, gentle] They're all still up <emphasis>there.</emphasis> Every one of them's still in the <emphasis>middle</emphasis> of it. Nobody's <emphasis>finished.</emphasis> [offhand, kind] You can go back <emphasis>through,</emphasis> if you like. It's on your way <emphasis>out.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’ll get a second or so with each. It isn’t much. It’s what they get.",
+        "[quiet, honest] You'll get a <emphasis>second</emphasis> or so with each. It isn't <emphasis>much.</emphasis> [soft] It's what <emphasis>they</emphasis> get."
+      ],
+      [
+        "Decoy",
+        "Do we still get paid?",
+        "[from under a blanket, worried] Do we still get <emphasis>paid?</emphasis>"
+      ]
+    ]
+  },
+  "up": {
+    "scene": "The way back up through everybody you have been. A small brass alarm clock, quiet now, talks to somebody who is back in the second where it all began. Tender, dry, unhurried.",
+    "who": {},
+    "lines": [
+      [
+        "Clock",
+        "Well done. You’re the only one who ever has.",
+        "[much too smooth, smiling] Well <emphasis>done.</emphasis> You're the <emphasis>only</emphasis> one who <emphasis>ever</emphasis> has."
+      ],
+      [
+        "Clock",
+        "Nobody’s died all day. I’ve just been stood here.",
+        "[at a loose end, uneasy] Nobody's <emphasis>died</emphasis> all day. [sighs] I've just been <emphasis>stood</emphasis> here."
+      ],
+      [
+        "Clock",
+        "You could always ask me.",
+        "[quiet, a hint] You could always <emphasis>ask</emphasis> me."
+      ],
+      [
+        "Clock",
+        "Yes.",
+        "[soft, relieved that somebody asked] ... <emphasis>Yes.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There you go. Still five forty-one.",
+        "[gentle, arriving] There you <emphasis>go.</emphasis> <emphasis>Still</emphasis> five forty-one."
+      ],
+      [
+        "Clock",
+        "That was everybody. It took you about a second.",
+        "[quiet, impressed] That was <emphasis>everybody.</emphasis> It took you about a <emphasis>second.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You let every single one of them off. I’ve been counting since there was a since, and I’ve never had to write that down.",
+        "[shaken, soft] You let every <emphasis>single</emphasis> one of them <emphasis>off.</emphasis> [wondering] I've been counting since there was a <emphasis>since,</emphasis> and I've <emphasis>never</emphasis> had to write that down."
+      ],
+      [
+        "Clock",
+        "You let some of them off, on the way up. I noticed. I notice everything, it’s all I’m for.",
+        "[warm] You let <emphasis>some</emphasis> of them off, on the way up. I <emphasis>noticed.</emphasis> [dry] I notice <emphasis>everything,</emphasis> it's all I'm for."
+      ],
+      [
+        "Clock",
+        "You let one or two of them off, on the way up. I noticed.",
+        "[fair, quiet] You let one or <emphasis>two</emphasis> of them off, on the way up. I <emphasis>noticed.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You did it all again on the way up, exactly the same. People do.",
+        "[not unkind, tired] You did it all <emphasis>again</emphasis> on the way up, <emphasis>exactly</emphasis> the same. [sighs] People <emphasis>do.</emphasis>"
+      ],
+      [
+        "Clock",
+        "No. Hang on. That isn’t everybody.",
+        "[stopping, counting again] No. Hang <emphasis>on.</emphasis> That <emphasis>isn't</emphasis> everybody."
+      ],
+      [
+        "Clock",
+        "There’s one in between. Nobody’s ever noticed him. He’s why it’s stuck.",
+        "[hushed, working it out] There's one in <emphasis>between.</emphasis> Nobody's ever <emphasis>noticed</emphasis> him. [slowly] He's why it's <emphasis>stuck.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Did you hear that? That was a tock. I’ve only ever had the tick.",
+        "[thrilled, hushed] Did you <emphasis>hear</emphasis> that? That was a <emphasis>tock!</emphasis> I've only <emphasis>ever</emphasis> had the tick."
+      ],
+      [
+        "Clock",
+        "It can go to forty-two now. If anybody lets it.",
+        "[hopeful, careful] It can go to forty-<emphasis>two</emphasis> now. [quiet] If anybody <emphasis>lets</emphasis> it."
+      ],
+      [
+        "Clock",
+        "Well. It was a very good coat.",
+        "[small sad laugh] <emphasis>Well.</emphasis> It was a very good <emphasis>coat.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Still five forty-one, then. It’s got a button in it.",
+        "[resigned, dry] <emphasis>Still</emphasis> five forty-one, then. It's got a <emphasis>button</emphasis> in it."
+      ],
+      [
+        "Clock",
+        "If you had five more minutes, what would you do with them?",
+        "[gentle] If you had five more <emphasis>minutes,</emphasis> what would you <emphasis>do</emphasis> with them?"
+      ],
+      [
+        "Clock",
+        "Nobody’s ever told me before. So I wrote it down.",
+        "[shy, touched] Nobody's ever <emphasis>told</emphasis> me before. [soft] So I wrote it <emphasis>down.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You didn’t put anything. That’s all right. Nobody ever does.",
+        "[kind] You didn't put <emphasis>anything.</emphasis> That's all <emphasis>right.</emphasis> Nobody <emphasis>ever</emphasis> does."
+      ],
+      [
+        "Clock",
+        "They’re mine, these. I was saving them.",
+        "[very quiet, holding something out] They're <emphasis>mine,</emphasis> these. I was <emphasis>saving</emphasis> them."
+      ],
+      [
+        "Clock",
+        "They’re not anybody’s, these. I had them spare.",
+        "[offhand, generous] They're not <emphasis>anybody's,</emphasis> these. I had them <emphasis>spare.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You said you’d spend them with me. I’ll be the one in his hand.",
+        "[tender, smiling] You said you'd spend them with <emphasis>me.</emphasis> [soft] I'll be the one in his <emphasis>hand.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Go on, then.",
+        "[letting go, warm] Go <emphasis>on,</emphasis> then."
+      ],
+      [
+        "Winder",
+        "Ooh. That’s cold.",
+        "[first words in thirty-one years, tiny, delighted] <emphasis>Ooh.</emphasis> That's <emphasis>cold.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Five thirty-six. You know this mud.",
+        "[close, steady, over the noise of a battle] Five <emphasis>thirty</emphasis>-six. You <emphasis>know</emphasis> this mud."
+      ],
+      [
+        "Clock",
+        "Five thirty-six. Same mud.",
+        "[close, patient] Five <emphasis>thirty</emphasis>-six. <emphasis>Same</emphasis> mud."
+      ],
+      [
+        "Bram",
+        "What the hell was that for?",
+        "[winded, furious, face down in mud] What the <emphasis>hell</emphasis> was <emphasis>that</emphasis> for?"
+      ],
+      [
+        "Bram",
+        "Oh.",
+        "[seeing it, all the air going out of him] ... <emphasis>Oh.</emphasis>"
+      ],
+      [
+        "Ansel",
+        "I know.",
+        "[very quiet, out of breath, lowering something] I <emphasis>know.</emphasis>"
+      ],
+      [
+        "Emil",
+        "It’s stuck.",
+        "[frowning at it, a craftsman] It's <emphasis>stuck.</emphasis>"
+      ],
+      [
+        "Emil",
+        "Hold on. It’s only the same as a fuse. It’s just nicer.",
+        "[gentle, busy with his fingers] Hold <emphasis>on.</emphasis> It's only the same as a <emphasis>fuse.</emphasis> [small smile] It's just <emphasis>nicer.</emphasis>"
+      ],
+      [
+        "Emil",
+        "There’s a button in it.",
+        "[amazed, holding it up] There's a <emphasis>button</emphasis> in it."
+      ],
+      [
+        "Ansel",
+        "Whose is it?",
+        "[quiet, wondering] <emphasis>Whose</emphasis> is it?"
+      ],
+      [
+        "Emil",
+        "It’s off a coat.",
+        "[turning it over, soft] It's off a <emphasis>coat.</emphasis>"
+      ],
+      [
+        "Clock",
+        "It’s five forty-two.",
+        "[stunned, tiny] It's five... forty-<emphasis>two.</emphasis>"
+      ],
+      [
+        "Clock",
+        "No, sorry. It’s five forty-two. I’ve never seen it before. I’ve only ever been told.",
+        "[flustered, overcome] No, <emphasis>sorry.</emphasis> It's five forty-<emphasis>two.</emphasis> [wondering] I've never <emphasis>seen</emphasis> it before. I've only ever been <emphasis>told.</emphasis>"
+      ],
+      [
+        "Emil",
+        "That was one of mine.",
+        "[watching something fall, tired] That was one of <emphasis>mine.</emphasis>"
+      ],
+      [
+        "Emil",
+        "Are you Halloran?",
+        "[working it out, careful] Are <emphasis>you</emphasis> Halloran?"
+      ],
+      [
+        "Ansel",
+        "Yes.",
+        "[small, surprised to be known] ... <emphasis>Yes.</emphasis>"
+      ],
+      [
+        "Emil",
+        "I was bringing it back.",
+        "[simple, a little embarrassed] I was bringing it <emphasis>back.</emphasis>"
+      ],
+      [
+        "Emil",
+        "Where are your trousers?",
+        "[honest, puzzled] Where are your <emphasis>trousers?</emphasis>"
+      ],
+      [
+        "Ansel",
+        "Thursday.",
+        "[deadpan, exhausted] <emphasis>Thursday.</emphasis>"
+      ],
+      [
+        "Emil",
+        "Ah.",
+        "[understanding completely] <emphasis>Ah.</emphasis>"
+      ],
+      [
+        "Bram",
+        "Is he one of theirs?",
+        "[wary, coming up behind] Is he one of <emphasis>theirs?</emphasis>"
+      ],
+      [
+        "Ansel",
+        "He’s one of mine.",
+        "[quiet, sure] He's one of <emphasis>mine.</emphasis>"
+      ],
+      [
+        "Marek",
+        "Has anyone got a light?",
+        "[shy, foreign, holding out a cigarette] Has anyone got a <emphasis>light?</emphasis>"
+      ],
+      [
+        "Marek",
+        "Cheers.",
+        "[breathing out, grateful] <emphasis>Cheers.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I want to be very clear that this doesn’t change anything. There were eleven hundred others this morning. There’ll be more tomorrow. The whole thing’s still up there, going round.",
+        "[brisk, stern, not fooling anybody] I want to be <emphasis>very</emphasis> clear that this doesn't change <emphasis>anything.</emphasis> There were eleven <emphasis>hundred</emphasis> others this morning. There'll be more <emphasis>tomorrow.</emphasis> [quieter] The whole thing's still up there, going <emphasis>round.</emphasis>"
+      ],
+      [
+        "Clock",
+        "But that’s him, and that’s you, and it’s five forty-three.",
+        "[soft, looking from one to the other] But that's <emphasis>him,</emphasis> and that's <emphasis>you,</emphasis> and it's five forty-<emphasis>three.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Huh.",
+        "[a small surprised breath, happy] <emphasis>Huh.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Go on, then. What was it you wanted them for?",
+        "[fond] Go <emphasis>on,</emphasis> then. What was it you <emphasis>wanted</emphasis> them for?"
+      ],
+      [
+        "Emil",
+        "Have you got anything to eat?",
+        "[after a while, hopeful, ordinary] Have you got anything to <emphasis>eat?</emphasis>"
+      ],
+      [
+        "Clock",
+        "Hold on.",
+        "[busy, looking for a pencil] Hold <emphasis>on.</emphasis>"
+      ],
+      [
+        "Clock",
+        "I’m writing it down.",
+        "[slow, writing] I'm <emphasis>writing</emphasis> it down."
+      ],
+      [
+        "Clock",
+        "Is that Halloran with an E?",
+        "[checking a spelling] Is that Halloran with an <emphasis>E?</emphasis>"
+      ],
+      [
+        "Clock",
+        "Doesn’t matter. Nobody checks. It’s just nice to get it right.",
+        "[mild] Doesn't <emphasis>matter.</emphasis> Nobody <emphasis>checks.</emphasis> It's just nice to get it <emphasis>right.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You’d be amazed how many of these I’ve had to do in pencil.",
+        "[confiding] You'd be <emphasis>amazed</emphasis> how many of these I've had to do in <emphasis>pencil.</emphasis>"
+      ],
+      [
+        "Clock",
+        "Nearly.",
+        "[tongue between his teeth] <emphasis>Nearly.</emphasis>"
+      ],
+      [
+        "Clock",
+        "There’s always one more.",
+        "[soft, to himself] There's always one <emphasis>more.</emphasis>"
+      ],
+      [
+        "Clock",
+        "You said you’d spend them with me.",
+        "[tender, smiling] You said you'd spend them with <emphasis>me.</emphasis>"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# hair.py : short cropped hair of single strands, grown where hair is painted on the head of a Rocketbox person. scalp() gives roots and ways in the rest pose, grow() makes them in Blender
+import numpy as np
+def scalp(V, T, UV, own, eye, top, img, n=15000, seed=5, long_=1.5, side=.55, half=None):   # V rest points, T triangles, UV per corner, own: triangles of the head
+    from PIL import Image; rng = np.random.default_rng(seed); im = np.asarray(Image.open(img).convert('RGB')).astype(np.float32)/255; S = im.shape[0]; t = np.nonzero(own)[0]; p = V[T[t]]; g = np.cross(p[:, 1]-p[:, 0], p[:, 2]-p[:, 0]); area = np.linalg.norm(g, axis=1)/2; nn = g/np.maximum(area[:, None]*2, 1e-9)
+    c = p.mean(1); mid = np.array([0, eye[1]-9, eye[2]+1]); flip = np.sign(np.einsum('ij,ij->i', nn, c-mid)); vn = np.zeros_like(V); 
+    for k in range(3): np.add.at(vn, T[t][:, k], nn*flip[:, None]*area[:, None])
+    key = np.round(V, 3); _, inv = np.unique(key, axis=0, return_inverse=True); inv = inv.reshape(-1); s = np.zeros((inv.max()+1, 3)); np.add.at(s, inv, vn); vn = s[inv]; vn /= np.maximum(np.linalg.norm(vn, axis=1, keepdims=True), 1e-9)
+    hi = c[:, 2] > eye[2]-6; w = area*hi; k = rng.choice(len(t), n*6, p=w/w.sum()); a = np.sort(rng.random((len(k), 2)), 1); b = np.stack([a[:, 0], a[:, 1]-a[:, 0], 1-a[:, 1]], 1); tt = T[t[k]]; q = np.einsum('ij,ijk->ik', b, V[tt]); m = np.einsum('ij,ijk->ik', b, vn[tt]); m /= np.linalg.norm(m, axis=1, keepdims=True); uv = np.einsum('ij,ijk->ik', b, UV[t[k]])
+    col = im[((1-uv[:, 1])*S).astype(int) % S, (uv[:, 0]*S).astype(int) % S]; az = np.degrees(np.arctan2(abs(q[:, 0]), q[:, 1]-mid[1])); dark = np.clip((.42-col.max(1))/.14, 0, 1); keep = (rng.random(len(q)) < dark) & ~((az < 62) & (q[:, 2] < eye[2]+4.6)) & (np.linalg.norm(q[:, :2]-mid[:2], axis=1) < 11.5) & ~((az > 62) & (az < 100) & (q[:, 2] < eye[2]-1.5)); q, m, uv, az = [x[keep][:n] for x in (q, m, uv, az)]
+    u = np.clip((q[:, 2]-(eye[2]+2.5))/5.5, 0, 1); u = u*u*(3-2*u); crown = np.array([.8, mid[1]-3.2, top]); d = q-crown; d[:, 2] *= .4; d /= np.maximum(np.linalg.norm(d, axis=1, keepdims=True), 1e-6); d = d*1.0+np.array([.35, .10, 0])*u[:, None]+np.array([0, -.25, -.75])*(1-u)[:, None]; d += rng.normal(0, .20, d.shape); d -= m*np.einsum('ij,ij->i', d, m)[:, None]; d /= np.linalg.norm(d, axis=1, keepdims=True)
+    L = (side+(long_-side)*u)*rng.uniform(.75, 1.15, len(q)); L *= np.clip((q[:, 2]-(eye[2]-5))/4, .35, 1); lift = (.42+.18*u)*rng.uniform(.6, 1.3, len(q))
+    P = [q-m*.05]
+    for j in range(1, 5): s_ = j/4; P.append(q + (d*s_*(1-.10*s_) + m*(lift*(s_-.55*s_*s_))[:, None])*L[:, None])
+    return np.stack(P, 1)   # strands x 5 x 3
+def grow(bpy, sc, name, S, col, r=.011, rough=.8, spec=.05, vary=1.5):   # S in Blender's metres
+    h = bpy.data.hair_curves.new(name); h.add_curves([S.shape[1]]*len(S)); h.points.foreach_set('position', S.reshape(-1).astype(np.float32)); a = h.attributes.get('radius') or h.attributes.new('radius', 'FLOAT', 'POINT'); t = np.linspace(1, .35, S.shape[1]); a.data.foreach_set('value', np.tile(t*r/100, len(S)).astype(np.float32))
+    m = bpy.data.materials.new(name); m.use_nodes = True; L = m.node_tree.links; b = m.node_tree.nodes['Principled BSDF']; i = m.node_tree.nodes.new('ShaderNodeHairInfo'); rp = m.node_tree.nodes.new('ShaderNodeValToRGB'); L.new(i.outputs['Random'], rp.inputs[0]); rp.color_ramp.elements[0].color = (*[c*.55 for c in col], 1); rp.color_ramp.elements[1].color = (*[c*vary for c in col], 1); L.new(rp.outputs[0], b.inputs['Base Color']); b.inputs['Roughness'].default_value = rough; b.inputs['Specular IOR Level'].default_value = spec
+    h.materials.append(m); o = bpy.data.objects.new(name, h); sc.collection.objects.link(o); return o

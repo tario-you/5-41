@@ -1,0 +1,1454 @@
+{
+"bell": [
+"m:Bell Buoy",
+"u:MortarFirePlayer03"
+],
+"bell_far": [
+"m:Bell Tower",
+"u:MortarFirePlayer02"
+],
+"bell_hill": [
+"m:Bell Tower",
+"u:MortarFirePlayer02"
+],
+"bell_window": [
+"i:Lobby Conversation",
+"m:Bell Tower",
+"u:MortarFirePlayer02"
+],
+"bell_yard": [
+"m:Bell Tower",
+"u:MortarFirePlayer02"
+],
+"bird1": [
+"i:Forest",
+"u:MortarFirePlayer01"
+],
+"bird2": [
+"i:Forest",
+"u:MortarFirePlayer01"
+],
+"bird3": [
+"i:Forest",
+"u:MortarFirePlayer01"
+],
+"bolt1": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Auto Close Door 1",
+"m:Auto Open Door 1",
+"m:Can Open"
+],
+"bolt2": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Auto Close Door 1",
+"m:Auto Open Door 1",
+"m:Can Open"
+],
+"bolt3": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Auto Close Door 1",
+"m:Auto Open Door 1",
+"m:Can Open"
+],
+"bolt4": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Auto Close Door 1",
+"m:Auto Open Door 1",
+"m:Can Open"
+],
+"bolt5": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Auto Close Door 1",
+"m:Auto Open Door 1",
+"m:Can Open"
+],
+"boom1": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV2_01",
+"u:MortarFirePlayer01",
+"u:SFX_Flame_01",
+"u:Smash_CarImpactBridge"
+],
+"boom2": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV3_01",
+"u:MortarFirePlayer02",
+"u:SFX_Flame_01",
+"u:Smash_MetalTowerFall_Spark"
+],
+"boom3": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV5_01",
+"u:MortarFirePlayer03",
+"u:SFX_Flame_01",
+"u:Smash_CarImpactBridge"
+],
+"boom4": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV2_01",
+"u:MortarFirePlayer01",
+"u:SFX_Flame_01",
+"u:Smash_MetalTowerFall_Spark"
+],
+"boom5": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV3_01",
+"u:MortarFirePlayer02",
+"u:SFX_Flame_01",
+"u:Smash_CarImpactBridge"
+],
+"boom6": [
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Horse Gallop on Gravel",
+"m:Ski 1",
+"m:Soccer Kick 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:GrenadeLauncher_Fire_INT_JScottV5_01",
+"u:MortarFirePlayer03",
+"u:SFX_Flame_01",
+"u:Smash_MetalTowerFall_Spark"
+],
+"boom_far1": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"u:MortarFirePlayer02"
+],
+"boom_far2": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"u:MortarFirePlayer03"
+],
+"boom_far3": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"u:MortarFirePlayer01"
+],
+"boom_far4": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"u:MortarFirePlayer02"
+],
+"boom_far5": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"u:MortarFirePlayer03"
+],
+"clang1": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Golf Hit 3",
+"u:Footstep_Metal_Catwalk_Land01"
+],
+"clang2": [
+"i:Coin Drop on Concrete",
+"m:Baseball Bat 1",
+"m:Clank",
+"u:Footstep_Metal_Catwalk_Land03"
+],
+"clang3": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Golf Hit 3",
+"u:Footstep_Metal_Catwalk_Land05"
+],
+"clang4": [
+"i:Coin Drop on Concrete",
+"m:Baseball Bat 1",
+"m:Clank",
+"u:Footstep_Metal_Catwalk_Land01"
+],
+"clap": [
+"i:Recital Crowd Applause"
+],
+"click1": [
+"i:Combination Lock Opening"
+],
+"click2": [
+"i:Combination Lock Opening"
+],
+"click3": [
+"i:Combination Lock Opening"
+],
+"clocks_ours": [
+"i:Antique Clock Strike",
+"i:Grandfather Clock Strike",
+"m:Bell Buoy",
+"u:MortarFirePlayer01"
+],
+"clod1": [
+"m:Clank",
+"m:Horse Gallop on Gravel"
+],
+"clod2": [
+"m:Clank",
+"m:Horse Gallop on Gravel"
+],
+"clod3": [
+"m:Clank",
+"m:Horse Gallop on Gravel"
+],
+"clod4": [
+"m:Clank",
+"m:Horse Gallop on Gravel"
+],
+"coin1": [
+"i:Coin Drop on Wood"
+],
+"coin2": [
+"i:Coin Drop on Concrete"
+],
+"coin3": [
+"i:Coin Drop on Wood"
+],
+"crack1": [
+"m:Billiards 1",
+"m:Clank"
+],
+"crack2": [
+"m:Billiards 2",
+"m:Clank"
+],
+"crack3": [
+"m:Baseball Bat 2",
+"m:Clank"
+],
+"crack4": [
+"m:Clank",
+"m:Golf Hit 2"
+],
+"cymbal": [
+"i:Cartoon Cymbal Hit",
+"u:MortarFirePlayer01"
+],
+"ding1": [
+"m:Bell Buoy"
+],
+"ding2": [
+"m:Bell Buoy"
+],
+"dive": [
+"i:Volcano Erupting",
+"m:Jet Fly By",
+"u:Brumak_RocketInAir02"
+],
+"drip1": [
+"i:Cave Water Drops",
+"u:MortarFirePlayer03"
+],
+"drip2": [
+"i:Cave Water Drops",
+"u:MortarFirePlayer03"
+],
+"drip3": [
+"i:Cave Water Drops",
+"u:MortarFirePlayer03"
+],
+"drip4": [
+"i:Cave Water Drops",
+"u:MortarFirePlayer03"
+],
+"drip5": [
+"i:Cave Water Drops",
+"u:MortarFirePlayer03"
+],
+"dry1": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"dry2": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"dry3": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"flap1": [
+"i:Sail Boat"
+],
+"flap2": [
+"i:Sail Boat"
+],
+"flap3": [
+"i:Sail Boat"
+],
+"flap4": [
+"i:Sail Boat"
+],
+"flap5": [
+"i:Sail Boat"
+],
+"flick1": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"flick2": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"flick3": [
+"i:Combination Lock Opening",
+"m:Can Open"
+],
+"gasp1": [
+"v:Bram|We made it. We actually— have you got something on your…"
+],
+"gasp2": [
+"v:First man|That’s better. Nobody’ll want it now."
+],
+"gasp3": [
+"v:Emil|It’s…"
+],
+"gasp4": [
+"v:Emil|It’s…"
+],
+"gate_bar": [
+"i:Coin Drop on Concrete",
+"i:Door Metal Squeak",
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"m:Clank",
+"u:Footstep_Metal_Catwalk_Land03",
+"u:MortarFirePlayer03"
+],
+"gate_shut": [
+"i:Coin Drop on Concrete",
+"i:Door Metal Squeak",
+"i:Door Vault Closing",
+"i:Slamming Metal Lid",
+"m:Clank",
+"u:Footstep_Metal_Catwalk_Land01",
+"u:Footstep_Metal_Catwalk_Land03",
+"u:MortarFirePlayer03"
+],
+"glass1": [
+"m:Clank"
+],
+"glass2": [
+"m:Clank"
+],
+"glass3": [
+"m:Clank"
+],
+"glass4": [
+"m:Clank"
+],
+"grab1": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 01"
+],
+"grab2": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 02"
+],
+"grab3": [
+"i:Basketball Net Swish",
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"grab4": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Golf Hit 1"
+],
+"hiss": [
+"u:steam_burst04"
+],
+"horn": [
+"i:Ferry Fog Horn"
+],
+"incoming1": [
+"m:Jet Fly By",
+"m:Train Pass FX 1",
+"u:Brumak_RocketInAir02"
+],
+"incoming2": [
+"m:Jet Fly By",
+"m:Train Pass FX 1",
+"u:Brumak_RocketInAir02"
+],
+"incoming3": [
+"m:Jet Fly By",
+"m:Train Pass FX 1",
+"u:Brumak_RocketInAir02"
+],
+"incoming4": [
+"m:Jet Fly By",
+"m:Train Pass FX 1",
+"u:Brumak_RocketInAir02"
+],
+"jam1": [
+"i:Combination Lock Opening",
+"m:Horse Gallop on Gravel"
+],
+"jam2": [
+"i:Combination Lock Opening",
+"m:Horse Gallop on Gravel"
+],
+"jam3": [
+"i:Combination Lock Opening",
+"m:Horse Gallop on Gravel"
+],
+"kettle": [
+"i:Big Waterfall",
+"i:Bubbles",
+"i:Combination Lock Opening",
+"u:Steam_Loop02"
+],
+"key1": [
+"m:Typewriter Electric"
+],
+"key2": [
+"m:Typewriter Electric"
+],
+"key3": [
+"m:Typewriter Electric"
+],
+"key4": [
+"m:Typewriter Electric"
+],
+"key5": [
+"m:Typewriter Electric"
+],
+"key6": [
+"m:Typewriter Electric"
+],
+"key7": [
+"m:Typewriter Electric"
+],
+"key8": [
+"m:Typewriter Electric"
+],
+"knock": [
+"m:Door Knock"
+],
+"lid_off": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Door close 2",
+"m:Door open 1",
+"u:MortarFirePlayer03"
+],
+"loop_birds": [
+"i:Forest"
+],
+"loop_cart": [
+"i:Barn Door Open",
+"i:Bicycle Coasting",
+"i:Combination Lock Opening",
+"i:Door Wood Squeak",
+"m:Door Squeak",
+"m:Horse Gallop on Gravel",
+"m:Horse Snort",
+"u:MortarFirePlayer02"
+],
+"loop_crickets": [
+"i:Forest Evening",
+"m:Crickets"
+],
+"loop_days": [
+"i:Big Waterfall",
+"i:Forest",
+"i:Hard Rain",
+"i:Ocean Surf",
+"m:Cave and Wind"
+],
+"loop_fire": [
+"m:Horse Gallop on Gravel",
+"u:Fire01"
+],
+"loop_fists": [
+"i:Slamming Metal Lid",
+"m:Door close 2",
+"u:Footstep_Metal_Catwalk_Land05"
+],
+"loop_guns": [
+"i:Thunder Clap",
+"i:Thunder Roll",
+"i:Volcano Erupting",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer01",
+"u:MortarFirePlayer02",
+"u:MortarFirePlayer03"
+],
+"loop_hum": [
+"i:Airplane Cabin",
+"m:Ship Ambience"
+],
+"loop_land": [
+"i:Bicycle Coasting",
+"m:Cave and Wind",
+"m:Train Pass FX 1",
+"m:Train Pass FX 2",
+"u:Tank_Loop2"
+],
+"loop_machines": [
+"i:Bicycle Coasting",
+"i:Slamming Metal Lid",
+"m:Clank",
+"m:Train Pass FX 1",
+"m:Typewriter Electric",
+"u:Footstep_Metal_Catwalk_Land03",
+"u:MortarFirePlayer03",
+"u:Smash_MetalTowerFall_Spark",
+"u:Steam_Loop02",
+"u:Tank_Loop2",
+"u:steam_burst04"
+],
+"loop_men": [
+"i:Booing Crowd",
+"u:MortarFirePlayer01",
+"v:Bram|Then we’ll have theirs!",
+"v:Bram|You’ve got something on your face!",
+"v:Cook|Breakfast’s at six!",
+"v:Konrad|The gate opens at six.",
+"v:Milo|They’re coming at us!",
+"v:Osric|Go round me! You have it!",
+"v:Teodor|They’re not coming. They’re going!"
+],
+"loop_murmur": [
+"i:Busy Station",
+"i:Lobby Conversation"
+],
+"loop_murmur_low": [
+"i:Lobby Conversation",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Sitcom Laughter 01",
+"i:Sitcom Laughter 03",
+"i:Sitcom Laughter 05",
+"i:Sitcom Laughter 07",
+"m:Can Open",
+"v:Bearer|Found him in the works. Nobody knows whose he is.",
+"v:Bram|We made it. We actually— have you got something on your…",
+"v:Emil|It’s…"
+],
+"loop_organ": [],
+"loop_rain": [
+"i:Hard Rain",
+"i:Rain Heavy Thunder"
+],
+"loop_room": [
+"i:Airplane Cabin",
+"m:Cave and Wind"
+],
+"loop_sea": [
+"i:Ocean Surf"
+],
+"loop_tap": [
+"i:Big Waterfall",
+"i:Hard Rain",
+"m:Bottle Pour"
+],
+"loop_train": [
+"m:Train Pass FX 1",
+"m:Train Pass FX 2"
+],
+"loop_wind": [
+"i:Sail Boat",
+"i:Ship in Heavy Sea",
+"m:Cave and Wind"
+],
+"music_charge": [],
+"nib1": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib10": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib11": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib12": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib2": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib3": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib4": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib5": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib6": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib7": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib8": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"nib9": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"organ_passes": [
+"i:Barn Door Open",
+"i:Bicycle Coasting",
+"i:Combination Lock Opening",
+"i:Door Wood Squeak",
+"m:Door Squeak",
+"m:Horse Gallop on Gravel",
+"m:Horse Snort",
+"u:MortarFirePlayer02"
+],
+"pant1": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"pant2": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"pant3": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"pant4": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"pant5": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"pant6": [
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"paper1": [
+"i:Packing Boxes"
+],
+"paper2": [
+"i:Packing Boxes"
+],
+"paper3": [
+"i:Packing Boxes"
+],
+"paper4": [
+"i:Packing Boxes"
+],
+"paper5": [
+"i:Packing Boxes"
+],
+"peg1": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"m:Billiards 1",
+"m:Door Knock",
+"u:MortarFirePlayer03"
+],
+"peg2": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"m:Billiards 2",
+"m:Door Knock",
+"u:MortarFirePlayer03"
+],
+"peg3": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"m:Billiards 1",
+"m:Door Knock",
+"u:MortarFirePlayer03"
+],
+"peg4": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"m:Billiards 2",
+"m:Door Knock",
+"u:MortarFirePlayer03"
+],
+"peg5": [
+"i:Barn Door Close",
+"i:Door Wood Squeak",
+"m:Billiards 1",
+"m:Door Knock",
+"u:MortarFirePlayer03"
+],
+"phone": [
+"i:Old Telephone Ring"
+],
+"ring": [
+"i:Alarm Clock Bell"
+],
+"roar1": [
+"i:Arena Crowd Cheer",
+"i:Booing Crowd",
+"m:Crowd Boo",
+"u:MortarFirePlayer01",
+"v:Bram|Then we’ll have theirs!",
+"v:Bram|You’ve got something on your face!",
+"v:Cook|Breakfast’s at six!",
+"v:Konrad|The gate opens at six.",
+"v:Milo|They’re coming at us!",
+"v:Osric|Go round me! You have it!",
+"v:Teodor|They’re not coming. They’re going!"
+],
+"roar2": [
+"i:Arena Crowd Cheer",
+"i:Booing Crowd",
+"m:Crowd Boo",
+"u:MortarFirePlayer01",
+"v:Bram|Then we’ll have theirs!",
+"v:Bram|You’ve got something on your face!",
+"v:Cook|Breakfast’s at six!",
+"v:Konrad|The gate opens at six.",
+"v:Milo|They’re coming at us!",
+"v:Osric|Go round me! You have it!",
+"v:Teodor|They’re not coming. They’re going!"
+],
+"roar3": [
+"i:Arena Crowd Cheer",
+"i:Booing Crowd",
+"m:Crowd Boo",
+"u:MortarFirePlayer01",
+"v:Bram|Then we’ll have theirs!",
+"v:Bram|You’ve got something on your face!",
+"v:Cook|Breakfast’s at six!",
+"v:Konrad|The gate opens at six.",
+"v:Milo|They’re coming at us!",
+"v:Osric|Go round me! You have it!",
+"v:Teodor|They’re not coming. They’re going!"
+],
+"saw1": [
+"i:Bicycle Coasting",
+"i:Record Player Scratching",
+"m:Ski 2"
+],
+"saw2": [
+"i:Bicycle Coasting",
+"i:Record Player Scratching",
+"m:Ski 2"
+],
+"saw3": [
+"i:Bicycle Coasting",
+"i:Record Player Scratching",
+"m:Ski 2"
+],
+"saw4": [
+"i:Bicycle Coasting",
+"i:Record Player Scratching",
+"m:Ski 2"
+],
+"screw1": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw2": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw3": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw4": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw5": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw6": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw7": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"screw8": [
+"i:Coin Drop on Concrete",
+"m:Clank",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"sea1": [
+"i:Booing Crowd",
+"m:Crowd Boo"
+],
+"sea2": [
+"i:Booing Crowd",
+"m:Crowd Boo"
+],
+"sea3": [
+"i:Booing Crowd",
+"m:Crowd Boo"
+],
+"sheet1": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Ski 1"
+],
+"sheet2": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Ski 1"
+],
+"sheet3": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Ski 1"
+],
+"shell_tear": [
+"i:Canoe Paddle",
+"i:Jumping in Pool",
+"i:Packing Boxes",
+"m:Bottle Pour",
+"m:Door close 2",
+"m:Jet Fly By",
+"m:Soccer Kick 1",
+"u:steam_burst04"
+],
+"shot1": [
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Hockey Shot 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:GrenadeLauncher_Fire_INT_JScottV2_01",
+"u:MortarFirePlayer01",
+"u:MortarFirePlayer02"
+],
+"shot2": [
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Hockey Shot 3",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:GrenadeLauncher_Fire_INT_JScottV3_01",
+"u:MortarFirePlayer02",
+"u:MortarFirePlayer03"
+],
+"shot3": [
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Baseball Bat 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:GrenadeLauncher_Fire_INT_JScottV5_01",
+"u:MortarFirePlayer01",
+"u:MortarFirePlayer03"
+],
+"shot4": [
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Golf Hit 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:GrenadeLauncher_Fire_INT_JScottV2_01",
+"u:MortarFirePlayer01",
+"u:MortarFirePlayer02"
+],
+"shot5": [
+"i:Slamming Metal Lid",
+"i:Thunder Clap",
+"m:Hockey Shot 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:GrenadeLauncher_Fire_INT_JScottV3_01",
+"u:MortarFirePlayer02",
+"u:MortarFirePlayer03"
+],
+"shot_far1": [
+"m:Hockey Shot 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer01"
+],
+"shot_far2": [
+"m:Hockey Shot 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer02"
+],
+"shot_far3": [
+"m:Hockey Shot 3",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer03"
+],
+"shot_far4": [
+"m:Golf Hit 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer01"
+],
+"shot_far5": [
+"m:Hockey Shot 1",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer02"
+],
+"shot_far6": [
+"m:Hockey Shot 2",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer03"
+],
+"shot_far7": [
+"m:Baseball Bat 2",
+"m:Hockey Shot 3",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer01"
+],
+"shot_far8": [
+"m:Baseball Bat 2",
+"m:Golf Hit 2",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:FirstPersonTemplateWeaponFire02",
+"u:MortarFirePlayer02"
+],
+"shove1": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Soccer Kick 2"
+],
+"shove2": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 01"
+],
+"shove3": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 02"
+],
+"shove4": [
+"i:Combination Lock Opening",
+"i:Jumping in Pool",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"shove5": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Soccer Kick 2"
+],
+"shove6": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 01"
+],
+"shove7": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"i:Tennis Volley 02"
+],
+"shred": [
+"i:Packing Boxes"
+],
+"siren": [
+"i:European Siren",
+"u:MortarFirePlayer01"
+],
+"slosh1": [
+"i:Canoe Paddle"
+],
+"slosh2": [
+"i:Canoe Paddle"
+],
+"slosh3": [
+"i:Canoe Paddle"
+],
+"slosh4": [
+"i:Canoe Paddle"
+],
+"snap1": [
+"m:Golf Hit 1",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap2": [
+"m:Baseball Bat 2",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap3": [
+"i:Golf Hit",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap4": [
+"i:Tennis Volley 02",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap5": [
+"m:Golf Hit 1",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap6": [
+"m:Baseball Bat 2",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snap7": [
+"i:Golf Hit",
+"m:Jet Fly By",
+"u:AssaultHeavy_Fire_LowAmmo_01",
+"u:MortarFirePlayer02"
+],
+"snip1": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"snip2": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"snip3": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"snip4": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"snip5": [
+"i:Camera Shutter",
+"i:Combination Lock Opening",
+"m:Hockey Skate",
+"u:MortarFirePlayer03"
+],
+"squeak": [
+"m:Door Squeak"
+],
+"squelch1": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch2": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch3": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch4": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch5": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch6": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch7": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"squelch8": [
+"i:Canoe Paddle",
+"m:Bottle Pour",
+"m:Bubbles"
+],
+"stamp1": [
+"i:Combination Lock Opening",
+"i:Tennis Volley 01",
+"m:Door close 2"
+],
+"stamp2": [
+"i:Combination Lock Opening",
+"i:Tennis Volley 01",
+"m:Door close 2"
+],
+"stamp3": [
+"i:Combination Lock Opening",
+"i:Tennis Volley 01",
+"m:Door close 2"
+],
+"strap1": [
+"i:Door Wood Squeak",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Soccer Kick 2",
+"u:MortarFirePlayer03"
+],
+"strap2": [
+"i:Door Wood Squeak",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Soccer Kick 2",
+"u:MortarFirePlayer03"
+],
+"strap3": [
+"i:Door Wood Squeak",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Soccer Kick 2",
+"u:MortarFirePlayer03"
+],
+"thread1": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"thread2": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"thread3": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"thread4": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"thread5": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"u:MortarFirePlayer03"
+],
+"thud1": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Door close 2"
+],
+"thud2": [
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"thud3": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Door open 1"
+],
+"thud4": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Basketball Backboard"
+],
+"thud5": [
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"thud_through_canvas": [
+"i:Combination Lock Opening",
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Horse Gallop on Gravel",
+"m:Soccer Kick 2",
+"v:Bearer|Found him in the works. Nobody knows whose he is."
+],
+"tick1": [
+"m:Clock Tick"
+],
+"tick2": [
+"m:Clock Tick"
+],
+"tick3": [
+"m:Clock Tick"
+],
+"tick4": [
+"m:Clock Tick"
+],
+"tock1": [
+"m:Clock Tick"
+],
+"tock2": [
+"m:Clock Tick"
+],
+"tock3": [
+"m:Clock Tick"
+],
+"tock4": [
+"m:Clock Tick"
+],
+"tram_by": [
+"i:Door Metal Squeak",
+"m:Train Pass FX 1",
+"m:Train Pass FX 2"
+],
+"whistle1": [
+"i:Barn Door Open",
+"i:Big Waterfall",
+"u:MortarFirePlayer01"
+],
+"whistle2": [
+"i:Barn Door Open",
+"i:Big Waterfall",
+"u:MortarFirePlayer02"
+],
+"whistle3": [
+"i:Barn Door Open",
+"i:Big Waterfall",
+"u:MortarFirePlayer03"
+],
+"whoosh1": [
+"m:Jet Fly By"
+],
+"whoosh2": [
+"m:Ski 2"
+],
+"whoosh3": [
+"m:Skateboard"
+],
+"whoosh4": [
+"m:Race Car Drive By"
+],
+"whoosh5": [
+"m:Hockey Skate"
+],
+"wood1": [
+"i:Barn Door Close"
+],
+"wood2": [
+"i:Barn Door Close"
+],
+"wring1": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Bottle Pour"
+],
+"wring2": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Bottle Pour"
+],
+"wring3": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Bottle Pour"
+],
+"wring4": [
+"i:Packing Boxes",
+"i:Sail Boat",
+"m:Bottle Pour"
+],
+"zip_a1": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_a2": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_a3": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_a4": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_a5": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_b1": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_b2": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_b3": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_b4": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_b5": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_c1": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_c2": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_c3": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_c4": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_c5": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_d1": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_d2": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_d3": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_d4": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+],
+"zip_d5": [
+"i:Bicycle Coasting",
+"i:Packing Boxes",
+"i:Sail Boat"
+]
+}

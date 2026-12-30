@@ -1,0 +1,1 @@
+(() => { const d = SON.d, H = [d.gm, d.sm, d.mop, d.hz, d.vv, d.ck.o]; let n = 0; d.scene.traverse(o => { if (o.isMesh && o.material?.opacity === .16 && o.material.clearcoat === 1) H.push(o) }); for (const o of H) if (o) { o.visible = false; n++ } return n + ' things left out' })()

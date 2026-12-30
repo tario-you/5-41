@@ -1,0 +1,2 @@
+#!/bin/zsh
+G="."; W=/tmp/541/541u; $W/film/link.sh film14 || exit 1; A=$W/film/blind14; mkdir -p $A/saves; cd "$G"; NEED=40 CORES=2 Tools/run/through.sh set14 $W/film/film14.app 240 "-FFOnly=Set -FFOn -FFKeep -FFSame -FFReel=$A -FFSaves=$A/saves" | tail -3; /usr/bin/grep -a "541|" $W/log/play-set14.txt | sed 's/.*541| //' | /usr/bin/grep -a "Emil\|of theirs\|says 1\|hands at 1[2-6]" | tail -22 | cut -c1-200

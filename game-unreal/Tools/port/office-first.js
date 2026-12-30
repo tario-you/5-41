@@ -1,0 +1,1 @@
+(() => { const d = SON.d, H = [...d.tl, d.lv.children[1]]; d.ck.o.visible = false; let n = 0; d.scene.traverse(o => { if (o.isInstancedMesh && o.count === 182) H.push(o); if (o.isMesh && o.material?.map?.repeat?.y === 16) { o.userData.ue = 'belt'; n++ } }); for (const o of H) o.visible = false; return H.length + ' things left out, ' + n + ' belts marked' })()

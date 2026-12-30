@@ -1,0 +1,1338 @@
+{
+ "people": {
+  "ShortAnsel": {"body": "soldier_Military_Male_04"},
+  "ShortOdile": {"body": "workwoman_Female_Adult_07", "wear": "work", "key": 0, "Drab": 0.94, "Wool": [0.016, 0.016, 0.019], "paint": {"as": "odile", "front": [[0.52, 0.4, 0.18], 0.6], "bare": 1}},
+  "Table/Bram": {"body": "soldier_Military_Male_15"},
+  "Bram": {"body": "soldier_Military_Male_15"},
+  "Corin": {"body": "soldier_Military_Male_04"},
+  "Milo": {"body": "soldier_Military_Male_18"},
+  "Pavo": {"body": "soldier_Military_Male_05"},
+  "Table/Soap": {"body": "clerk_Male_Adult_08", "wear": "work", "key": 0, "paint": {"as": "soap", "soap": [1, 1], "stubble": 0.8, "age": 0.3}},
+  "Table/Emil": {"body": "enemy_Emil", "wear": "work", "key": 0, "paint": {"as": "emil_grey", "front": [[0.5, 0.4, 0.15], 0.6], "age": 0.6, "stubble": 0.5}},
+  "Set/Soap": {"body": "clerk_Male_Adult_08", "wear": "work", "key": 0, "paint": {"as": "soap", "soap": [1, 1], "stubble": 0.8, "age": 0.3}},
+  "Set/Emil": {"body": "enemy_Emil", "wear": "work", "key": 0, "paint": {"as": "emil_grey", "front": [[0.5, 0.4, 0.15], 0.6], "age": 0.6, "stubble": 0.5}},
+  "Ward/Emil": {"body": "worker_Emil", "wear": "work", "key": 1, "paint": {"as": "emil", "front": [[0.5, 0.4, 0.15], 0.6], "age": 0.6, "stubble": 0.5}},
+  "Kitchen/Stranger": {"body": "worker_Emil", "wear": "work", "key": 0, "paint": {"as": "emil", "front": [[0.5, 0.4, 0.15], 0.6], "age": 0.6, "stubble": 0.5}},
+  "Odile": {"body": "workwoman_Female_Adult_07", "wear": "work", "key": 1, "paint": {"as": "odile", "front": [[0.52, 0.4, 0.18], 0.6], "bare": 1}},
+  "Kitchen/workwoman_Female_Adult_07": {"wear": "work", "paint": {"as": "odile", "front": [[0.52, 0.4, 0.18], 0.6], "bare": 1}},
+  "Maud": {"body": "woman_Maud", "wear": "indoor", "key": 1, "Drab": 0.8, "Wool": [0.045, 0.04, 0.05], "paint": {"as": "maud", "grey": [0.55, 0.55], "age": 0.42, "bare": 0.6}},
+  "Kitchen/woman_Female_Adult_02": {"body": "woman_Maud", "wear": "indoor", "Drab": 0.8, "Wool": [0.045, 0.04, 0.05], "paint": {"as": "maud", "grey": [0.55, 0.55], "age": 0.42, "bare": 0.6}},
+  "Lift/A lady": {
+   "body": "lady_Business_Female_03",
+   "who": "Lady",
+   "key": 0.5,
+   "wear": "indoor"
+  },
+  "Lift/clerk_Male_Adult_08": {
+   "body": "official_Pilot_Male_01",
+   "who": "LiftBoy",
+   "bare": true,
+   "wear": "indoor"
+  },
+  "Mine/Old Gant": {
+   "body": "man_Male_Adult_05",
+   "who": "Gant",
+   "key": 0.6,
+   "stoop": 0.5,
+   "wear": "work"
+  },
+  "Mine/worker_Construction_Male_03": {
+   "body": "worker_Construction_Male_06",
+   "bare": true,
+   "wear": "work",
+   "who": "MinerYou"
+  },
+  "Train/Passenger": {
+   "body": "man_Male_Adult_07",
+   "who": "Passenger",
+   "key": 0.9,
+   "wear": "street"
+  },
+  "Train/official_Security_Male_01": {
+   "body": "official_Pilot_Male_02",
+   "bare": true,
+   "wear": "street"
+  },
+  "Exchange/clerk_Business_Female_04": {
+   "body": "lady_Business_Female_01",
+   "bare": true,
+   "wear": "indoor"
+  },
+  "Exchange/woman_Female_Adult_15": {
+   "wear": "indoor",
+   "who": "Operator"
+  },
+  "Exchange/lady_Business_Female_01": {
+   "body": "workwoman_Female_Adult_07",
+   "wear": "indoor",
+   "who": "OperatorB"
+  },
+  "Gallows/Mrs Aske": {
+   "body": "woman_Female_Adult_02",
+   "who": "Aske",
+   "key": 0.3,
+   "stoop": 0.8,
+   "size": 0.93,
+   "wear": "street",
+   "Skin": [
+    0.8,
+    0.74,
+    0.69
+   ]
+  },
+  "Gallows/cook_Gardener_Male_01": {
+   "who": "Hangman",
+   "bare": true,
+   "wear": "street"
+  },
+  "Gallows/granny_Female_Adult_14": {
+   "body": "woman_Female_Adult_09",
+   "who": "GranB",
+   "stoop": 0.7,
+   "size": 0.95,
+   "wear": "street"
+  },
+  "Queue/granny_Female_Adult_13": {
+   "body": "woman_Female_Adult_02",
+   "bare": true,
+   "wear": "street",
+   "who": "Aske"
+  },
+  "Queue/granny_Female_Adult_14": {
+   "body": "woman_Female_Adult_09",
+   "stoop": 0.7,
+   "size": 0.95,
+   "wear": "street",
+   "who": "GranB"
+  },
+  "Queue/worker_Construction_Male_02": {
+   "stoop": 0.5,
+   "wear": "street",
+   "who": "ManB"
+  },
+  "Queue/The hatch": {
+   "key": 0.9,
+   "wear": "street"
+  },
+  "Note/Wick": {
+   "body": "suit_Business_Male_04",
+   "key": 0.8,
+   "stoop": 0.6,
+   "size": 0.93,
+   "wear": "indoor",
+   "who": "Wick"
+  },
+  "Bed/Mr Crisp": {
+   "body": "suit_Male_Adult_03",
+   "key": 0.8,
+   "wear": "indoor",
+   "who": "Crisp"
+  },
+  "Senate/Page": {
+   "body": "suit_Business_Male_01",
+   "key": 0.9,
+   "wear": "indoor"
+  },
+  "Senate/granny_Business_Female_02": {
+   "bare": true,
+   "wear": "indoor",
+   "who": "Theodora"
+  },
+  "Senate/suit_Business_Male_07": {
+   "wear": "indoor",
+   "who": "OldSenator",
+   "body": "clerk_Male_Adult_08"
+  },
+  "Senate/granny_Female_Adult_14": {
+   "wear": "indoor",
+   "who": "Dowager"
+  },
+  "Senate/suit_Male_Adult_03": {
+   "wear": "indoor",
+   "who": "Crisp"
+  },
+  "Senate/clerk_Business_Male_03": {
+   "wear": "indoor",
+   "who": "Maestro"
+  },
+  "Senate/suit_Medical_Male_03": {
+   "body": "suit_Business_Male_04",
+   "wear": "indoor",
+   "who": "Wick"
+  },
+  "Senate/granny_Female_Adult_13": {
+   "body": "woman_Female_Adult_09",
+   "bare": true,
+   "wear": "indoor",
+   "who": "GranB"
+  },
+  "Rally/Aide": {
+   "key": 0.9,
+   "wear": "indoor"
+  },
+  "Rally/suit_Business_Male_02": {
+   "body": "suit_Business_Male_07",
+   "wear": "indoor",
+   "who": "Gideon"
+  },
+  "Limbo/suit_Business_Male_02": {
+   "body": "suit_Business_Male_07",
+   "who": "Gideon"
+  },
+  "Bed/suit_Business_Male_02": {
+   "body": "suit_Business_Male_07",
+   "wear": "indoor",
+   "who": "Gideon"
+  },
+  "Note/suit_Business_Male_01": {
+   "body": "clerk_Business_Male_03",
+   "wear": "indoor",
+   "who": "Maestro"
+  },
+  "Note/*": {
+   "Drab": 0.92,
+   "Wool": [
+    0.013,
+    0.013,
+    0.014
+   ],
+   "wear": "indoor"
+  },
+  "Plan/Osk": {
+   "key": 3.2,
+   "wear": "indoor"
+  },
+  "Silo/Dill": {
+   "key": 0.8,
+   "wear": "indoor"
+  },
+  "Top/granny_Female_Adult_11": {
+   "body": "lady_Business_Female_01",
+   "bare": true,
+   "wear": "work",
+   "Deep": 0.6, "Fold": 0.35,
+   "who": "Merle"
+  },
+  "Bed/suit_Medical_Male_03": {
+   "body": "man_Male_Adult_14",
+   "wear": "indoor",
+   "who": "Everard"
+  },
+  "Gallows/*": {
+   "wear": "street",
+   "vary": 1
+  },
+  "Queue/*": {
+   "wear": "street",
+   "vary": 1
+  },
+  "Senate/*": {
+   "wear": "indoor"
+  },
+  "Senate/lady_Business_Female_01": {
+   "who": "Merle"
+  },
+  "Senate/lady_Business_Female_03": {
+   "who": "Lady"
+  },
+  "Tilde": {
+   "body": "cook_Chef_Female_01",
+   "wear": "indoor",
+   "key": 1,
+   "paint": {
+    "as": "baker",
+    "hair": [
+     0.42,
+     0.22,
+     0.12
+    ],
+    "age": 0.35,
+    "worn": 0.55,
+    "on": [
+     [
+      "front",
+      [
+       0.93,
+       0.91,
+       0.86
+      ],
+      0.85,
+      16
+     ],
+     [
+      "sleeves",
+      [
+       0.92,
+       0.9,
+       0.85
+      ],
+      0.6,
+      22
+     ],
+     [
+      "hands",
+      [
+       0.9,
+       0.87,
+       0.82
+      ],
+      0.55,
+      40
+     ],
+     [
+      "face",
+      [
+       0.9,
+       0.87,
+       0.82
+      ],
+      0.22,
+      34
+     ],
+     [
+      "front",
+      [
+       0.45,
+       0.33,
+       0.22
+      ],
+      0.24,
+      30
+     ]
+    ]
+   }
+  },
+  "Bakery/cook_Chef_Female_01": {
+   "like": "Tilde",
+   "Cloth": [
+    0.6,
+    0.575,
+    0.53
+   ]
+  },
+  "Anton": {
+   "body": "clerk_Male_Adult_02",
+   "wear": "work",
+   "size": 0.93,
+   "key": 1,
+   "Drab": 1,
+   "Wool": [
+    0.085,
+    0.05,
+    0.028
+   ],
+   "paint": {
+    "as": "anton",
+    "hair": [
+     0.34,
+     0.24,
+     0.15
+    ],
+    "worn": 0.9,
+    "on": [
+     [
+      "shoulders",
+      [
+       0.9,
+       0.88,
+       0.84
+      ],
+      0.4,
+      20
+     ],
+     [
+      "face",
+      [
+       0.25,
+       0.2,
+       0.16
+      ],
+      0.22,
+      40
+     ]
+    ]
+   }
+  },
+  "Bakery/*": {
+   "wear": "street",
+   "vary": 1,
+   "key": 0.5
+  },
+  "Quill": {
+   "body": "suit_Male_Adult_03",
+   "wear": "indoor",
+   "key": 1,
+   "Cloth": [
+    1.25,
+    0.95,
+    0.7
+   ],
+   "paint": {
+    "as": "quill",
+    "grey": [
+     0.9,
+     0,
+     [
+      0.74,
+      0.73,
+      0.7
+     ]
+    ],
+    "age": 0.9,
+    "worn": 0.7,
+    "on": [
+     [
+      "front",
+      [
+       0.62,
+       0.61,
+       0.59
+      ],
+      0.12,
+      90
+     ],
+     [
+      "cuffs",
+      [
+       0.05,
+       0.05,
+       0.08
+      ],
+      0.45,
+      34
+     ],
+     [
+      "hands",
+      [
+       0.08,
+       0.08,
+       0.11
+      ],
+      0.35,
+      48
+     ]
+    ]
+   }
+  },
+  "Usher": {
+   "body": "suit_Business_Male_02",
+   "wear": "indoor",
+   "key": 1,
+   "Drab": 1,
+   "Wool": [
+    0.014,
+    0.013,
+    0.013
+   ],
+   "paint": {
+    "as": "usher",
+    "grey": [
+     0.75,
+     0.75
+    ],
+    "age": 0.7,
+    "worn": 0.55
+   }
+  },
+  "Hangman": {
+   "body": "man_Male_Adult_05",
+   "wear": "work",
+   "key": 0.5,
+   "stoop": 0.5,
+   "paint": {
+    "as": "hangman",
+    "beard": 1,
+    "grey": [
+     0.86,
+     0,
+     [
+      0.52,
+      0.51,
+      0.49
+     ]
+    ],
+    "age": 1.0,
+    "worn": 0.9,
+    "on": [
+     [
+      "front",
+      [
+       0.62,
+       0.5,
+       0.34
+      ],
+      0.35,
+      44
+     ]
+    ]
+   }
+  },
+  "News/clerk_Business_Male_06": {
+   "wear": "indoor",
+   "paint": {
+    "as": "vell",
+    "worn": 0.6,
+    "on": [
+     [
+      "cuffs",
+      [
+       0.05,
+       0.05,
+       0.09
+      ],
+      0.5,
+      34
+     ],
+     [
+      "fingers",
+      [
+       0.07,
+       0.07,
+       0.12
+      ],
+      0.45,
+      50
+     ],
+     [
+      "hands",
+      [
+       0.1,
+       0.1,
+       0.14
+      ],
+      0.22,
+      46
+     ]
+    ]
+   },
+   "body": "clerk_Business_Male_06"
+  },
+  "Room/clerk_Business_Male_06": {
+   "wear": "indoor",
+   "body": "clerk_Business_Male_06",
+   "paint": {
+    "as": "aldous",
+    "worn": 0.6,
+    "on": [
+     [
+      "cuffs",
+      [
+       0.02,
+       0.02,
+       0.02
+      ],
+      0.75,
+      30
+     ],
+     [
+      "fingers",
+      [
+       0.03,
+       0.03,
+       0.03
+      ],
+      0.7,
+      44
+     ],
+     [
+      "hands",
+      [
+       0.05,
+       0.05,
+       0.05
+      ],
+      0.4,
+      46
+     ]
+    ]
+   }
+  },
+  "News/*": {
+   "wear": "street",
+   "vary": 1,
+   "key": 0.4
+  },
+  "Miss Pardoe": {
+   "body": "granny_Female_Adult_11",
+   "wear": "indoor",
+   "key": 1,
+   "stoop": 0.25,
+   "Cloth": [
+    1.25,
+    1.05,
+    1.0
+   ],
+   "paint": {
+    "as": "pardoe",
+    "grey": [
+     0.9,
+     0,
+     [
+      0.7,
+      0.69,
+      0.67
+     ]
+    ],
+    "age": 0.9,
+    "worn": 0.7,
+    "on": [
+     [
+      "right",
+      [
+       0.05,
+       0.05,
+       0.09
+      ],
+      0.35,
+      34
+     ]
+    ]
+   }
+  },
+  "First man": {
+   "body": "worker_Construction_Male_02",
+   "wear": "work",
+   "key": 1,
+   "size": 1.03,
+   "Drab": 1,
+   "Wool": [
+    0.105,
+    0.066,
+    0.034
+   ],
+   "paint": {
+    "as": "mover1",
+    "grey": [
+     0.6,
+     0
+    ],
+    "age": 0.9,
+    "stubble": 0.7,
+    "worn": 1.0,
+    "on": [
+     [
+      "shoulders",
+      [
+       0.55,
+       0.52,
+       0.47
+      ],
+      0.16,
+      80
+     ]
+    ]
+   }
+  },
+  "Second man": {
+   "body": "worker_Construction_Male_04",
+   "wear": "work",
+   "key": 1,
+   "Drab": 0.8,
+   "Wool": [
+    0.115,
+    0.074,
+    0.04
+   ],
+   "paint": {
+    "as": "mover2",
+    "worn": 0.9,
+    "on": [
+     [
+      "shoulders",
+      [
+       0.55,
+       0.52,
+       0.47
+      ],
+      0.18,
+      80
+     ],
+     [
+      "face",
+      [
+       0.35,
+       0.29,
+       0.24
+      ],
+      0.14,
+      60
+     ]
+    ]
+   }
+  },
+  "Kitchen/Ansel": {
+   "wear": "indoor",
+   "key": 1
+  },
+  "Kitchen/woman_Female_Adult_09": {
+   "wear": "indoor",
+   "body": "woman_Female_Adult_09",
+   "paint": {
+    "as": "mother",
+    "worn": 0.8
+   }
+  },
+  "Mr Ledger": {
+   "body": "man_Male_Adult_13",
+   "wear": "indoor",
+   "key": 1,
+   "stoop": 0.6,
+   "Cloth": [
+    1.05,
+    0.95,
+    0.85
+   ],
+   "paint": {
+    "as": "ledger",
+    "grey": [
+     0.95,
+     0,
+     [
+      0.72,
+      0.71,
+      0.69
+     ]
+    ],
+    "age": 1.0,
+    "worn": 0.9
+   }
+  },
+  "Lucian Ferrar": {
+   "wear": "indoor",
+   "key": 1,
+   "body": "suit_Business_Male_01",
+   "paint": {
+    "as": "ferrar",
+    "grey": [
+     0.9,
+     0.85,
+     [
+      0.66,
+      0.65,
+      0.63
+     ]
+    ],
+    "age": 0.75
+   }
+  },
+  "Road/suit_Business_Male_01": {
+   "like": "Lucian Ferrar"
+  },
+  "Wilf Quayle": {
+   "wear": "indoor",
+   "key": 1,
+   "body": "clerk_Business_Male_03",
+   "Cloth": [
+    0.8,
+    0.74,
+    0.66
+   ],
+   "paint": {
+    "as": "quayle",
+    "grey": [
+     0.45,
+     0.8
+    ],
+    "age": 0.6,
+    "worn": 1.0,
+    "on": [
+     [
+      "cuffs",
+      [
+       0.05,
+       0.05,
+       0.09
+      ],
+      0.4,
+      34
+     ],
+     [
+      "hands",
+      [
+       0.09,
+       0.09,
+       0.13
+      ],
+      0.2,
+      46
+     ]
+    ]
+   }
+  },
+  "Hall/clerk_Business_Male_03": {
+   "like": "Wilf Quayle"
+  },
+  "Border guard": {
+   "key": 1
+  },
+  "Road/*": {
+   "wear": "street",
+   "vary": 1,
+   "key": 0.4
+  },
+  "Lieutenant Pike": {
+   "body": "suit_Business_Male_05",
+   "wear": "work",
+   "key": 1.6,
+   "Drab": 1,
+   "Wool": [
+    0.042,
+    0.046,
+    0.04
+   ],
+   "paint": {
+    "as": "pike",
+    "age": 0.3,
+    "worn": 0.5,
+    "plain": 1,
+    "on": [
+     [
+      "chest",
+      [
+       0.5,
+       0.4,
+       0.16
+      ],
+      0.1,
+      90
+     ]
+    ]
+   }
+  },
+  "Major Fell": {
+   "body": "official_Pilot_Male_02",
+   "wear": "work",
+   "key": 1.6,
+   "Drab": 1,
+   "Wool": [
+    0.044,
+    0.047,
+    0.04
+   ],
+   "paint": {
+    "as": "fell",
+    "beard": 1,
+    "grey": [
+     0.6,
+     0.3
+    ],
+    "age": 0.9,
+    "worn": 0.5,
+    "on": [
+     [
+      "chest",
+      [
+       0.55,
+       0.42,
+       0.22
+      ],
+      0.18,
+      60
+     ]
+    ]
+   }
+  },
+  "Mr Vole": {
+   "wear": "indoor",
+   "key": 1,
+   "body": "suit_Business_Male_07",
+   "Drab": 0.6,
+   "Wool": [
+    0.012,
+    0.012,
+    0.014
+   ],
+   "paint": {
+    "as": "vole",
+    "grey": [
+     0.9,
+     0,
+     [
+      0.76,
+      0.75,
+      0.73
+     ]
+    ],
+    "age": 1.0
+   }
+  },
+  "Madam Orrery": {
+   "wear": "indoor",
+   "key": 1,
+   "body": "granny_Female_Adult_14",
+   "Drab": 0.7,
+   "Wool": [
+    0.03,
+    0.008,
+    0.012
+   ],
+   "paint": {
+    "as": "orrery",
+    "grey": [
+     0.85,
+     0,
+     [
+      0.8,
+      0.79,
+      0.77
+     ]
+    ],
+    "age": 0.8
+   }
+  },
+  "Mr Hollis": {
+   "wear": "indoor",
+   "key": 0.7,
+   "stoop": 0.4,
+   "body": "man_Male_Adult_14",
+   "Drab": 0.7,
+   "Wool": [
+    0.05,
+    0.042,
+    0.032
+   ],
+   "paint": {
+    "as": "hollis",
+    "grey": [
+     1,
+     0,
+     [
+      0.8,
+      0.79,
+      0.77
+     ]
+    ],
+    "age": 1.0,
+    "worn": 0.5
+   }
+  },
+  "Photographer": {
+   "wear": "indoor",
+   "key": 1,
+   "body": "man_Male_Adult_07",
+   "Cloth": [
+    1.2,
+    1.0,
+    0.8
+   ],
+   "paint": {
+    "as": "snaps",
+    "stubble": 0.8,
+    "age": 0.4,
+    "worn": 0.8
+   }
+  },
+  "Pitch/*": {
+   "wear": "work",
+   "vary": 1,
+   "key": 0.4
+  },
+  "The Bailiff": {
+   "wear": "street",
+   "key": 1,
+   "body": "official_Security_Male_01",
+   "size": 1.04,
+   "Drab": 1,
+   "Wool": [
+    0.02,
+    0.018,
+    0.018
+   ],
+   "paint": {
+    "as": "bailiff",
+    "grey": [
+     0.6,
+     0.3
+    ],
+    "age": 0.9,
+    "worn": 0.5
+   }
+  },
+  "Painter": {
+   "wear": "work",
+   "key": 1,
+   "stoop": 0.5,
+   "body": "cook_Gardener_Male_01",
+   "Cloth": [
+    1.3,
+    1.25,
+    1.15
+   ],
+   "paint": {
+    "as": "painter",
+    "beard": 1,
+    "grey": [
+     0.6,
+     0
+    ],
+    "age": 1.0,
+    "worn": 0.9,
+    "on": [
+     [
+      "front",
+      [
+       0.72,
+       0.7,
+       0.62
+      ],
+      0.55,
+      30,
+      0.05
+     ],
+     [
+      "legs",
+      [
+       0.72,
+       0.7,
+       0.62
+      ],
+      0.5,
+      34,
+      0.05
+     ],
+     [
+      "sleeves",
+      [
+       0.72,
+       0.7,
+       0.62
+      ],
+      0.5,
+      40,
+      0.05
+     ],
+     [
+      "front",
+      [
+       0.36,
+       0.42,
+       0.36
+      ],
+      0.3,
+      46,
+      0.04
+     ],
+     [
+      "hands",
+      [
+       0.72,
+       0.7,
+       0.62
+      ],
+      0.4,
+      60,
+      0.05
+     ]
+    ]
+   }
+  },
+  "Tam": {
+   "wear": "work",
+   "key": 4,
+   "body": "worker_Construction_Male_06",
+   "size": 0.96,
+   "paint": {
+    "as": "tam",
+    "worn": 0.8,
+    "on": [
+     [
+      "face",
+      [
+       0.1,
+       0.08,
+       0.07
+      ],
+      0.3,
+      30
+     ],
+     [
+      "chest",
+      [
+       0.09,
+       0.08,
+       0.07
+      ],
+      0.4,
+      20
+     ],
+     [
+      "hands",
+      [
+       0.09,
+       0.08,
+       0.07
+      ],
+      0.5,
+      40
+     ]
+    ]
+   }
+  },
+  "Office/*": {
+   "wear": "work",
+   "vary": 1,
+   "key": 0.4
+  },
+  "Count/*": {
+   "wear": "indoor"
+  },
+  "Bakery/granny_Business_Female_02": {
+   "like": "Bakery/*",
+   "body": "granny_Female_Adult_13"
+  },
+  "News/granny_Business_Female_02": {
+   "like": "News/*",
+   "body": "granny_Female_Adult_13"
+  }
+ },
+ "wears": {
+  "indoor": {
+   "Weave": 0.55,
+   "Fold": 0.95,
+   "Deep": 1.45,
+   "Grime": 0.05,
+   "SkinDirt": 0.15,
+   "MudTop": 26,
+   "Break": 1.4,
+   "Dirt": 0.05
+  },
+  "street": {
+   "Weave": 0.65,
+   "Fold": 1.0,
+   "Deep": 1.5,
+   "Grime": 0.3,
+   "SkinDirt": 0.4,
+   "MudTop": 48,
+   "Break": 1.7,
+   "Dirt": 0.08,
+   "Wet": 0.22
+  },
+  "work": {
+   "Weave": 0.65,
+   "Fold": 1.0,
+   "Deep": 1.5,
+   "Grime": 0.35,
+   "SkinDirt": 0.55,
+   "MudTop": 60,
+   "Break": 1.7,
+   "Dirt": 0.1
+  }
+ },
+ "about": "Who wears what. AFFStage::Fig asks FFCast.cpp, which looks here for Map/Name, Name, Map/Body, Map/*, * in that order. body: another body than the script's. paint: what Tools/port/age.py paints into a copy of its picture. A key with a capital is a number of M_Body itself. hair: a tint of M_Hair. vary: everybody of that kind gets a dye, a skin and a size of their own. stoop 0..1, size, key: the light on them (how strong, 0 is none).",
+ "rooms": {
+  "Hall": {
+   "fill": [
+    [
+     -6,
+     5.5,
+     -9,
+     108,
+     20,
+     0.86,
+     0.92,
+     0.74
+    ],
+    [
+     6,
+     5.5,
+     -9,
+     108,
+     20,
+     0.86,
+     0.92,
+     0.74
+    ],
+    [
+     -6,
+     5.5,
+     -23,
+     126,
+     22,
+     0.9,
+     0.92,
+     0.72
+    ],
+    [
+     6,
+     5.5,
+     -23,
+     126,
+     22,
+     0.9,
+     0.92,
+     0.72
+    ]
+   ]
+  },
+  "Kitchen": {
+   "fill": [
+    [
+     0.5,
+     2.1,
+     -1.1,
+     3.2,
+     7,
+     0.96,
+     0.92,
+     0.84
+    ],
+    [
+     1.9,
+     1.9,
+     0.6,
+     1.6,
+     6,
+     1,
+     0.86,
+     0.68
+    ]
+   ]
+  },
+  "Road": {
+   "fill": [
+    [
+     1.4,
+     2.5,
+     -1.4,
+     4,
+     8,
+     1,
+     0.86,
+     0.68
+    ],
+    [
+     -1.6,
+     2.4,
+     0.8,
+     2.6,
+     7,
+     0.86,
+     0.9,
+     1
+    ]
+   ]
+  },
+  "Pitch": {
+   "dim": [
+    [
+     0.15,
+     3.2,
+     -6.2,
+     0.311
+    ],
+    [
+     0.2,
+     2.5,
+     -7,
+     0.222
+    ],
+    [
+     160,
+     6.4,
+     1.9,
+     0.222
+    ]
+   ],
+   "fill": [
+    [
+     -2.6,
+     2.7,
+     -5.4,
+     3.4,
+     9,
+     1,
+     0.84,
+     0.62
+    ],
+    [
+     2.6,
+     2.7,
+     -5.4,
+     2.4,
+     9,
+     0.9,
+     0.92,
+     1
+    ],
+    [
+     160,
+     5,
+     -6,
+     26,
+     18,
+     0.85,
+     0.9,
+     1
+    ]
+   ]
+  },
+  "Table": {
+   "fill": [
+    [
+     0,
+     2.3,
+     -2.1,
+     1.7,
+     5,
+     1,
+     0.8,
+     0.56
+    ],
+    [
+     -2.7,
+     2.2,
+     -2.0,
+     1.7,
+     5,
+     1,
+     0.8,
+     0.56
+    ],
+    [
+     2.7,
+     2.2,
+     -2.0,
+     1.7,
+     5,
+     1,
+     0.8,
+     0.56
+    ]
+   ]
+  },
+  "Bakery": {
+   "fill": [
+    [
+     2.3,
+     2.2,
+     -2.7,
+     0.9,
+     6,
+     1,
+     0.84,
+     0.62
+    ],
+    [
+     -1.9,
+     2.2,
+     -2.6,
+     0.6,
+     6,
+     1,
+     0.84,
+     0.62
+    ],
+    [
+     1.7,
+     1.1,
+     -1.5,
+     0.35,
+     3,
+     1,
+     0.84,
+     0.62
+    ]
+   ]
+  }
+ }
+}

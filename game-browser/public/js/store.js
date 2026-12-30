@@ -1,0 +1,3 @@
+const open = () => new Promise((r, j) => { const q = indexedDB.open('death-of-nations', 1); q.onupgradeneeded = () => q.result.createObjectStore('s'); q.onsuccess = () => r(q.result); q.onerror = () => j(q.error) });
+export async function save(k, v) { try { const d = await open(); await new Promise((r, j) => { const t = d.transaction('s', 'readwrite'); t.objectStore('s').put(v, k); t.oncomplete = r; t.onerror = j }) } catch (e) { console.warn('save', e) } }
+export async function load(k) { try { const d = await open(); return await new Promise((r, j) => { const q = d.transaction('s').objectStore('s').get(k); q.onsuccess = () => r(q.result); q.onerror = j }) } catch { return null } }

@@ -1,0 +1,20 @@
+# (in the editor) worn.py : M_Worn, for whatever in a room has a colour and no picture: the same colour, but handled, faded and dusty. FFFCast::Worn puts it on
+import unreal
+E = unreal.EditorAssetLibrary; MEL = unreal.MaterialEditingLibrary; MP = unreal.MaterialProperty; p = '/Game/Look/M_Worn'; m = E.load_asset(p) if E.does_asset_exist(p) else unreal.AssetToolsHelpers.get_asset_tools().create_asset('M_Worn', '/Game/Look', unreal.Material, unreal.MaterialFactoryNew()); MEL.delete_all_material_expressions(m); y = [0]
+def a(cls, **kw): y[0] += 170; e = MEL.create_material_expression(m, getattr(unreal, 'MaterialExpression' + cls), -1000 + y[0] % 800, y[0]); [e.set_editor_property(k, v) for k, v in kw.items()]; return e
+def l(f, t, i='', o=''): assert MEL.connect_material_expressions(f, o, t, i), (type(f).__name__, o, type(t).__name__, i)
+x = E.load_asset('/Game/Look/fbm'); g = a('TextureObject', texture=x, sampler_type=unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR if not x.get_editor_property('srgb') else unreal.MaterialSamplerType.SAMPLERTYPE_COLOR)
+c = a('VectorParameter', parameter_name='BaseColorFactor', default_value=unreal.LinearColor(.3, .3, .3, 1)); em = a('VectorParameter', parameter_name='EmissiveFactor', default_value=unreal.LinearColor(0, 0, 0, 1)); r = a('ScalarParameter', parameter_name='RoughnessFactor', default_value=.7); me = a('ScalarParameter', parameter_name='MetallicFactor', default_value=0.); wear = a('ScalarParameter', parameter_name='Wear', default_value=1.)
+lp = a('LocalPosition'); vn = a('VertexNormalWS'); tv = a('Transform', transform_source_type=unreal.MaterialVectorCoordTransformSource.TRANSFORMSOURCE_WORLD, transform_type=unreal.MaterialVectorCoordTransform.TRANSFORM_LOCAL); l(vn, tv); pr = a('PerInstanceRandom')
+siz = []   # how much a piece was stretched, so that the wear is not: on a bar 170 long and 2 thick it looked like planks (12-28)
+for v in ((1, 0, 0), (0, 1, 0), (0, 0, 1)): k3 = a('Constant3Vector', constant=unreal.LinearColor(*v, 0)); t3 = a('Transform', transform_source_type=unreal.MaterialVectorCoordTransformSource.TRANSFORMSOURCE_LOCAL, transform_type=unreal.MaterialVectorCoordTransform.TRANSFORM_WORLD); l(k3, t3); siz.append(t3)
+h = a('Custom', output_type=unreal.CustomMaterialOutputType.CMOT_FLOAT4, code='''float3 w=pow(abs(N),4.); w/=max(w.x+w.y+w.z,1e-4); float3 p=P*float3(length(SX),length(SY),length(SZ))/100.+Own*7.3; float A[3]; float K[3]={.37,1.9,7.1};
+for(int i=0;i<3;i++){ float3 q=p*K[i]; A[i]=Texture2DSample(T,TSampler,q.yz).r*w.x+Texture2DSample(T,TSampler,q.xz+.31).r*w.y+Texture2DSample(T,TSampler,q.xy+.67).r*w.z; }
+float big=smoothstep(.28,.74,A[0]), mid=smoothstep(.30,.72,A[1]), fine=smoothstep(.25,.75,A[2]); float k=lerp(.70,1.12,big)*lerp(.87,1.06,mid)*lerp(.90,1.05,fine); float3 c=C*lerp(1.,k,Wear);
+float g=dot(c,float3(.3,.59,.11)); c=lerp(c,g.xxx*float3(1.06,1.,.90),.16*(1.-big)*Wear); /* faded where it is worn */ float up=saturate((WN.z-.6)*2.5); c=lerp(c,float3(.17,.15,.125),up*Wear*.13*smoothstep(.25,.95,A[1]*.6+A[2]*.4)*(1.-M)*smoothstep(.35,.8,R)); /* and dust lies on what faces up, but nobody leaves it on what is polished */
+return float4(c,saturate(R+Wear*((.5-mid)*.22+(fine-.5)*.10+up*.06)));'''); ins = []
+for n in ('T', 'P', 'N', 'WN', 'C', 'R', 'M', 'Wear', 'Own', 'SX', 'SY', 'SZ'): i = unreal.CustomInput(); i.set_editor_property('input_name', n); ins.append(i)
+h.set_editor_property('inputs', ins); [l(f, h, n, o) for f, n, o in ((g, 'T', ''), (lp, 'P', ''), (tv, 'N', ''), (vn, 'WN', ''), (c, 'C', ''), (r, 'R', ''), (me, 'M', ''), (wear, 'Wear', ''), (pr, 'Own', ''), (siz[0], 'SX', ''), (siz[1], 'SY', ''), (siz[2], 'SZ', ''))]
+q = a('ComponentMask', r=True, g=True, b=True, a=False); s = a('ComponentMask', r=False, g=False, b=False, a=True); l(h, q); l(h, s); [MEL.connect_material_property(f, '', t) for f, t in ((q, MP.MP_BASE_COLOR), (s, MP.MP_ROUGHNESS), (me, MP.MP_METALLIC), (em, MP.MP_EMISSIVE_COLOR))]
+for k in ('used_with_nanite', 'used_with_instanced_static_meshes'): m.set_editor_property(k, True)
+E.save_loaded_asset(m); unreal.log('541| M_Worn made, fbm srgb %s' % x.get_editor_property('srgb'))

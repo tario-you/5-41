@@ -1,0 +1,23 @@
+# /// script
+# dependencies = ["numpy","opencv-python-headless","scipy"]
+# ///
+# canvas.py OUTDIR : a yard and three quarters of army tent, made here: weave, seams, stitching, rain marks, mildew, a patch. canvas_c (colour; A how much light comes through), canvas_n
+import sys, os, cv2, numpy as np; from scipy.ndimage import gaussian_filter as gf
+O = sys.argv[1]; os.makedirs(O, exist_ok=True); N = 2048; M = 1.85; PX = N / M; R = np.random.default_rng(1915); F = np.hypot(*np.meshgrid(np.fft.rfftfreq(N, 1 / N), np.fft.fftfreq(N, 1 / N))); fx, fy = np.meshgrid(np.fft.rfftfreq(N, 1 / N), np.fft.fftfreq(N, 1 / N))
+def noise(lo, hi, p=1.0, sx=1, sy=1): f = np.hypot(fx * sx, fy * sy); q = np.fft.rfft2(R.normal(size=(N, N))) * np.where(f > 0, 1 / np.maximum(f, 1) ** (1 + p), 0) * np.exp(-(f / (M / lo)) ** 2) * (1 - np.exp(-(f / (M / hi)) ** 2)); r = np.fft.irfft2(q, s=(N, N)); return (r / r.std()).astype(np.float32)
+y, x = np.mgrid[0:N, 0:N].astype(np.float32) / N; S = lambda a, b, v: (lambda t: t * t * (3 - 2 * t))(np.clip((v - a) / (b - a), 0, 1)); per = lambda d: (d + .5) % 1 - .5
+T = 560; wx, wy = np.sin(x * T * 2 * np.pi + noise(.02, .3, .2) * .5), np.sin(y * T * 2 * np.pi + noise(.02, .3, .2) * .5); weave = np.maximum(wx * (1 + .25 * noise(.002, .3, .0, .05, 4)), wy * (1 + .25 * noise(.002, .3, 0, 4, .05))) ; slub = noise(.001, .02, .1, .12, 5) * .6 + noise(.001, .02, .1, 5, .12) * .6
+H = weave * .00012 + slub * .00007 + noise(.05, .7, 1.0) * .0016 + noise(.02, .22, .6, .35, 2) * .0007 + noise(.02, .22, .6, 2, .35) * .0004
+col = np.array([.300, .262, .176], np.float32) * (1 + .05 * weave + .08 * slub + .07 * noise(.05, .9, .7))[..., None]; thin = 1 + .16 * slub + .10 * weave + .05 * noise(.05, .5, .7)
+for c in (.25, .75):   # two widths of cloth sewn flat over one another
+    d = per(x - c) * M; b = 1 - S(.0105, .0125, np.abs(d)); H += b * .0011 + np.exp(-((np.abs(d) - .012) / .0016) ** 2) * .0006 - np.exp(-((np.abs(d) - .0085) / .0013) ** 2) * .0007; thin *= 1 - .52 * b; col *= (1 - .16 * b - .22 * np.exp(-((np.abs(d) - .0125) / .003) ** 2))[..., None]
+    for s in (-1, 1): st = np.exp(-((d - s * .0085) / .0008) ** 2) * (np.sin(y * 300 * 2 * np.pi + s) > -.35); H += st * .0006; col = col * (1 - .6 * st[..., None]) + np.array([.40, .36, .27]) * .6 * st[..., None]
+    pk = noise(.012, .05, .3, .3, 1) * np.exp(-(d / .045) ** 2); H += pk * .0007   # the seam has drawn up
+run = np.clip(noise(.02, .22, .5, 1.6, .16), 0, 4); col *= (1 - .10 * run)[..., None]; thin *= 1 - .05 * run
+for i in range(26):   # rain that dried with an edge
+    cx, cy, r = R.random(), R.random(), R.uniform(.04, .20) / M; d = np.hypot(per(x - cx), per(y - cy) * R.uniform(.7, 1.3)) + noise(.03, .4, .8) * .008; ring = np.exp(-((d - r) / .0035) ** 2) + .35 * S(r, r * .6, d) if 0 else np.exp(-((d - r) / .004) ** 2) * .9 + (d < r) * .30; k = R.uniform(.06, .24); col = col * (1 - (ring * k)[..., None] * np.array([.85, 1, 1.25])); thin *= 1 - ring * k * .5
+mil = S(1.1, 2.4, noise(.006, .03, .1)) * S(.2, 1.4, noise(.25, 1.2, .8)); col = col * (1 - .72 * mil[..., None]) + np.array([.030, .032, .026]) * .72 * mil[..., None]; thin *= 1 - .55 * mil
+dirt = S(.3, 2.2, noise(.05, 1.0, .5)); col = col * (1 - .42 * dirt[..., None]) + np.array([.105, .084, .058]) * .42 * dirt[..., None]; thin *= 1 - .30 * dirt
+px, py = per(x - .47) * M, per(y - .61) * M; p = (np.maximum(np.abs(px) / .082, np.abs(py) / .066) < 1); e = np.maximum(np.abs(px) - .082, np.abs(py) - .066); H += p * .0010 + np.exp(-(e / .0014) ** 2) * .0005; thin *= 1 - .48 * p; col = np.where(p[..., None], col * np.array([.80, .84, .92]), col); st = np.exp(-((e + .006) / .0009) ** 2) * (np.sin((px + py) * 900) > -.2) * p; H += st * .0005; col = col * (1 - .7 * st[..., None]) + np.array([.42, .38, .29]) * .7 * st[..., None]
+gx = (np.roll(H, -1, 1) - np.roll(H, 1, 1)) * PX / 2; gy = (np.roll(H, -1, 0) - np.roll(H, 1, 0)) * PX / 2; n = np.stack([-gx, -gy, np.ones_like(gx)], -1); n /= np.linalg.norm(n, axis=-1, keepdims=True); u8 = lambda a: (np.clip(a, 0, 1) * 255 + .5).astype(np.uint8)
+rgb = u8(np.clip(col, 0, 1) ** (1 / 2.2)); cv2.imwrite(O + '/canvas_c.png', np.dstack([rgb[..., ::-1], u8(np.clip(thin * .72, 0, 1))])); cv2.imwrite(O + '/canvas_n.png', u8(n * .5 + .5)[..., ::-1]); s = np.array([.5, -.6, .55]); s /= np.linalg.norm(s); lit = col * (np.clip(n @ s, 0, 1) * 3.2)[..., None]; thr = col * np.array([1.5, 1.25, .95]) * (thin ** 2)[..., None] * 2.6; cv2.imwrite(O + '/canvas.jpg', cv2.resize(np.hstack([u8(np.clip(lit, 0, 1) ** (1 / 2.2)), u8(np.clip(thr, 0, 1) ** (1 / 2.2))]), (1400, 700), interpolation=cv2.INTER_AREA)[..., ::-1]); print('thin', thin.mean(), thin.min())

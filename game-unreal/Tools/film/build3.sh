@@ -1,0 +1,2 @@
+#!/bin/zsh
+cd "."; W=/tmp/541/541u; Tools/run/app.sh copy 2>&1 | tail -2; FF_JOBS=${JOBS:-7} Tools/run/app.sh code 2>&1 | tail -4; N=${1:-film3}; B=$W/app/five-forty-one/Binaries/Mac/FiveFortyOne; ls -la $B | awk '{print $5,$8}'; rm -rf $W/film/$N.app; cp -cR $W/app/five-forty-one/Saved/StagedBuilds/Mac/FiveFortyOne.app $W/film/$N.app; cp $B $W/film/$N.app/Contents/MacOS/FiveFortyOne && codesign --force --deep -s - $W/film/$N.app 2>&1 | tail -1 | cut -c1-10; codesign --verify $W/film/$N.app && print "$(date '+%-I:%M:%S %p') $N whole"

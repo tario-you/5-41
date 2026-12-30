@@ -1,0 +1,13 @@
+# poses.py FRAMES CAMS OUT : her and the glasses drawn on the processor, from the numbers
+from draw import *; from body import *; import sys; from PIL import ImageOps
+Z=np.load('look.npz'); RF=ref(); hc=Image.open('head_colour.png').resize((1024,1024)); bc=Image.open('her_colour.png').resize((1024,1024)); big=Image.new('RGB',(2048,1024)); big.paste(hc,(0,0)); big.paste(bc,(1024,0)); big=big.resize((1024,1024)); A=np.asarray(big).copy(); A[1000:1024,0:24]=(150,120,60); A[1000:1024,1000:1024]=(40,20,12); big=Image.fromarray(A)
+uv=D['uv'].astype(float).copy(); b=~np.isin(MAT,(0,2)); uv[...,0]=np.where(b[:,None],uv[...,0]*.5+.5,uv[...,0]*.5); uv[np.isin(MAT,(3,4,5,6))]=(.62,.40) ; keep=MAT!=2
+from hold import BARREL,GAP; U=np.load('updo.npz'); g=[]; gt=[]; n=0
+for s in (-1,1): v,f=lathe(BARREL,24); v=v@np.array([[1,0,0],[0,0,1],[0,1,0.]]).T+np.array([s*GAP,0,0]); g.append(v); gt.append(f[:,::-1]+n); n+=len(v)
+g=np.concatenate(g); gt=np.concatenate(gt); hb=IX['Bip01 Head']; CA={'P1':((110,152,122),(-4,49,87),210),'P2':((-70,120,120),(-4,49,87),170),'P3':((-4,120,95),(-4,49,87),150),'a30':((84,170,118),(2,28,107),100),'a40':((108,154,118),(2,28,107),100),'a50':((130,134,118),(2,28,107),100),'l40':((108,154,100),(2,28,107),100),'m40':((-108,154,118),(2,28,107),100),'W':((112,150,122),(6,24,104),52),'C':((70,96,116),(2,26,108),70),'S':((130,30,112),(0,20,98),45),'F':((0,150,112),(0,20,100),50),'T':((-50,75,150),(-4,45,86),50),'R':((-70,95,100),(-5,45,88),60)}
+pwv,pwf=lathe(__import__('body').PAWN,24); pwv=pwv+np.array([-2.5,53.5,80.4]); tb=[np.array([[-74,19,79.0],[74,19,79.0],[74,100,79.0],[-74,100,79.0.__float__()]],float),np.array([[0,2,1],[0,3,2]])]; bd=[np.array([[-22,34,80.4],[22,34,80.4],[22,78,80.4],[-22,78,80.4]],float),np.array([[0,2,1],[0,3,2]])]
+fr=[int(x) for x in sys.argv[1].split(',')]; cs=sys.argv[2].split(','); w,h=(640,360); o=Image.new('RGB',(w*len(fr),h*len(cs)))
+for i,k in enumerate(fr):
+    P,R=Z['P'][k],Z['R'][k]; v=skin(P,R,RF); L=R[hb]@RF.R[hb].T; t=P[hb]-L@RF.p[hb]; cv=U['core_v']@L.T+t; gv=g@Z['Rg'][k].T+Z['c'][k]; n0=len(v)+len(gv)+len(cv); V=np.concatenate([v,gv,cv,pwv,tb[0],bd[0]]); T_=np.concatenate([T[keep],gt+len(v),U['core_t']+len(v)+len(gv),pwf+n0,tb[1]+n0+len(pwv),bd[1]+n0+len(pwv)+4]); dk=(.99,.01); uu=np.concatenate([uv[keep],np.full((len(gt),3,2),(.01,.01)),np.full((len(U['core_t']),3,2),dk),np.full((len(pwf),3,2),dk),np.full((2,3,2),dk),np.full((2,3,2),(.01,.01))])
+    for j,c in enumerate(cs): at,to,mm=CA[c]; o.paste(ImageOps.mirror(draw(V,T_,uu,big,at,to,mm,w,h,light=(.6,.75,.35))),(w*i,h*j))
+o.save('look/'+sys.argv[3],quality=90)

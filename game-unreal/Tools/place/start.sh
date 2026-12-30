@@ -1,0 +1,8 @@
+#!/bin/zsh
+zmodload zsh/mathfunc   # it ends by pictures drawn, never by the clock: a run the guard has paused draws none meanwhile
+# start.sh NAME [SECONDS] [EVERY] [FROM] : the opening from his eyes in the private copy, played by hands that move from the first second, one picture every EVERY seconds -> $W/see/NAME-play.jpg
+export CORES=${CORES:-3}; source "${0:A:h:h}/run/env.sh"; D=$W/place; [[ -e $D/skip-$1 ]] && { echo "$1 is not needed any more"; exit 0; }; [[ -f $D/first.sh ]] && { mv $D/first.sh $D/first.now; zsh $D/first.now; }   # what has to be in the map before this play
+A=$D/see/$1-play; rm -rf $A; mkdir -p $A; L=$W/log/start-$1.txt; rm -f $L; rsync -a --delete $W/play/five-forty-one/Binaries/ $D/proj/Binaries/; rsync -a "$G/Config/" $D/proj/Config/; export PROJ=$D/proj/FiveFortyOne.uproject
+"$G/Tools/run/unreal.sh" /Game/Maps/${MAP:-Set} -game -UseFixedTimeStep -FPS=20 -ExecCmds="t.MaxFPS ${FPS:-8},r.Streaming.PoolSize 1200" -RenderOffscreen -Unattended -NoSplash -NoSound -NoLoadingScreen -ResX=${RX:-1280} -ResY=${RY:-720} -ForceRes ${HANDS:--FFHands} -FFFrom=${4:-1000} -FFAlbum=$A -FFEvery=${3:-1.5} -abslog=$L >/dev/null 2>&1 & K=$!
+( until grep -q "the stage is up" $L 2>/dev/null; do kill -0 $K 2>/dev/null || exit; sleep 1; done; want=$(( int(${2:-26} / ${3:-1.5}) )); for ((t = 0; t < 900; t += 2)); do n=($A/*.png(N)); (( ${#n} >= want )) && break; sleep 2; kill -0 $K 2>/dev/null || exit; done; kill $K 2>/dev/null ) & wait $K
+F=($A/*.png(N)); [[ -n $LAST ]] && F=("${(@)F[-$LAST,-1]}"); (( ${#F} )) && magick montage "${F[@]}" -tile 4x -geometry 640x360+3+3 -background black -quality 86 $A.jpg 2>/dev/null; ls -la $A.jpg; print "${#F} pictures"; date "+%-I:%M:%S %p played"

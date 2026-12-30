@@ -1,0 +1,50 @@
+// film.mm : draws a whole shot on the graphics chip from night.hlsl / dawn.hlsl / near.hlsl, raw pictures to stdout. ./filmg SHOT W H FPS SECS [FROM_FRAME COUNT] ; the same text runs in Unreal
+#import <Foundation/Foundation.h>
+#import <Metal/Metal.h>
+#include <cmath>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <unistd.h>
+struct U { float yaw, pit, f, T, S, lamp, boom, gain, man, match, hx, hy, flick, blaze; int W, H, N, day, y0, i, again; };
+static const char* Kern = R"(
+struct U { float yaw, pit, f, T, S, lamp, boom, gain, man, match, hx, hy, flick, blaze; int W, H, N, day, y0, i, again; };
+static float rnd(float a, float b) { return fract(sin(a * 12.9898f + b * 78.233f) * 43758.5453f); }
+kernel void draw(constant U& u [[buffer(0)]], device float4* P [[buffer(1)]], uint2 g [[thread_position_in_grid]])
+{
+	const int x = g.x, y = g.y + u.y0; float3 c = 0; const float px = 2 * u.f / u.W; FNight G; G.T = u.T; G.Lamp = u.lamp; G.Boom = u.boom; G.D = 235; G.Lx = 24; G.Ly = 5.2; G.Px = px; FDawn D; D.T = u.T; D.S = u.S; D.Boom = u.boom; D.Px = px; D.Mx = -9; FNear R; R.T = u.T; R.S = u.S; R.Px = px; R.Blaze = u.blaze; R.Man = u.man; R.Match = u.match; R.Hx = u.hx; R.Hy = u.hy; R.Flick = u.flick;
+	FHall V; V.T = u.T; V.S = u.S; V.Px = px; FPair O; O.T = u.T; O.S = u.S; O.Px = 2.f / u.W; for (int q = 0; q < u.N; q++)
+	{
+		const float jx = fract(.5f + q * .7548777f), jy = fract(.5f + q * .5698403f), a = ((x + jx) / u.W * 2 - 1) * u.f, v = (1 - (y + jy) / u.H * 2) * u.f * u.H / u.W, dy = v * cos(u.pit) + sin(u.pit), d0 = cos(u.pit) - v * sin(u.pit), dx = a * cos(u.yaw) + d0 * sin(u.yaw), dz = d0 * cos(u.yaw) - a * sin(u.yaw); const float3 d = normalize(float3(dx, dy, dz));
+		float3 k = u.day == 3 ? V.see(a / u.f, v / u.f) : u.day == 2 ? O.see(a / u.f, v / u.f) : u.day ? D.see(d.x, d.y, d.z, 0) : G.see(0, 5.4f, d.x, d.y, d.z, x * 1.13f + y * 7.7f + q * 3.1f); if (!u.day) k = R.over(d.x / d.z - .025f, d.y / d.z, k); c += min(k, 40.f);
+	}
+	c /= u.N; P[y * u.W + x] = float4(u.again ? max(c, P[y * u.W + x].xyz) : c, 1); // THRICE=1 draws three times and keeps the fullest; not needed since the program is translated for size
+}
+kernel void blur(constant U& u [[buffer(0)]], device const float4* A [[buffer(1)]], device float4* B [[buffer(2)]], constant int& way [[buffer(3)]], uint2 g [[thread_position_in_grid]])
+{
+	const int R = u.W / 40; float3 s = 0; float w = 0; for (int k = -R; k <= R; k++) { const int x = way ? g.x : int(g.x) + k, y = way ? int(g.y) + k : g.y; if (x < 0 || y < 0 || x >= u.W || y >= u.H) continue; const float q = exp(-3.f * k * k / (R * R)) + .15f * exp(-abs(k) / (R * .4f)); s += A[y * u.W + x].xyz * q; w += q; } B[g.y * u.W + g.x] = float4(s / w, 1);
+}
+kernel void show(constant U& u [[buffer(0)]], device const float4* P [[buffer(1)]], device const float4* B [[buffer(2)]], device packed_uchar3* O [[buffer(3)]], uint2 g [[thread_position_in_grid]])
+{
+	const int j = g.y * u.W + g.x; const float2 q = float2(g.x * 2.f / u.W - 1, g.y * 2.f / u.H - 1); float3 c = (P[j].xyz * .95f + B[j].xyz * .07f) * (1 - .20f * dot(q, q)) * u.gain; c = c * (2.51f * c + .03f) / (c * (2.43f * c + .59f) + .14f); c = pow(saturate(c), 1 / 2.2f); const float gr = (rnd(g.x + u.i * 13.1f, g.y + u.i * 7.7f) + rnd(g.x + u.i * 3.7f, g.y + u.i * 5.3f) - 1) * 2.6f; O[j] = packed_uchar3(uchar3(clamp(c * 255 + gr + .5f, 0.f, 255.f)));
+}
+)";
+static float h1(float p) { float v = std::sin(p * 127.1f) * 43758.5453f; return v - std::floor(v); } static float N1(float x) { float i = std::floor(x), f = x - i; f = f * f * (3 - 2 * f); return (h1(i) * (1 - f) + h1(i + 1) * f) * 2 - 1; } static float ss(float a, float b, float x) { float t = std::fmin(1.f, std::fmax(0.f, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
+int main(int n, char** a) { @autoreleasepool {
+	const std::string Sh = a[1]; const bool day = Sh == "s10"; const int kind = day ? 1 : Sh == "s17" ? 2 : Sh == "s25" ? 3 : 0; const int W = atoi(a[2]), H = atoi(a[3]); const float fps = atof(a[4]), secs = atof(a[5]); const int F = int(fps * secs + .5f), i0 = n > 6 ? atoi(a[6]) : 0, i1 = n > 7 ? std::min(F, i0 + atoi(a[7])) : F, ns = getenv("NS") ? atoi(getenv("NS")) : 5, dummy = 0; int rest = getenv("REST") ? atoi(getenv("REST")) : 20; const float tick = getenv("STEP") ? atof(getenv("STEP")) : 1;
+	id<MTLDevice> dev = MTLCreateSystemDefaultDevice(); id<MTLCommandQueue> que = [dev newCommandQueue]; NSString* dir = [@(a[0]) stringByDeletingLastPathComponent]; NSMutableString* src = [NSMutableString stringWithString:@"#include <metal_stdlib>\nusing namespace metal;\n#define frac fract\n#define lerp mix\n#define out_float thread float&\n"]; for (NSString* f in @[@"night.hlsl", @"dawn.hlsl", @"near.hlsl", @"pair.hlsl", @"hall.metal"]) { NSString* t = [NSString stringWithContentsOfFile:[dir stringByAppendingPathComponent:f] encoding:NSUTF8StringEncoding error:nil]; [src appendString:t]; } [src appendString:@(Kern)];
+	NSError* er = nil; MTLCompileOptions* opt = [MTLCompileOptions new]; opt.optimizationLevel = MTLLibraryOptimizationLevelSize; /* translated for speed, groups of 32 dots ended at zero (4 to 18 a picture, M5 Pro, 12-29); for size none in 120 */ id<MTLLibrary> lib = [dev newLibraryWithSource:src options:opt error:&er]; if (!lib) { fprintf(stderr, "%s\n", er.localizedDescription.UTF8String); return 1; } id<MTLComputePipelineState> pd = [dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"draw"] error:&er], pb = [dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"blur"] error:&er], ps = [dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"show"] error:&er]; if (!pd || !pb || !ps) { fprintf(stderr, "%s\n", er.localizedDescription.UTF8String); return 1; }
+	id<MTLBuffer> P = [dev newBufferWithLength:W * H * 16 options:MTLResourceStorageModePrivate], B = [dev newBufferWithLength:W * H * 16 options:MTLResourceStorageModePrivate], C = [dev newBufferWithLength:W * H * 16 options:MTLResourceStorageModePrivate], O = [dev newBufferWithLength:W * H * 3 options:MTLResourceStorageModeShared]; double gpu = 0;
+	for (int i = i0; i < i1; i++) @autoreleasepool
+	{
+		const float s = float(i) * tick / fps, boom = day ? s - 3.6f : Sh == "s21" ? s - 5.4f : -1, late = day ? .40f : .68f; U u{}; u.W = W; u.H = H; u.N = ns; u.day = kind; u.i = i; u.S = s; u.T = (day ? 1 : 40) + s; u.boom = boom < 0 ? -1 : boom; u.yaw = day ? -.02f : .025f; u.pit = day ? .075f : -.045f; float fov = day ? 30 - .8f * s / secs : 32 - (Sh == "s15" ? 1.3f : .35f) * s / secs; if (boom > late && boom < late + 1.1f) { const float k = .0032f * (late + 1.1f - boom); u.yaw += k * N1(s * 17); u.pit += k * N1(s * 19 + 40); }
+		u.f = std::tan(fov * .5f * M_PI / 180); u.gain = kind == 3 ? 2.0f : kind == 2 ? 1.6f : day ? 1.75f : 4.2f; u.lamp = (Sh == "s21" ? 1.05f + 1.25f * ss(.5f, 1.5f, s) : 1.05f) * (1 + .05f * N1(s * 1.7f) + .03f * N1(s * 5.3f + 9)); u.blaze = boom < 0 ? 0 : std::fmin(1.f, boom * 30) * (std::exp(-boom * 2.6f) + .075f * std::exp(-boom * .95f)); u.man = Sh == "s15" || Sh == "s08" || Sh == "s21" ? 1 : 0; u.match = -1; u.hy = -1; u.flick = 1;
+		if (Sh == "s08") { const float up = ss(1.2f, 2.3f, s), go = ss(2.8f, 4.4f, s); u.hx = -.062f + .082f * go + .010f * up + .0009f * N1(s * 3); u.hy = -.150f + .118f * up + .0009f * N1(s * 2.3f + 5) + .004f * std::sin(M_PI * go); const float t = s - .75f; u.match = t < 0 ? 0 : std::fmin(1.f, t * 9) * (s > 4.7f ? std::fmax(0.f, 1 - (s - 4.7f) * 9) : 1); u.flick = (1 + 2.6f * std::exp(-std::fmax(0.f, t) * 5)) * (1 + .13f * N1(s * 9) + .07f * N1(s * 23)); u.lamp *= 1 - (ss(5.55f, 5.60f, s) - ss(6.10f, 6.20f, s)) - (ss(6.65f, 6.70f, s) - ss(7.20f, 7.30f, s)); }
+		const int cut = std::max(45, W * H / 15000); if (const char* pf = getenv("PACE")) if (FILE* q = fopen(pf, "r")) { int v = 0; if (fscanf(q, "%d", &v) == 1) rest = v; fclose(q); } const int twice = getenv("THRICE") ? 3 : 1; for (int b = 0; b < cut * twice; b++) { u.again = b >= cut; const int bb = b % cut; u.y0 = H * bb / cut; const int hh = H * (bb + 1) / cut - u.y0; /* thin slices with a rest after each: his screen draws in between */ id<MTLCommandBuffer> cb = [que commandBuffer]; id<MTLComputeCommandEncoder> e = [cb computeCommandEncoder]; [e setComputePipelineState:pd]; [e setBytes:&u length:sizeof(u) atIndex:0]; [e setBuffer:P offset:0 atIndex:1]; [e dispatchThreads:MTLSizeMake(W, hh, 1) threadsPerThreadgroup:MTLSizeMake(16, 8, 1)]; [e endEncoding]; [cb commit]; [cb waitUntilCompleted]; gpu += cb.GPUEndTime - cb.GPUStartTime; if (cb.error) { fprintf(stderr, "%s\n", cb.error.localizedDescription.UTF8String); return 1; } usleep(rest * 100); } (void)dummy; u.y0 = 0;
+		static std::vector<unsigned char> keep; keep.assign(W * H * 3, 0); for (int go = 0; go < 2; go++) {
+		id<MTLCommandBuffer> cb = [que commandBuffer]; id<MTLComputeCommandEncoder> e = [cb computeCommandEncoder]; [e setComputePipelineState:pb]; [e setBytes:&u length:sizeof(u) atIndex:0]; int way = 0; [e setBuffer:P offset:0 atIndex:1]; [e setBuffer:B offset:0 atIndex:2]; [e setBytes:&way length:4 atIndex:3]; [e dispatchThreads:MTLSizeMake(W, H, 1) threadsPerThreadgroup:MTLSizeMake(16, 8, 1)]; way = 1; [e setBuffer:B offset:0 atIndex:1]; [e setBuffer:C offset:0 atIndex:2]; [e setBytes:&way length:4 atIndex:3]; [e dispatchThreads:MTLSizeMake(W, H, 1) threadsPerThreadgroup:MTLSizeMake(16, 8, 1)];
+		[e setComputePipelineState:ps]; [e setBuffer:P offset:0 atIndex:1]; [e setBuffer:C offset:0 atIndex:2]; [e setBuffer:O offset:0 atIndex:3]; [e dispatchThreads:MTLSizeMake(W, H, 1) threadsPerThreadgroup:MTLSizeMake(16, 8, 1)]; [e endEncoding]; [cb commit]; [cb waitUntilCompleted]; gpu += cb.GPUEndTime - cb.GPUStartTime; const unsigned char* q = (const unsigned char*)O.contents; for (int k = 0; k < W * H * 3; k++) keep[k] = std::max(keep[k], q[k]); usleep(rest * 100); }
+		fwrite(keep.data(), 1, W * H * 3, stdout);
+	}
+	fprintf(stderr, "%s: %d pictures, %.1f ms of the graphics chip each\n", Sh.c_str(), i1 - i0, gpu * 1000 / std::max(1, i1 - i0));
+} }

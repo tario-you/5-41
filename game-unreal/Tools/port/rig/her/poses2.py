@@ -1,0 +1,9 @@
+# poses2.py FRAMES CAMS OUT : her second shot on the processor, with the two pieces that move
+from draw import *; from body import *; import sys; from PIL import ImageOps; from pieces import PAWN
+Z=np.load(B+'turns.npz'); RF=ref(); hc=Image.open(B+'head_colour.png').resize((1024,1024)); bc=Image.open(B+'her_colour.png').resize((1024,1024)); big=Image.new('RGB',(2048,1024)); big.paste(hc,(0,0)); big.paste(bc,(1024,0)); big=big.resize((1024,1024)); A=np.asarray(big).copy(); A[1000:1024,0:24]=(150,120,60); A[1000:1024,1000:1024]=(40,20,12); A[1000:1024,500:524]=(225,205,170); big=Image.fromarray(A); uv=D['uv'].astype(float).copy(); b=~np.isin(MAT,(0,2)); uv[...,0]=np.where(b[:,None],uv[...,0]*.5+.5,uv[...,0]*.5); uv[np.isin(MAT,(3,4,5,6))]=(.62,.40); keep=MAT!=2; pv,pf=lathe(PAWN,24); bv,bf=lathe(PAWN,24)
+TT,BT=79.,80.4; tb=np.array([[-74,19,TT],[74,19,TT],[74,100,TT],[-74,100,TT],[-22,34,BT],[22,34,BT],[22,78,BT],[-22,78,BT]],float); tq=np.array([[0,2,1],[0,3,2],[4,6,5],[4,7,6]]); CA={'W':((92,148,124),(-2,38,95),55),'S':((130,30,112),(0,25,96),45),'P':((60,130,118),(2,54,86),100),'T':((-60,110,120),(0,50,86),90)}
+fr=[int(x) for x in sys.argv[1].split(',')]; cs=sys.argv[2].split(','); w,h=640,360; o=Image.new('RGB',(w*len(fr),h*len(cs)))
+for i,k in enumerate(fr):
+    v=skin(Z['P'][k],Z['R'][k],RF); pc=[(m@R_.T+q) for m,q,R_ in ((pv,Z['pawn'][k][:3],Z['pawn'][k][3:].reshape(3,3)),(bv,Z['bishop'][k][:3],Z['bishop'][k][3:].reshape(3,3)))]; V=np.concatenate([v,tb]+pc); n=len(v); T_=np.concatenate([T[keep],tq+n,pf+n+8,bf+n+8+len(pv)]); f=lambda m,c:np.full((m,3,2),c); uu=np.concatenate([uv[keep],f(2,(.99,.01)),f(2,(.01,.01)),f(len(pf),(.5,.01)),f(len(bf),(.99,.01))])
+    for j,c in enumerate(cs): at,to,mm=CA[c]; o.paste(ImageOps.mirror(draw(V,T_,uu,big,at,to,mm,w,h,light=(.6,.75,.35))),(w*i,h*j))
+o.save(B+'look/'+sys.argv[3],quality=90)

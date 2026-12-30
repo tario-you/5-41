@@ -1,0 +1,4 @@
+#!/bin/zsh
+# one new copy for everything that is mended, built as late as can be before the second night; its first start while nobody is at the Mac (first.sh); then the main camera changes over at the next door, whichever that is: 12 if the moment has come by then, else a later one
+zmodload zsh/zselect; W=/tmp/541/541u; H=$W/film/h; until /usr/bin/grep -aq "filmed: .*/10-Limbo," $H/log-all.txt; do zselect -t 200; done; A=film20; $W/film/link.sh $A || A=film19; print "with $A"; $W/film/first.sh $W/film/$A.app 14400 || exit 1
+D=$(command ls $H/at | sort | tail -1); print "$(date '+%-I:%M:%S %p') ready while $D is filmed"; N=$(printf %02d $((10#$D + 1))); (( 10#$N < 12 )) && N=12; P=$(/usr/bin/grep -aoE "filming [0-9]+, .*" $H/log-all.txt | tail -1 | grep -oE "[0-9][0-9]-[A-Za-z]+$"); (( 10#${P%%-*} < 10#$N - 1 )) && P=11-Land; exec $W/film/on.sh $H movie-16 $P $N $W/film/j $W/film/$A.app

@@ -1,0 +1,2 @@
+// the balcony is marked, because it falls; the tower's hands, the torches and the clock are Unreal's
+(() => { const d = SON.d; let n = 0, t = 0; d.ck.o.visible = false; d.BG.traverse(o => { if (o.isMesh) { o.userData.ue = 'balcony'; n++ } }); d.tf.children.slice(2).forEach(o => o.visible = false); d.scene.traverse(o => { if (o.isInstancedMesh && o.count === 300) { o.visible = false; t++ } }); return n + ' pieces of balcony, ' + t + ' lot of torches left out' })()

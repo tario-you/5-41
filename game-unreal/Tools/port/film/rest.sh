@@ -1,0 +1,3 @@
+#!/bin/zsh
+# rest.sh MAP SHOT… : films these until every one of them is whole; what the Mac ended halfway comes again, up to fourteen rounds, two to an engine (it grows by some 2 GB a shot: at the third it held 14 GB and was ended, 12-29, 6:56 PM)
+W=/tmp/541/541u; S=$W/film/short; MAP=$1; shift; K_=${MARK:-$S/run/rest.mark}; [[ -n $MARK ]] || touch $K_; whole() { [[ $S/$1.mp4 -nt $K_ ]] && (( $(ffprobe -v error -show_entries format=duration -of csv=p=0 $S/$1.mp4) > 2.5 )) }; for r in {1..14}; do T=(); for s in "$@"; do whole $s || T+=($s); done; (( $#T )) || break; T=(${T[1,${PER:-2}]}); print "$(date '+%-I:%M:%S %p') round $r: $T"; zsh $W/film/row.sh rest$r $MAP ${(j:+:)T}; done; for s in "$@"; do whole $s || print "$s: still missing"; done

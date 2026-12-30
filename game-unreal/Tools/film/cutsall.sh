@@ -1,0 +1,6 @@
+#!/bin/zsh
+# cutsall.sh OUT PROGRAM MAPS... : every life once without drawing, as fast as it goes, with the lens written down; cuts.py says which cuts have a wrong first picture. Four at a time
+G="."; F=/tmp/541/541u/film; O=$1; A=$2; shift 2; mkdir -p $O; zmodload zsh/zselect
+one() { local M=$1; mkdir -p $O/$M/saves; FILM=1 FIRST=1 RANK=0 CORES=2 SLOT=cuts-$M APP=$A "$G/Tools/run/unreal.sh" /Game/Maps/$M -game -nullrhi -RenderOffscreen -Unattended -NoSplash -NoSound -NoLoadingScreen -benchmark -fps=30 -FFSame -FFHands -FFOn -FFKeep -FFOnly=$M -FFHush -FFFrom=1000 -FFSaves=$O/$M/saves -FFCast=$F/cast23.json -abslog=$O/$M/log.txt >/dev/null 2>&1 & local K=$! T=$SECONDS; while kill -0 $K 2>/dev/null; do (( SECONDS - T > 150 )) && { pkill -TERM -f "FFSaves=$O/$M/saves "; print "$M: ended after 150 s"; break; }; zselect -t 50; done; wait $K 2>/dev/null; }
+P=(); left() { local p; Q=(); for p in $P; do kill -0 $p 2>/dev/null && Q+=($p); done; P=($Q); }   # (jobs, asked in a subshell, always says none: 29 opened at once, 12-29, 1:58 PM)
+for M in "$@"; do tail -1 $O/$M/log.txt 2>/dev/null | /usr/bin/grep -q 'Log file closed' && continue; left; while (( $#P >= ${MOST:-3} )); do zselect -t 30; left; done; one $M & P+=($!); done; wait; for M in "$@"; do print "== $M"; python3 -I $F/cuts.py $O/$M/log.txt; done; print "$(date '+%-I:%M:%S %p') done"

@@ -1,0 +1,5 @@
+#!/bin/zsh
+# post-ed.sh : the editor's kind of the program with everything new, then pictures of the chess by post (first and last night) and of the two ledgers, unseen
+source "./Tools/run/env.sh"; F=$W/film; cd "$G"; [[ $1 == no ]] || Tools/run/build.sh 12 || exit 1
+one() { local M=$1 r=$2 D=$F/ed/$1-$2; rm -rf $D; mkdir -p $D/saves; RANK=0 CORES=${CORES:-3} SLOT=ed-$M-$r "$G/Tools/run/unreal.sh" /Game/Maps/$M -game -ExecCmds="TaskGraph.NumWorkerThreadsToIgnore 12" -RenderOffscreen -Unattended -NoSplash -NoSound -NoLoadingScreen -ResX=1280 -ResY=720 -ForceRes -UseFixedTimeStep -FPS=20 "-dpcvars=r.Streaming.PoolSize=400,r.Shadow.Virtual.MaxPhysicalPages=2048" -FFRobot -FFSame -FFOn -FFOnly=$M -FFHush -FFRound=$r -FFFrom=1000 -FFAlbum=$D -FFEvery=${3:-2} -FFPeek=${PEEK:-8} -FFSaves=$D/saves ${=FLAGS} -abslog=$D/log.txt >/dev/null 2>&1; print "$(date '+%-I:%M:%S %p') $M $r: exit $?, $(ls $D | /usr/bin/grep -c png) pictures; $(/usr/bin/grep -a '541| ' $D/log.txt | tail -1 | sed 's/.*541| //' | cut -c1-160)"; }
+one Night 0 & one Limbo 0 & wait; one Night 2 & one Night 1 & wait; print done

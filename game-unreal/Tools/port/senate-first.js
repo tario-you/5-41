@@ -1,0 +1,7 @@
+// the lamps on the board and the clock are Unreal's; the big door and the painted sky are marked; and the steps outside, which the first game only built once they had her, are built now
+(async () => {
+  const d = SON.d, c = await import('/js/core.js'), { town } = await import('/js/town.js'), { THREE, Kit, pbr, lamp, rnd } = c; d.ck.o.visible = false; for (const m of d.lm) m.visible = false; let door = 0, dome = 0;
+  d.scene.traverse(o => { if (o.isMesh) for (let p = o; p; p = p.parent) if (p.name === 'large_castle_door') { o.userData.ue = 'bigdoor'; door++; break } const g = o.geometry; if (o.isMesh && g?.type === 'SphereGeometry' && g.parameters.radius === 16) { o.userData.ue = 'dome'; dome++ } if (o.isMesh && g?.type === 'CircleGeometry' && Math.abs(g.parameters.radius - 2.3) < 1e-6) { o.userData.ue = 'dome'; dome++ } });
+  const NG = new THREE.Group(), n = new Kit(.5), st = pbr('concrete_wall_008', { color: '#8a857c' }), T9 = Math.PI / 2, L = []; d.scene.add(NG); for (let i = 0; i < 14; i++) n.box(st, 26, .2, 1.1, 0, -.1 - i * .2, 15.2 + i * 1.1); n.box(st, 40, .3, 14, 0, -2.95, 37); n.box(st, 40, 1.05, .5, 0, -2.3, 43.6); NG.add(n.build());
+  for (const s of [-1, 1]) for (let i = 0; i < 4; i++) L.push([s * 21, 30 + i * 12.4, 4, 5 + (i * 2 + (s > 0)) % 3, -s * T9, { far: i > 1 }]); L.push([-7, 80, 5, 4, Math.PI, { far: 1 }], [8.6, 80, 5, 6, Math.PI, { far: 1 }]); await town(NG, L, { y: -2.9, lit: .42, glow: 1.3, shadow: false, seed: 9 }); await c.settled?.(9);
+  return door + ' of the door, ' + dome + ' of the sky, ' + L.length + ' houses' })()

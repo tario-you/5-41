@@ -1,0 +1,6 @@
+#!/bin/zsh
+# skips-all.sh : in every take the film uses, the moments inside a scene where the eyes shut for a jump in time ("I hate the blinking") are found once (Tools/run/town-skips.py, the town chat's) and written as NN-Map.skip beside the take and beside its held copy; movie-join.sh cuts them out. Where a spoken word would be cut, or not as many are found as the scene has, nothing is cut and it says so. cut.sh calls this while film/cut still links to the takes themselves
+setopt nullglob; W=/tmp/541/541u; F=$W/film; D=$F/skips; mkdir -p $D/new
+for X in $F/cut/[0-9][0-9]-*.mp4; do T=$(readlink $X); B=${T:t:r}; [[ $T == $F/* && -s $T && -s ${T:r}.txt ]] || continue; K=$D/${T:h:t}-$B.done; [[ -e $K && $K -nt $T ]] && continue
+rm -f $D/new/$B.skip; O=$(nice -n 10 uv run -q --offline --no-project --with numpy python "./Tools/run/town-skips.py" $D/new $T 2>&1); R=$?; (( R )) && { print "no cuts looked for: $B: ${O[-120,-1]}"; continue; }
+if [[ $O == *VOICE* || $O == *'look at it'* ]]; then print "not cut: ${O//$'\n'/ | }"; elif [[ -s $D/new/$B.skip ]]; then cp $D/new/$B.skip ${T:r}.skip; C=$W/place/film/still/${T:h:t}/$B; [[ -s $C.mp4 && $C.mp4 -nt $T ]] && cp $D/new/$B.skip $C.skip; print "cuts: ${O//$'\n'/ | }"; fi; touch $K; done

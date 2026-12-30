@@ -1,0 +1,6 @@
+# linen_in.py : what linen.py drew, into the game as two surfaces anybody can wear: /Game/Look/Kit/MI_damask and MI_linen (instances of the shells' surface; one picture is one metre of cloth)
+import unreal, os, sys; here = os.path.dirname(os.path.abspath(__file__)); SRC = '/tmp/541/541u/pack/linen/'; sys.argv = ['stuff.py', 'nothing']; exec(open(here + '/stuff.py').read().split("if not only or 'mats' in only")[0]); KIT = '/Game/Look/Kit'; TC = unreal.TextureCompressionSettings
+for k in ('damask', 'linen'):
+    c, = bring([SRC + k + '_c.png'], KIT, srgb=True, compression_settings=TC.TC_BC7); nm, = bring([SRC + k + '_n.png'], KIT, srgb=False, compression_settings=TC.TC_NORMALMAP); pk, = bring([SRC + k + '_m.png'], KIT, srgb=False, compression_settings=TC.TC_BC7); [E.save_asset(t.get_path_name(), False) for t in (c, nm, pk)]
+    a = f'{KIT}/MI_{k}'; mi = E.load_asset(a) if E.does_asset_exist(a) else T.create_asset('MI_' + k, KIT, unreal.MaterialInstanceConstant, unreal.MaterialInstanceConstantFactoryNew()); MEL.set_material_instance_parent(mi, E.load_asset('/Game/Look/M_Shell')); [MEL.set_material_instance_texture_parameter_value(mi, q, t) for q, t in (('Colour', c), ('Normal', nm), ('Pack', pk))]; MEL.update_material_instance(mi); E.save_asset(a, False)
+print('541| the linen is in')

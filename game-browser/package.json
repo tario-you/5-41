@@ -1,0 +1,1 @@
+{"name":"five-forty-one","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.js"},"dependencies":{"@fontsource/besley":"^6.0.0","@fontsource/courier-prime":"^6.0.0","three":"^0.180.0"}}

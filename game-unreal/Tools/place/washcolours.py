@@ -1,0 +1,1 @@
+TINT = dict(shirt=(.40, .385, .335), tunic=(.165, .158, .112), legs=(.150, .146, .106), socks=(.30, .285, .245), johns=(.170, .082, .068), bib=(.115, .150, .185), shirt2=(.36, .325, .265))   # what is left of each colour after too many washes (light, not paint)

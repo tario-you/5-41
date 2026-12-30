@@ -1,0 +1,625 @@
+{
+ "Stranger": {
+  "is": "Londoner of 30, hoarse Cockney voice, quick, always out of breath",
+  "hz": 150,
+  "how": "[hoarse, chatty, leaning in with a rumour, not loud]",
+  "says": "Here, mate. You didn't hear it off me, but they've only gone and started without us, ain't they. Typical, that is."
+ },
+ "Ansel": {
+  "is": "man of 22 from Birmingham in the English Midlands, light tired baritone, Brummie accent, half asleep, dry, never raises his voice unless he has to",
+  "hz": 125,
+  "how": "[sleepy, dry, a little lost]",
+  "says": "I'm not being funny, but has anybody actually told us what we're supposed to be doing out here?"
+ },
+ "Bram": {
+  "is": "man of 44 from Newcastle, a tram conductor before the war, steady warm middle-aged baritone, soft Geordie accent, slow, fatherly, sure that everything turns up in the end",
+  "hz": 112,
+  "how": "[low, warm, unhurried, talking to a boy who is worried]",
+  "says": "I've had folk leave a wedding cake on the number nine. It got there, mind. It went to the depot first, and it had a look round, and then it got there."
+ },
+ "Cook": {
+  "is": "army cook, a woman of 60 from Glasgow, enormous harsh voice, forty years of cigarettes, strong Glaswegian accent",
+  "hz": 190,
+  "how": "[gruff, grumbling to herself over a pot, not loud]",
+  "says": "That's the third one the day has walked mud through ma kitchen. Next one of youse goes in the pot wi' the neeps."
+ },
+ "Chaplain": {
+  "is": "English clergyman of 70, frail, kind, trembling old man's voice, educated, always losing his place",
+  "hz": 140,
+  "how": "[gentle, trembling, flustered]",
+  "says": "Now then. Let us pray for... oh dear. I had it written down somewhere. Do bear with me, boys."
+ },
+ "Jory": {
+  "is": "farm boy of 23 from Cornwall, soft round West Country voice, slow, curious, amazed by everything",
+  "hz": 125,
+  "how": "[slow, fond, far away in his mind]",
+  "says": "Where I'm from, you can hear the sea from every field. You don't never hear nothing else, all day long."
+ },
+ "Corin": {
+  "is": "lad of 19 from Yorkshire, light quick nervous tenor, broad Yorkshire accent, talks too fast when he is frightened",
+  "hz": 150,
+  "how": "[quick, nervous, trying to sound as if he knew]",
+  "says": "I know what I'm doing, I've done it loads of times. You just do it before you've had time to think. That's what they told us. Before you've had time."
+ },
+ "Pavo": {
+  "is": "young man of 20 from Finland, very quiet gentle voice, strong Finnish accent, thinks before every word",
+  "hz": 122,
+  "how": "[quiet, careful, homesick, smiling a little]",
+  "says": "At home, in winter, nobody speaks for many weeks. It is very nice. You should come and see."
+ },
+ "Milo": {
+  "is": "boy of 17 from Dublin, light high young voice, strong Dublin accent, frightened and trying to hide it",
+  "hz": 175,
+  "how": "[nervous, trying to sound brave, voice shaking]",
+  "says": "I told me mam I'd be grand. I said I'd be home for me tea. I never said which tea, like."
+ },
+ "Teodor": {
+  "is": "big-chested Welshman of 27 from the Rhondda valley, ringing singing voice, strong Welsh accent, overjoyed by everything",
+  "hz": 145,
+  "how": "[warm, lilting, smiling, telling a story to one friend, not loud]",
+  "says": "My father, see, he had forty years down the pit, and he sang every day of it. You can't be frightened and in tune, he said."
+ },
+ "Osric": {
+  "is": "upper-class Englishman of 31, languid, plummy, beautifully polite whatever happens to him",
+  "hz": 120,
+  "how": "[languid, amused, perfectly polite]",
+  "says": "I must say, it's frightfully good of you all to come. One does so hate to be shelled alone."
+ },
+ "Marek": {
+  "is": "soldier of 25 from Poland, warm friendly voice, strong Polish accent, delighted by small things",
+  "hz": 130,
+  "how": "[warm, delighted, remembering home]",
+  "says": "My mother, she makes soup with the beetroot. When the war is finished, you come. You eat until you cannot walk!"
+ },
+ "Emil": {
+  "is": "factory worker of 41 from Lancashire, light soft tenor voice, courteous, Lancashire accent, slightly hoarse from powder in his lungs, careful and exact, curious about everything, quietly funny without meaning to be",
+  "hz": 136,
+  "how": "[soft, courteous, slightly hoarse, interested, apologising for the trouble]",
+  "says": "I don't like to bother you with it, only I think you've come to the wrong house. It's an easy mistake. They're all the same, are the doors, down our end."
+ },
+ "Bearer": {
+  "is": "stretcher bearer of 55 from the Scottish Highlands, low flat rough voice, strong Scottish accent, exhausted beyond all feeling",
+  "hz": 98,
+  "how": "[flat, low, dead tired]",
+  "says": "That's the fourteenth the day. Ye stop looking at the faces. Ye look at the boots, and ye lift."
+ },
+ "Tariq": {
+  "is": "man of 48 from Baghdad, deep slow velvety voice, Iraqi Arabic accent, kind, so tired he is nearly asleep on his feet",
+  "hz": 98,
+  "how": "[deep, slow, sleepy, kind]",
+  "says": "In Baghdad my father slept on the roof, under all the stars. I have half a bed. And it is still warm from you."
+ },
+ "Konrad": {
+  "is": "German foreman of 60, thin nasal exact voice, strong German accent, icy, proud of the rules",
+  "hz": 150,
+  "how": "[icy, nasal, every word exact]",
+  "says": "The shift begins at five. Not at five and one minute. I have written this on the wall, in three colours."
+ },
+ "Odile": {
+  "is": "girl of 17 from Lancashire, clear low young voice, Lancashire accent, plain-spoken, stubborn, quick, hides what she feels by being practical",
+  "hz": 205,
+  "how": "[plain, quick, stubborn, holding something back]",
+  "says": "I've been every Tuesday and every Thursday, and you've got the same stamp, and I've got the same form. One of us is going to have to do something different."
+ },
+ "Nell": {
+  "is": "girl of 24 from East London, high clear young woman's voice, Cockney accent, close to tears",
+  "hz": 235,
+  "how": "[on edge, close to tears, talking too fast]",
+  "says": "I'm telling you, if that bell goes off again, I'm gonna scream. I swear I am. I'll scream the place down."
+ },
+ "Piet": {
+  "is": "Dutchman of 26 from Rotterdam, loud forceful tenor, strong Dutch accent, blunt, quick to anger",
+  "hz": 155,
+  "how": "[blunt, dry, annoyed, not loud]",
+  "says": "In Rotterdam we say what we think. And I think this whole place is going to blow up, with all of us inside it."
+ },
+ "Asha": {
+  "is": "army surgeon, a woman of 34 from Kerala in south India, calm low voice, Indian English accent, so tired she speaks almost without moving her lips",
+  "hz": 185,
+  "how": "[calm, low, worn thin, thinking aloud]",
+  "says": "My grandmother used to say the hands remember what the head forgets. Mine have been awake since yesterday, and they remember far too much."
+ },
+ "Ines": {
+  "is": "nurse of 52 from Lisbon, warm husky voice, Portuguese accent, brisk, motherly, has seen everything",
+  "hz": 190,
+  "how": "[warm, husky, brisk, a tired smile in it]",
+  "says": "In Lisbon I had eleven brothers. Every one of them was dying of something on a Monday. By Tuesday they were always hungry."
+ },
+ "Clock": {
+  "is": "a small brass alarm clock that can talk: a dry, clipped, gossipy little old gentleman's voice, English, slightly metallic, very pleased with himself",
+  "hz": 175,
+  "how": "[prim, gossipy, delighted to be asked]",
+  "says": "I don't like to say anything. I never do. But I have been in seven pockets this week, and not one of them was going anywhere."
+ },
+ "Wounded": {
+  "is": "big man of 35 from Belfast, hoarse, rough Northern Irish accent, in a great deal of pain and trying to be funny about it",
+  "hz": 110,
+  "how": "[hoarse, groggy, joking through the pain]",
+  "says": "I'll tell you this for nothing. I only came in to ask directions. Next thing I know I'm lying down, and I'm a stone and a half lighter."
+ },
+ "Helmi": {
+  "is": "baker, a woman of 49 from Finland, low warm tired voice, strong Finnish accent, says little and means it",
+  "hz": 180,
+  "how": "[quiet, tired, fond, working while she talks]",
+  "says": "My boy could never sit still. I said, eat something. He said, in a minute. Everything was always in a minute."
+ },
+ "Tilde": {
+  "is": "baker's helper, a woman of 34 from Belfast, quick bright voice, strong Belfast accent, chatty, cheerful whatever happens",
+  "hz": 215,
+  "how": "[chatty, amused, wiping flour off her hands]",
+  "says": "You want to see the state of that queue. There's a woman out there has brought a chair. She's brought a chair for her chair, so she has."
+ },
+ "Anton": {
+  "is": "errand boy of 17 from Vienna, eager light young voice, Austrian accent, very polite, always out of breath",
+  "hz": 150,
+  "how": "[polite, hurried, a little proud]",
+  "says": "Please, I have three more to deliver, and the horse is not speaking to me. If you could sign it here, and here, and also here."
+ },
+ "Man": {
+  "is": "man of 50 from Birmingham, flat patient nasal voice, strong Birmingham accent, stubborn",
+  "hz": 118,
+  "how": "[patient, aggrieved, not raising his voice]",
+  "says": "I've been stood here since five. I'm not complaining. I'm only telling you what time it was."
+ },
+ "Woman": {
+  "is": "woman of 38 from Cork in Ireland, soft sing-song voice, Cork accent, worn out, kind",
+  "hz": 205,
+  "how": "[soft, tired, ashamed of asking]",
+  "says": "I told the children there'd be bread. I told them what it'd taste like and everything. You can't go back in after that."
+ },
+ "Quill": {
+  "is": "newspaper editor of 58, rich fruity theatrical English voice roughened by cigars, stage-actor diction, vain, quick, amused",
+  "hz": 112,
+  "how": "[theatrical, amused, waving a cigar]",
+  "says": "In thirty years I have printed one thing that was true, and we had to print a correction. Nobody bought the correction. Remember that."
+ },
+ "Reporter": {
+  "is": "newspaper reporter of 27 from Liverpool, quick nasal Scouse voice, cold, on a street corner telephone",
+  "hz": 165,
+  "how": "[quick, cold, stamping his feet]",
+  "says": "I've been here since six, right, and nothing's happened, and it's been happening for hours. Have you got any idea how cold it is in a telephone box?"
+ },
+ "Ambrose": {
+  "is": "newspaper columnist of 47 from Edinburgh, soft precise educated Scottish voice, dry, weary, pleased with his own sentences",
+  "hz": 135,
+  "how": "[dry, a little pleased with himself, weary]",
+  "says": "I once wrote four hundred words about a gate. People wrote in. One woman said she had cried. It was only a gate."
+ },
+ "Usher": {
+  "is": "court usher of 44 from Cardiff, soft apologetic tenor, gentle South Wales accent, hates to be a bother",
+  "hz": 148,
+  "how": "[apologetic, soft, holding a clipboard]",
+  "says": "I'm ever so sorry about the wait. There's a form for it, if you'd like to complain. I'd have to give you the form, and I haven't got one."
+ },
+ "Hangman": {
+  "is": "craftsman of 62 from Norfolk in the east of England, slow soft burring country voice, gentle, proud of careful work",
+  "hz": 96,
+  "how": "[gentle, unhurried, proud of his work]",
+  "says": "I built that myself. Took me nine days. People don't look at the joints, but I know they're there. That's enough for me."
+ },
+ "Passer-by": {
+  "is": "office clerk of 36 from South Africa, light timid voice, Cape Town accent, always sorry",
+  "hz": 142,
+  "how": "[timid, hurried, sorry to be there]",
+  "says": "Sorry. Is this seat taken? No, I'll stand. I'll just stand here, behind the pillar. You won't know I'm here, honestly."
+ },
+ "Miss Pardoe": {
+  "is": "censor's assistant, a woman of 59 from Surrey, crisp hushed genteel English voice, old wireless announcer's diction, motherly, never shocked by anything",
+  "hz": 196,
+  "how": "[crisp, confiding, sweetly matter-of-fact]",
+  "says": "I took the word window out of a poem once. It was a very nice poem. It was about a wall by the time I'd finished with it."
+ },
+ "First man": {
+  "is": "removal man of 52 from Hull, big slow wheezing bass voice, flat East Yorkshire accent, hates surprises",
+  "hz": 94,
+  "how": "[flat, wheezing, wanting his tea]",
+  "says": "Mind your backs. It's not heavy, it's just awkward. They're always awkward, the ones you're not allowed to ask about."
+ },
+ "Second man": {
+  "is": "removal man of 24 from Sydney in Australia, bright open drawling voice, Australian accent, thrilled to be there",
+  "hz": 150,
+  "how": "[bright, gossipy, out of breath]",
+  "says": "You should've seen them at the docks. Grown men, crying. And nobody'd even had a look at it. They just liked the shape of the box."
+ },
+ "Maud": {
+  "is": "mother of 51 from Birmingham in the English Midlands, warm dry low voice, Brummie accent, tired, stubborn, doesn't make a fuss",
+  "hz": 188,
+  "how": "[dry, warm, talking to herself at a kitchen table]",
+  "says": "He never could shut a door, our Ansel. You'd hear him go out, and then you'd hear the door think about it. All the way down the road."
+ },
+ "Old Maud": {
+  "is": "very old woman of 85 from Birmingham in the English Midlands, thin cracked breathy voice, Brummie accent, amused, unhurried",
+  "hz": 205,
+  "how": "[thin, cracked, amused, short of breath]",
+  "says": "I've still got the one boot. I don't know what they thought I'd do with it. I've had a plant in it. It died. It was that sort of boot."
+ },
+ "Postman": {
+  "is": "postman of 45 from Swansea in south Wales, round friendly baritone, Welsh accent, always a bit out of breath from the stairs",
+  "hz": 120,
+  "how": "[friendly, puffed, at a front door]",
+  "says": "I've done this street since I was a boy. Forty-one steps, and every one of them's got something to say about my knees."
+ },
+ "Young postman": {
+  "is": "postman of 24 from Swansea in south Wales, light friendly tenor, Welsh accent, his first week, wants to do it right",
+  "hz": 158,
+  "how": "[bright, careful, a bit shy]",
+  "says": "I've not lost one yet. My dad lost three in thirty years. He knew what was in all three of them, mind, and he said it was for the best."
+ },
+ "Mr Ledger": {
+  "is": "tax hall supervisor of 63 from Aberdeen, soft dry precise Scottish voice, unhurried, kindly, thirty-one years of never asking",
+  "hz": 108,
+  "how": "[dry, soft, unhurried, admiring neat work]",
+  "says": "A good stamp should sound like somebody closing a book. You don't slap it. You just let the thing be finished."
+ },
+ "Wilf": {
+  "is": "tax clerk of 44 from Leicester in the English Midlands, mild flat nasal voice, polite, worn thin, has never once gone home",
+  "hz": 132,
+  "how": "[mild, flat, a bit worried]",
+  "says": "I like the beekeeper. You're not supposed to like them. He'd put forty thousand dependants, and I checked, and he was right."
+ },
+ "Lucian Ferrar": {
+  "is": "rich man of 52 from Buenos Aires, warm well-fed charming voice, light Argentine accent, always apologising, always leaving",
+  "hz": 116,
+  "how": "[charming, warm, already on his way out]",
+  "says": "You must believe me, I never touch the money. I would not know what it looks like. It lives under the piano, and we do not speak."
+ },
+ "Telephone": {
+  "is": "records clerk of 38 from Belfast, low flat unhurried Northern Irish voice, paid to ring people up, reads everything off a card and means none of it",
+  "hz": 104,
+  "how": "[low, flat, unhurried, reading it off a card]",
+  "says": "It says here you were never born, sir. I wouldn't worry about it. It says the same about the building, and I'm sat in the building."
+ },
+ "Border guard": {
+  "is": "border guard of 29 from Kraków, cold tired nasal voice, light Polish accent, has stood in snow since autumn and has not been paid since spring",
+  "hz": 126,
+  "how": "[cold, bored, sniffing, very literal]",
+  "says": "They told me, stand here until the winter is over. Nobody told me which winter. So I stand. Sometimes a car comes, and I ask it a question."
+ },
+ "Lieutenant Pike": {
+  "is": "army lieutenant of 24 from Lagos, clear quick light tenor, educated Nigerian English accent, exact, terribly polite, worried and trying to hide it",
+  "hz": 148,
+  "how": "[clear, quick, polite, a bit worried]",
+  "says": "The kettle has stopped, sir. I have asked it why. I've written down what it said, and I've put a line under it, in case you want to add something."
+ },
+ "Major Fell": {
+  "is": "army major of 51 from old Dublin gentry, plump contented baritone, soft Anglo-Irish accent, lazy, comfortable, always thinking about his breakfast",
+  "hz": 106,
+  "how": "[plump, lazy, comfortable, pleased with himself]",
+  "says": "I never move before nine. Nothing worth having ever happened to a man who moved before nine. Now, is that an egg, or is it only the light?"
+ },
+ "Mr Vole": {
+  "is": "investor of 66 from Zurich, thin cold reedy voice, Swiss German accent, very rich, bored by everything except money, quietly amused",
+  "hz": 118,
+  "how": "[thin, dry, bored, amused]",
+  "says": "I bought a mountain once. It did nothing. It just stood there, eating. I sold it to a man who liked the view, and he has never forgiven me."
+ },
+ "Madam Orrery": {
+  "is": "rich widow of 58 from Boston, low velvety contralto, old New England American accent, tender, gracious and completely unmoved",
+  "hz": 172,
+  "how": "[velvety, tender, gracious]",
+  "says": "I do so worry about the little ones. I had somebody look into it, and it turns out there are a great many of them, so I've stopped."
+ },
+ "Juno": {
+  "is": "inventor, a woman of 31 from Accra, bright fast warm voice, Ghanaian English accent, has not slept for a week and cannot stop talking",
+  "hz": 215,
+  "how": "[bright, fast, nervous, hopeful]",
+  "says": "I built it in my sister's kitchen. She wants the kitchen back. I said, give me until Friday, and she said, you said that in June."
+ },
+ "Photographer": {
+  "is": "photographer of 40 from Naples, quick warm light voice, Italian accent, delighted by everybody, sees nothing but the picture",
+  "hz": 150,
+  "how": "[quick, warm, delighted]",
+  "says": "Beautiful, beautiful, do not move the chin. Think of something you have lost. No, not that much. A glove. Think of a glove."
+ },
+ "Floor": {
+  "is": "works foreman of 57 from Kingston in Jamaica, deep easy courteous voice, Jamaican accent, on a bad telephone, never contradicts anybody",
+  "hz": 100,
+  "how": "[deep, easy, courteous]",
+  "says": "The roof is letting in a little water, sir. We've put a bucket under it. We've put a man under the bucket, to say when it's full."
+ },
+ "War Office": {
+  "is": "War Office secretary, a woman of 47 from Karachi, crisp bright quick voice, educated Pakistani English accent, always already on the next call",
+  "hz": 210,
+  "how": "[crisp, bright, very quick]",
+  "says": "I have you down for nine hundred. Would you like to say a different number? People feel better if they've said a different number."
+ },
+ "Works No. 4": {
+  "is": "works telephone girl of 23 from Wrexham in north Wales, soft hopeful high voice, north Wales accent, very polite in the middle of a bombardment",
+  "hz": 228,
+  "how": "[soft, polite, frightened, hopeful]",
+  "says": "I'm just by the window, sir. I'm not meant to be. Everybody's being ever so good about it, only the ceiling's come down in the canteen."
+ },
+ "The Bailiff": {
+  "is": "court bailiff of 55 from Chicago, heavy slow friendly voice, Midwestern American accent, considerate about terrible things",
+  "hz": 98,
+  "how": "[heavy, slow, friendly, considerate]",
+  "says": "Now, this here's just the first page. There's no hurry. Folks tend to rush it, and then they're standing around with nothing to do."
+ },
+ "Painter": {
+  "is": "house painter of 60 from Athens, gruff grumbling voice, Greek accent, cares only about his paint",
+  "hz": 108,
+  "how": "[gruff, grumbling, busy]",
+  "says": "Everybody wants white. White shows everything. I tell them, have a brown. Nobody ever had to paint a brown wall twice."
+ },
+ "Tam": {
+  "is": "factory lad of 19 from Manchester, soft husky shy voice, Mancunian accent, tries very hard to be polite",
+  "hz": 150,
+  "how": "[shy, husky, polite]",
+  "says": "Is it alright if I sit down? Only I've been stood up since Tuesday, and I think my legs have gone off without me."
+ },
+ "Cornelius Thrale": {
+  "is": "factory owner of 61 from New York, dry hard worn voice, old New York accent, tired, impatient, used to being obeyed",
+  "hz": 112,
+  "how": "[dry, hard, impatient, tired]",
+  "says": "I started with one lathe and a borrowed cat. You know what that cat's doing now? Nothing. I pay it, and it does nothing."
+ },
+ "Ivo": {
+  "is": "economic planner, a man of 49 from Trieste, soft precise tired tenor, light Italian accent, has not been outside since the spring",
+  "hz": 135,
+  "how": "[soft, precise, tired]",
+  "says": "I read about the rain. I believe there was some on Thursday. It was four per cent over, so we have asked for a little less next month."
+ },
+ "Osk": {
+  "is": "ministry clerk of 22 from Bergen, light eager breathy tenor, Norwegian accent, very polite, close to tears from lack of sleep",
+  "hz": 165,
+  "how": "[eager, breathy, polite]",
+  "says": "I've counted it twice, sir. I got a different number each time, but they were both very good numbers. I've written down the nicer one."
+ },
+ "Theodora": {
+  "is": "senator, a woman of 57 from Philadelphia, rich low commanding contralto, old-money American accent, magnificent, privately frightened",
+  "hz": 185,
+  "how": "[rich, commanding, weary]",
+  "says": "I have been standing up in this room for thirty years. I have changed the word shall to may. Twice. That is my life's work, and I would do it again."
+ },
+ "Page": {
+  "is": "senate page, a lad of 17 from Liverpool, light cracking Scouse voice, nervous, trying to be brave",
+  "hz": 170,
+  "how": "[nervous, quick, hushed]",
+  "says": "I'm only supposed to carry the notes. Nobody said there'd be shouting. My mum thinks I work in a library."
+ },
+ "Old senator": {
+  "is": "senator, a very old man of 86 from Georgia, thin reedy wheezing voice, cracked and high for a man, long lazy Southern drawl, amused by everything, half asleep",
+  "hz": 130,
+  "how": "[thin, reedy, wheezing, slow, amused]",
+  "says": "Son, I have slept through three wars and a fire in this chair. The fire was the only one that woke me, and I voted against it."
+ },
+ "Dowager": {
+  "is": "senator, a woman of 74 from Edinburgh, dry crisp cutting voice, refined Scottish accent, misses nothing, enjoys saying no",
+  "hz": 205,
+  "how": "[dry, crisp, cutting]",
+  "says": "I was told there would be an argument. I dressed for an argument. So far I have been offered a biscuit and a principle."
+ },
+ "Crowd man": {
+  "is": "docker of 44 from Hull, big rough warm low voice, Yorkshire accent",
+  "hz": 125,
+  "how": "[calm, rough, warm, talking to the man beside him]",
+  "says": "We've been stood here since Tuesday. I don't mind. I've met some lovely people. One of them's my brother."
+ },
+ "Crowd woman": {
+  "is": "laundress of 38 from Cardiff, strong bright warm voice, Welsh accent",
+  "hz": 235,
+  "how": "[calm, bright, warm, talking to the woman beside her]",
+  "says": "Put your hands up, love, so we can see what you're holding. Is it bread? Is that bread? Oh, it's only a hand."
+ },
+ "Gideon": {
+  "is": "politician of 52 from Dublin, warm big rolling baritone, soft Irish accent, charming, hollow, listening for the applause",
+  "hz": 118,
+  "how": "[warm, rolling, sincere to the last row]",
+  "says": "I was born not a mile from here, in a room with no window. And I said to my mother, one day I will open a window. And she said, will you now."
+ },
+ "Aide": {
+  "is": "campaign aide, a woman of 26 from Toronto, quick flat low voice, Canadian accent, exhausted, says terrible things as if reading a list",
+  "hz": 200,
+  "how": "[quick, flat, exhausted, close]",
+  "says": "You're polling at ninety with the dead and eleven with the living. We're going to focus on turnout. I haven't been to bed since the convention."
+ },
+ "Merle": {
+  "is": "cleaner, a woman of 64 from Port of Spain in Trinidad, low warm unhurried voice, Trinidadian accent, humming between sentences, surprised by nothing",
+  "hz": 180,
+  "how": "[low, warm, unhurried]",
+  "says": "I do the stairs first, and then the stairs get dirty while I do the hall. That's all right. If it stayed clean, what would I do Wednesday?"
+ },
+ "Behind the door": {
+  "is": "aide-de-camp of 35 from Vienna, smooth muffled apologetic voice, Austrian accent, speaking through a thick steel door",
+  "hz": 130,
+  "how": "[muffled, smooth, apologetic]",
+  "says": "I am so sorry, we are not receiving at the moment. If you would like to leave a name, we will read it out at dinner."
+ },
+ "The Office": {
+  "is": "census office supervisor, a woman of 52 from Johannesburg, bright clipped headset voice, South African accent, cheerful, always slightly looking at something else",
+  "hz": 205,
+  "how": "[bright, clipped, brisk]",
+  "says": "I've got you down as a household of four. You're one? Well, that's put my whole morning out. Could you not find three more?"
+ },
+ "Inge": {"is": "census taker, a woman of 38, low clear dry voice, plain educated English accent, exact, quiet, counts while she talks, funny because she does not try to be, never raises her voice, never sorry for herself", "hz": 180, "how": "[quiet, dry, exact, telling something years later across a table, not performing it]", "says": "There were forty-one chairs in that room, and one of them was mine. I counted them twice. I have found that if you count a thing twice, then people leave you alone with it."},
+ "Osgood": {
+  "is": "missile officer of 46 from Wellington in New Zealand, low dry careful voice, New Zealand accent, has been underground since August",
+  "hz": 112,
+  "how": "[low, dry, careful]",
+  "says": "They gave us a painted window. It's a nice one. There's a sheep in it. I've started to feel the sheep knows something."
+ },
+ "Dill": {
+  "is": "young officer, a woman of 24 from Reykjavik, light steady cheerful voice, Icelandic accent, polite whatever happens, fond of crosswords",
+  "hz": 222,
+  "how": "[light, steady, cheerful]",
+  "says": "I like it down here, sir. It's quiet. At home there's always weather. Here there's only the hum, and I've got quite fond of the hum."
+ },
+ "Command": {
+  "is": "staff officer, a man of 50 from Texas, deep easy drawling baritone, Texan accent, on a telephone, breezy about everything",
+  "hz": 118,
+  "how": "[deep, easy, breezy, on a telephone]",
+  "says": "Now don't you worry about that light. That light's been on since I got here. We hung a hat on it."
+ },
+ "Mr Crisp": {
+  "is": "gentleman's butler, a man of 64, exquisite old-fashioned theatrical English voice, rich and musical, every phrase rising and falling, tenderly sympathetic and completely immovable",
+  "hz": 122,
+  "how": "[exquisite, musical, tenderly sympathetic]",
+  "says": "The gentleman does not take breakfast, sir. Breakfast is brought, and he looks at it, and it is taken away. It has been the same egg since April."
+ },
+ "Wick": {
+  "is": "triangle player, a man of 77 from Budapest, small dry creaking tenor voice, Hungarian accent, mischievous, has sat in the back row for fifty years",
+  "hz": 138,
+  "how": "[quiet, creaking, twinkling]",
+  "says": "They let me choose. It was this or the cello. I said, can I carry it home? They said, which one? I said, exactly."
+ },
+ "Rémy": {
+  "is": "percussionist of 36 from Fort-de-France in Martinique, low soft careful voice, French Caribbean accent, concentrating hard on something else",
+  "hz": 116,
+  "how": "[low, soft, concentrating]",
+  "says": "Please do not talk to me until the violins stop. When the violins stop, please do not talk to me either. After that, we can have a drink."
+ },
+ "A lady": {
+  "is": "lift passenger, a woman of 44 from Madrid, rich warm amused voice, Spanish accent, dressed for lunch",
+  "hz": 198,
+  "how": "[warm, amused, gracious]",
+  "says": "I always take the lift. The stairs make one arrive looking as if one had wanted to. A lift says, I happened to be passing."
+ },
+ "Old Gant": {
+  "is": "coal miner of 58 from West Virginia, deep dusty voice with a cough in it, Appalachian accent, calm about everything",
+  "hz": 92,
+  "how": "[deep, dusty, easy]",
+  "says": "That bird ain't sick. That bird's just thinkin'. I been down here thirty years and I ain't never seen that bird do nothin' but think."
+ },
+ "Conductor": {
+  "is": "train conductor of 50 from Hamburg, firm deep nasal official voice, German accent",
+  "hz": 130,
+  "how": "[calm, firm, official, talking to somebody close by]",
+  "says": "This is a second class ticket. You are sitting in the first class snow. You will please to move back to the second class snow."
+ },
+ "Passenger": {
+  "is": "man of 33 from Lisbon who rides on the roof of a train, light dry polite voice, Portuguese accent",
+  "hz": 142,
+  "how": "[calm, light, dry, polite, talking to somebody close by]",
+  "says": "It is not comfortable, no. But you can see everything. That was a church. It has gone now, but it was a very good one."
+ },
+ "Signal box": {
+  "is": "railway signalman of 61 from Perth in Australia, flat laconic voice, Australian accent, on a bad telephone line",
+  "hz": 108,
+  "how": "[flat, laconic, on a telephone]",
+  "says": "Yeah, there's two levers. One's got a tag on it says don't. Other one's got no tag. So I mostly use that one."
+ },
+ "Operator": {
+  "is": "telephone operator, a woman of 29 from New Orleans, smooth tired sing-song voice, Louisiana accent, eleven hours into a shift",
+  "hz": 208,
+  "how": "[smooth, tired, sing-song]",
+  "says": "I'm puttin' you through now, sugar. If it's the wrong man, just talk to him anyway. He's been waitin' by that phone all day."
+ },
+ "Statue": {
+  "is": "out of work actor of 35 from Buenos Aires, light theatrical voice, Argentine accent, trying to speak without moving his lips",
+  "hz": 146,
+  "how": "[light, theatrical, through his teeth]",
+  "says": "I trained for six years. I have played a prince. I have played a tree. Now I am a bronze man on a box, and a pigeon has opinions."
+ },
+ "Mrs Aske": {
+  "is": "very old woman of 81 from Odessa, thin high quavering papery voice, heavy Ukrainian accent, short of breath, looking for the bread queue",
+  "hz": 202,
+  "how": "[thin, high, quavering, sweet, short of breath]",
+  "says": "My husband, he stood in a queue eleven days once. At the front, it was a door. He knocked, and they were very nice about it."
+ },
+ "Waiter": {
+  "is": "head waiter of 60 from Brussels, low velvety exhausted voice, Belgian French accent, has not sat down for thirty years",
+  "hz": 104,
+  "how": "[low, velvety, exhausted]",
+  "says": "The kitchen has closed. The kitchen has been closed since nineteen-eleven. But if you'd like to wait, I'll bring you a very small plate."
+ },
+ "Everard": {
+  "is": "the richest man in the world, a man of 111 years old, paper thin dry trembling voice, old transatlantic accent, frightened, used to being obeyed",
+  "hz": 128,
+  "how": "[paper thin, dry, very old]",
+  "says": "I bought a lake once. I never got round to looking at it. Somebody sends me a photograph every year, to say that it's still wet."
+ },
+ "Decoy": {
+  "is": "agency sleeper, a man of 40 from Newcastle, thick sleepy Geordie voice, paid by the hour to lie down",
+  "hz": 120,
+  "how": "[thick, sleepy, matter of fact]",
+  "says": "It's not bad work. You just lie there, like. Me mam says I've been training for it since I was born."
+ },
+ "Winder": {
+  "is": "clock winder, a man of 71 from Devon, soft small West Country voice that has not been used for years, surprised by everything",
+  "hz": 126,
+  "how": "[soft, small, surprised]",
+  "says": "Oh, hello. I didn't think there was anybody. I generally talk to the big wheel, but she's not much for conversation."
+ },
+ "The leg": {
+  "is": "soldier of 28 from the Welsh valleys, big round voice, strong Welsh accent, loud, brave and good-humoured",
+  "hz": 130,
+  "how": "[big, good-humoured, in pain, making light of it]",
+  "says": "No, no, you carry on, don't you mind me. I've another one just the same on the other side, I've been meaning to give it a turn."
+ },
+ "The back": {
+  "is": "soldier of 35 from Newcastle, easy friendly voice, Geordie accent, chatty, never complains",
+  "hz": 118,
+  "how": "[friendly, chatty, muffled, lying on his face]",
+  "says": "It's a canny little place you've got here. I was at a school like this. I was sent home from it, mind, but it was just like this."
+ },
+ "On the stairs": {
+  "is": "soldier of 24 from Glasgow, hushed breathy voice, Scottish accent, worn out",
+  "hz": 140,
+  "how": "[hushed, worn out, whispering to the man beside him]",
+  "says": "Don't talk so loud. You can hear her from here. She's been at it since they brought him down, and she's not let up once."
+ },
+ "The one with the paper": {
+  "is": "carter of 50 from Birmingham in the English Midlands, thick slow voice, Brummie accent, embarrassed, kindly",
+  "hz": 110,
+  "how": "[slow, embarrassed, kindly, cap in his hands]",
+  "says": "We've got four more to do this afternoon, and I don't mind telling you, it doesn't get any lighter. You'd think that it would."
+ },
+ "A man behind": {
+  "is": "soldier of 30 from Liverpool, rough breathless voice, Scouse accent, frightened of falling",
+  "hz": 140,
+  "how": "[hoarse, breathless, urgent, not loud]",
+  "says": "Keep moving, will you. I don't know where we're going either. Just don't be the one that stops."
+ },
+ "Lieutenant": {
+  "is": "army lieutenant of 20 from Edinburgh, light young educated Scottish voice, unsure, reads aloud as if from a foreign language",
+  "hz": 140,
+  "how": "[low, stiff, hoping that nobody will ask]",
+  "says": "It says here that everybody is to have a hot drink. I don't know where the hot drink is. I expect that somebody has been told."
+ },
+ "Sallow": {
+  "is": "colonel of 58 from the south of England, tired pleasant deep voice gone thin with sleeplessness, educated English accent, courteous, dry, absent-minded, lonely",
+  "hz": 108,
+  "how": "[quiet, courteous, dry, very tired, as if to himself]",
+  "says": "I'm so sorry, I was miles away. I had a dog that did that. One would be speaking to him, and he'd be quite civil about it, but he had gone."
+ },
+ "Perrin": {
+  "is": "adjutant of 24 from the English Home Counties, clear light bright tenor, neat educated English accent, helpful, exact",
+  "hz": 138,
+  "how": "[bright, helpful, respectful, not loud]",
+  "says": "I've put the maps in order, sir, by date, and then I thought you might want them by where they are. So I've put them in order twice."
+ },
+ "Palace": {
+  "is": "official of 45 on a telephone, smooth quick pleasant baritone, clipped English accent, always about to ring off",
+  "hz": 125,
+  "how": "[on the telephone, pleasant, brisk]",
+  "says": "No, no trouble at all. I've only got the one sheet in front of me, you see, and it has to be filled in by six."
+ },
+ "Sergeant": {
+  "is": "gun sergeant of 40 from Hull, thick hoarse voice, East Yorkshire accent, obedient, dog-tired",
+  "hz": 105,
+  "how": "[hoarse, tired, respectful]",
+  "says": "We've had them all out and wiped them down, sir. There's just the one left. I didn't like to send it back on its own."
+ },
+ "E. T.": {
+  "is": "factory worker of 41 from Lancashire, light soft tenor voice, courteous, Lancashire accent, slightly hoarse from powder in his lungs, careful and exact, curious about everything, quietly funny without meaning to be",
+  "hz": 136,
+  "how": "[soft, courteous, slightly hoarse, interested, apologising for the trouble]",
+  "says": "I don't like to bother you with it, only I think you've come to the wrong house. It's an easy mistake. They're all the same, are the doors, down our end."
+ },
+ "H. S.": {
+  "is": "colonel of 58 from the south of England, tired pleasant deep voice gone thin with sleeplessness, educated English accent, courteous, dry, absent-minded, lonely",
+  "hz": 108,
+  "how": "[quiet, courteous, dry, very tired, as if to himself]",
+  "says": "I'm so sorry, I was miles away. I had a dog that did that. One would be speaking to him, and he'd be quite civil about it, but he had gone."
+ },
+ "Chairman": {
+  "is": "civil servant of 62 from the English West Country, warm round slow baritone, educated with a trace of Somerset, decent, a little short of breath, thinking about lunch",
+  "hz": 115,
+  "how": "[kindly, reasonable, slightly out of breath]",
+  "says": "I've nothing against accuracy, you understand. I had an aunt who was accurate. It's only that one has to stop somewhere, and there's a very good pie."
+ },
+ "Aldous": {"is": "government censor of 36 from Oxford, light precise tenor voice, soft educated English accent, careful of every consonant, courteous, lonely, close to a whisper from years in one small room", "hz": 140, "how": "[soft, precise, courteous, careful of every word]", "says": "I wrote a paper on the comma, once. It was quite long. I think that it is the only thing I ever did that nobody asked me to take anything out of."},
+ "Messenger": {"is": "office messenger of 50 from East London, dry flat voice, short of breath from stairs, London accent, past being impressed", "hz": 118, "how": "[flat, a little out of breath, off again at once]", "says": "I've been up them stairs four times since dinner. Nobody's ever got anything ready. They always look at me as if I'd brought the weather."},
+ "Seventh floor": {"is": "clerk of 45 from the English Midlands, nasal comfortable voice, bored, speaking through a tube, his mouth half full", "hz": 130, "how": "[bored, comfortable, closing the matter]", "says": "We don't keep a note of that. You'd want the fourth floor for that. They'd only send you up here, mind."},
+ "Ambrose Vell": {"is": "newspaper columnist of 47 from Edinburgh, soft precise educated Scottish voice, dry, weary, pleased with his own sentences", "hz": 135, "how": "[dry, a little pleased with himself, weary]", "says": "I once wrote four hundred words about a gate. People wrote in. One woman said she had cried. It was only a gate."}
+}

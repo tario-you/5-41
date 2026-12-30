@@ -1,0 +1,6 @@
+#!/bin/zsh
+# ready3.sh APPNAME PLACES MOUTHS : ready2.sh and ready.sh in two halves: the copy and its first start now, while nobody is at the Mac; the blind play, with the mouths' own file, and the leave to film only once MOUTHS.done stands there (the file is whole)
+zmodload zsh/zselect; setopt nullglob; W=/tmp/541/541u; F=$W/film; G="."; A=$F/$1.app; P=$2; M=$3; idle() { ioreg -c IOHIDSystem -r -d 1 | awk '/HIDIdleTime/ {print int($NF/1000000000); exit}'; }
+if [[ ! -e $A.begun ]]; then while :; do until (( $(idle) > 95 )); do zselect -t 200; done; pgrep -f "Tools/run/one.sh" >/dev/null && { zselect -t 300; continue; }; rm -rf $A; $F/app.sh $1 && break; zselect -t 1000; done; $F/first.sh $A 28000 || exit 1; mv -f $A.once $A.begun; fi
+until [[ -e $M.done ]]; do zselect -t 200; done; N=${#${(s:,:)P}}; MAP=${P%%,*} NEED=$N CORES=2 "$G/Tools/run/through.sh" ready-$1 $A 1800 "-FFOn -FFOnly=$P -FFCast=$F/cast23.json -FFSay=$F/say.txt -FFMouths=$M" || { print "$1 did not come through $P"; exit 1; }
+L=$W/log/play-ready-$1.txt; /usr/bin/grep -ao "[0-9]* lines have a face" $L | tail -1; /usr/bin/grep -a "no faces in\|Error:" $L | tail -2 | cut -c1-160; : > $A.once; print "$(date '+%-I:%M:%S %p') $1 may film"

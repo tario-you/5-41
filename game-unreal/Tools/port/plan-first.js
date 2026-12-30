@@ -1,0 +1,2 @@
+// the discs and the clock are Unreal's, and so is any paper that is in the air
+(() => { const d = SON.d; let n = 0; for (const o of d.toks) o.visible = false; d.ck.o.visible = false; d.scene.traverse(o => { const g = o.geometry; if (o.isMesh && g?.type === 'PlaneGeometry' && Math.abs(g.parameters.width - .21) < .011 && Math.abs(g.parameters.height - .30) < .011) { o.visible = false; n++ } }); return d.toks.length + ' discs and ' + n + ' sheets left out' })()

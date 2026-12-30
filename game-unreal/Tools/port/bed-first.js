@@ -1,0 +1,3 @@
+// the flames are taken out and written down, because they go out one after another; so are the places of everybody asleep
+(async () => { const d = SON.d, r = v => +v.toFixed(3), fl = []; let out = 0; d.scene.traverse(o => { if (o.isInstancedMesh && o.geometry?.type === 'SphereGeometry' && Math.abs(o.geometry.parameters.radius - .022) < 1e-6) { const m = o.instanceMatrix.array; for (let i = 0; i < o.count; i++) fl.push([m[i * 16 + 12], m[i * 16 + 13], m[i * 16 + 14]].map(r)); o.visible = false; out++ } }); d.hemi.intensity = .34;
+  await fetch('http://127.0.0.1:4190/candles.json', { method: 'POST', body: JSON.stringify({ flames: fl, sleepers: d.sp.map(s => s.map(r)) }) }); return `${fl.length} flames, ${d.sp.length} asleep, ${out} left out` })()

@@ -1,0 +1,3 @@
+// closes the test pages a stopped run left behind, in the test browser only: node closeown.mjs 'topbunk|seed=77'
+import p from 'puppeteer-core'; import {hisMouse} from './his-mouse.mjs'; import fs from 'node:fs'; const D=new URL('..',import.meta.url).pathname, R=new RegExp(process.argv[2]||'localhost:417[78]');
+const b=await p.connect({browserWSEndpoint:fs.readFileSync(D+'ws.txt','utf8'),defaultViewport:null}); hisMouse(b); for(const g of await b.pages()){ const u=g.url(); if(R.test(u)&&/localhost:417[78]/.test(u)){ console.log('closing',u.slice(0,80)); await g.close().catch(()=>{}) } else console.log('kept',u.slice(0,80)) } b.disconnect();

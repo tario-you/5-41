@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+__pycache__/
+game-browser/public/assets
+game-unreal/Binaries/
+game-unreal/Intermediate/
+game-unreal/Saved/
+game-unreal/DerivedDataCache/

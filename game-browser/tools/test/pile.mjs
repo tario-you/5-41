@@ -1,0 +1,4 @@
+// four questions at once: two should be answered, two turned away within a blink
+const U = (process.env.BASE || 'http://localhost:4177') + '/mind', ask = i => { const t = Date.now(); return fetch(U, { method: 'POST', headers: { 'content-type': 'application/json', 'x-game': '1' }, body: JSON.stringify({ kind: 'lobby', tier: 'fast', prompt: `A senator is asked for vote number ${i} on a law that bans ladders. Reply as JSON: {"say": string under 25 words, "swing": number from -45 to 45}` }) }).then(async r => { const j = await r.json(); return `${i}: ${r.status} after ${((Date.now() - t) / 1000).toFixed(1)}s ${JSON.stringify(j).slice(0, 170)}` }) };
+console.log((await Promise.all([1, 2, 3, 4].map(ask))).join('\n'));
+const s = await (await fetch(U + '/status')).json(); console.log('still online:', s.online);
